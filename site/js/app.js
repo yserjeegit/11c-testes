@@ -1,6 +1,7 @@
 // 11C Testes — static single-page app (no build step).
 // Routes (hash): #/  ·  #/s/:subject  ·  #/s/:subject/u/:unit  ·  #/s/:subject/t/:test
 import { report, flush } from "./report.js";
+import { renderViz } from "./viz.js";
 
 const SUBJECTS = [
   {
@@ -174,6 +175,7 @@ async function viewUnit(sid, uid) {
         <div class="num">${u.id} · ${String(i + 1).padStart(2, "0")}/${u.cards.length}</div>
         <h2>${esc(c.title)}</h2>
         <button class="info-btn" aria-expanded="false" aria-label="Mostrar tradução" title="Tradução">i</button>
+        ${renderViz(c.viz)}
         <div class="body">${md(c.body)}</div>
         <div class="tr" hidden><div class="tr-lang">${LANGS[lang]}</div><h3>${esc(t.title)}</h3><div class="body">${md(t.body)}</div></div>
         <div class="foot"><button class="check" aria-pressed="${!!L[c.id]}">${L[c.id] ? "✓ Aprendido" : "Marcar como aprendido"}</button></div>

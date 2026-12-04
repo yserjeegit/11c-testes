@@ -6,163 +6,289 @@
     {
       "id": "1.1-01",
       "title": "O que é a epistemologia?",
+      "viz": "epistemologia",
       "body": "A **epistemologia** é uma área central da Filosofia. Estuda o **conhecimento**.\n\nA palavra vem do grego **episteme**, que significa «conhecimento».\n\nA epistemologia faz três grandes perguntas:\n- O que é o conhecimento?\n- Qual é a principal fonte de justificação das nossas crenças?\n- Será o conhecimento possível?",
       "tr": {
-        "en": { "title": "What is epistemology?", "body": "**Epistemology** is a central area of Philosophy. It studies **knowledge**.\n\nThe word comes from the Greek **episteme**, which means \"knowledge\".\n\nEpistemology asks three big questions:\n- What is knowledge?\n- What is the main source of justification for our beliefs?\n- Is knowledge possible?" },
-        "uk": { "title": "Що таке епістемологія?", "body": "**Епістемологія** — одна з центральних галузей філософії. Вона вивчає **знання**.\n\nСлово походить від грецького **episteme**, що означає «знання».\n\nЕпістемологія ставить три великі питання:\n- Що таке знання?\n- Що є головним джерелом обґрунтування наших переконань?\n- Чи можливе знання взагалі?" }
+        "en": {
+          "title": "What is epistemology?",
+          "body": "**Epistemology** is a central area of Philosophy. It studies **knowledge**.\n\nThe word comes from the Greek **episteme**, which means \"knowledge\".\n\nEpistemology asks three big questions:\n- What is knowledge?\n- What is the main source of justification for our beliefs?\n- Is knowledge possible?"
+        },
+        "uk": {
+          "title": "Що таке епістемологія?",
+          "body": "**Епістемологія** — одна з центральних галузей філософії. Вона вивчає **знання**.\n\nСлово походить від грецького **episteme**, що означає «знання».\n\nЕпістемологія ставить три великі питання:\n- Що таке знання?\n- Що є головним джерелом обґрунтування наших переконань?\n- Чи можливе знання взагалі?"
+        }
       }
     },
     {
       "id": "1.1-02",
       "title": "Três tipos de conhecimento",
+      "viz": "tipos",
       "body": "Conhecer é criar uma relação entre nós e o mundo. Há três tipos de conhecimento:\n- **Por contacto**: conhecemos diretamente uma pessoa ou um lugar. Ex.: «A Maria conhece o Luís.»\n- **Prático (saber-fazer)**: sabemos fazer uma atividade. Ex.: saber nadar, saber cozinhar.\n- **Proposicional (saber-que)**: sabemos que uma proposição é verdadeira. Ex.: «A Maria sabe que Lisboa é a capital de Portugal.»\n\nO conhecimento proposicional é o que aprendemos na escola. **É deste tipo que vamos falar.**",
       "tr": {
-        "en": { "title": "Three types of knowledge", "body": "To know is to create a relation between us and the world. There are three types of knowledge:\n- **By acquaintance**: we know a person or a place directly. E.g. \"Maria knows Luís.\"\n- **Practical (know-how)**: we know how to do an activity. E.g. knowing how to swim or cook.\n- **Propositional (knowing-that)**: we know that a proposition is true. E.g. \"Maria knows that Lisbon is the capital of Portugal.\"\n\nPropositional knowledge is what we learn at school. **This is the type we will study.**" },
-        "uk": { "title": "Три види знання", "body": "Знати — означає встановлювати зв’язок між нами та світом. Є три види знання:\n- **Знання-знайомство**: ми безпосередньо знаємо людину чи місце. Напр.: «Марія знає Луїша».\n- **Практичне (знати як)**: ми вміємо щось робити. Напр.: уміти плавати, готувати.\n- **Пропозиційне (знати що)**: ми знаємо, що певне твердження істинне. Напр.: «Марія знає, що Лісабон — столиця Португалії».\n\nПропозиційне знання — це те, що ми вивчаємо в школі. **Саме про нього йтиметься далі.**" }
+        "en": {
+          "title": "Three types of knowledge",
+          "body": "To know is to create a relation between us and the world. There are three types of knowledge:\n- **By acquaintance**: we know a person or a place directly. E.g. \"Maria knows Luís.\"\n- **Practical (know-how)**: we know how to do an activity. E.g. knowing how to swim or cook.\n- **Propositional (knowing-that)**: we know that a proposition is true. E.g. \"Maria knows that Lisbon is the capital of Portugal.\"\n\nPropositional knowledge is what we learn at school. **This is the type we will study.**"
+        },
+        "uk": {
+          "title": "Три види знання",
+          "body": "Знати — означає встановлювати зв’язок між нами та світом. Є три види знання:\n- **Знання-знайомство**: ми безпосередньо знаємо людину чи місце. Напр.: «Марія знає Луїша».\n- **Практичне (знати як)**: ми вміємо щось робити. Напр.: уміти плавати, готувати.\n- **Пропозиційне (знати що)**: ми знаємо, що певне твердження істинне. Напр.: «Марія знає, що Лісабон — столиця Португалії».\n\nПропозиційне знання — це те, що ми вивчаємо в школі. **Саме про нього йтиметься далі.**"
+        }
       }
     },
     {
       "id": "1.1-03",
       "title": "Experiência mental: o irmão gémeo",
+      "viz": "gemeo",
       "body": "Vês um estranho num café com um porta-chaves de coelho branco. No dia seguinte, ele morre num acidente. Dás o teu depoimento à polícia.\n\nDias depois, voltas a ver o «mesmo» homem no café, com o mesmo porta-chaves! Afinal, é o **irmão gémeo**. A mãe deu aos dois o mesmo amuleto.\n\nSerá que contaste a verdade à polícia? Esta história mostra que **podemos não saber aquilo que pensamos saber**, mesmo quando as nossas crenças estão justificadas e acreditamos que são verdadeiras.",
       "tr": {
-        "en": { "title": "Thought experiment: the twin brother", "body": "You see a stranger in a café with a white rabbit keyring. The next day he dies in an accident. You give your statement to the police.\n\nDays later you see the \"same\" man in the café, with the same keyring! In fact, he is the **twin brother**. Their mother gave both of them the same charm.\n\nDid you tell the police the truth? This story shows that **we may not know what we think we know**, even when our beliefs are justified and we believe they are true." },
-        "uk": { "title": "Мисленнєвий експеримент: брат-близнюк", "body": "У кав’ярні ти бачиш незнайомця з брелоком у вигляді білого кролика. Наступного дня він гине в аварії. Ти даєш свідчення поліції.\n\nЧерез кілька днів ти знову бачиш «того самого» чоловіка в кав’ярні, з тим самим брелоком! Насправді це його **брат-близнюк**. Мати подарувала обом однаковий амулет.\n\nЧи сказав(-ла) ти поліції правду? Ця історія показує, що **ми можемо не знати того, що думаємо, що знаємо**, навіть коли наші переконання обґрунтовані і ми вважаємо їх істинними." }
+        "en": {
+          "title": "Thought experiment: the twin brother",
+          "body": "You see a stranger in a café with a white rabbit keyring. The next day he dies in an accident. You give your statement to the police.\n\nDays later you see the \"same\" man in the café, with the same keyring! In fact, he is the **twin brother**. Their mother gave both of them the same charm.\n\nDid you tell the police the truth? This story shows that **we may not know what we think we know**, even when our beliefs are justified and we believe they are true."
+        },
+        "uk": {
+          "title": "Мисленнєвий експеримент: брат-близнюк",
+          "body": "У кав’ярні ти бачиш незнайомця з брелоком у вигляді білого кролика. Наступного дня він гине в аварії. Ти даєш свідчення поліції.\n\nЧерез кілька днів ти знову бачиш «того самого» чоловіка в кав’ярні, з тим самим брелоком! Насправді це його **брат-близнюк**. Мати подарувала обом однаковий амулет.\n\nЧи сказав(-ла) ти поліції правду? Ця історія показує, що **ми можемо не знати того, що думаємо, що знаємо**, навіть коли наші переконання обґрунтовані і ми вважаємо їх істинними."
+        }
       }
     },
     {
       "id": "1.1-04",
       "title": "Platão e o diálogo «Teeteto»",
+      "viz": "platao",
       "body": "**Platão** (427–347 a.C.) foi um filósofo grego, discípulo de **Sócrates**. Fundou a **Academia**, em Atenas.\n\nNo diálogo **Teeteto**, Sócrates pergunta: o que é o saber?\n- Teeteto diz primeiro: o saber é **opinião verdadeira**.\n- Sócrates responde que não: um juiz pode ser **persuadido** e ter uma opinião verdadeira sem **saber**, porque não viu o que aconteceu.\n- Teeteto propõe então: o saber é **opinião verdadeira acompanhada de explicação** (justificação).\n\nAtenção: Platão **apresenta e discute** esta definição, mas não a defende. O diálogo termina numa **aporia** (um impasse).",
       "tr": {
-        "en": { "title": "Plato and the dialogue \"Theaetetus\"", "body": "**Plato** (427–347 BC) was a Greek philosopher, a disciple of **Socrates**. He founded the **Academy** in Athens.\n\nIn the dialogue **Theaetetus**, Socrates asks: what is knowledge?\n- Theaetetus first says: knowledge is **true opinion**.\n- Socrates says no: a judge can be **persuaded** and have a true opinion without **knowing**, because he did not see what happened.\n- Theaetetus then proposes: knowledge is **true opinion accompanied by an explanation** (justification).\n\nNote: Plato **presents and discusses** this definition, but does not defend it. The dialogue ends in an **aporia** (a dead end)." },
-        "uk": { "title": "Платон і діалог «Теетет»", "body": "**Платон** (427–347 до н.е.) — грецький філософ, учень **Сократа**. Заснував **Академію** в Афінах.\n\nУ діалозі **«Теетет»** Сократ запитує: що таке знання?\n- Теетет спершу каже: знання — це **істинна думка**.\n- Сократ заперечує: суддю можна **переконати**, і він матиме істинну думку, не **знаючи**, бо сам не бачив, що сталося.\n- Тоді Теетет пропонує: знання — це **істинна думка, супроводжувана поясненням** (обґрунтуванням).\n\nУвага: Платон **викладає й обговорює** це визначення, але не захищає його. Діалог закінчується **апорією** (глухим кутом)." }
+        "en": {
+          "title": "Plato and the dialogue \"Theaetetus\"",
+          "body": "**Plato** (427–347 BC) was a Greek philosopher, a disciple of **Socrates**. He founded the **Academy** in Athens.\n\nIn the dialogue **Theaetetus**, Socrates asks: what is knowledge?\n- Theaetetus first says: knowledge is **true opinion**.\n- Socrates says no: a judge can be **persuaded** and have a true opinion without **knowing**, because he did not see what happened.\n- Theaetetus then proposes: knowledge is **true opinion accompanied by an explanation** (justification).\n\nNote: Plato **presents and discusses** this definition, but does not defend it. The dialogue ends in an **aporia** (a dead end)."
+        },
+        "uk": {
+          "title": "Платон і діалог «Теетет»",
+          "body": "**Платон** (427–347 до н.е.) — грецький філософ, учень **Сократа**. Заснував **Академію** в Афінах.\n\nУ діалозі **«Теетет»** Сократ запитує: що таке знання?\n- Теетет спершу каже: знання — це **істинна думка**.\n- Сократ заперечує: суддю можна **переконати**, і він матиме істинну думку, не **знаючи**, бо сам не бачив, що сталося.\n- Тоді Теетет пропонує: знання — це **істинна думка, супроводжувана поясненням** (обґрунтуванням).\n\nУвага: Платон **викладає й обговорює** це визначення, але не захищає його. Діалог закінчується **апорією** (глухим кутом)."
+        }
       }
     },
     {
       "id": "1.1-05",
       "title": "A definição tradicional (tripartida)",
+      "viz": "triangulo",
       "body": "**Tese:** conhecer é ter uma **crença verdadeira justificada**.\n\n**S sabe que P se e somente se:**\n- 1. S **acredita** que P;\n- 2. P é **verdadeira**;\n- 3. S tem uma **justificação** para acreditar em P.\n\nChama-se **tripartida** porque tem três partes: crença, verdade e justificação.\n\nCada condição, sozinha, é **necessária** mas **não suficiente**. As três **juntas** são **suficientes** para haver conhecimento.",
       "tr": {
-        "en": { "title": "The traditional (tripartite) definition", "body": "**Thesis:** to know is to have a **justified true belief**.\n\n**S knows that P if and only if:**\n- 1. S **believes** that P;\n- 2. P is **true**;\n- 3. S has a **justification** for believing P.\n\nIt is called **tripartite** because it has three parts: belief, truth and justification.\n\nEach condition, on its own, is **necessary** but **not sufficient**. The three **together** are **sufficient** for knowledge." },
-        "uk": { "title": "Традиційне (тричастинне) визначення", "body": "**Теза:** знати — означає мати **істинне обґрунтоване переконання**.\n\n**S знає, що P, тоді й лише тоді, коли:**\n- 1. S **вірить**, що P;\n- 2. P **істинне**;\n- 3. S має **обґрунтування**, щоб вірити в P.\n\nВоно називається **тричастинним**, бо має три складники: переконання, істину й обґрунтування.\n\nКожна умова окремо є **необхідною**, але **не достатньою**. Усі три **разом** є **достатніми** для знання." }
+        "en": {
+          "title": "The traditional (tripartite) definition",
+          "body": "**Thesis:** to know is to have a **justified true belief**.\n\n**S knows that P if and only if:**\n- 1. S **believes** that P;\n- 2. P is **true**;\n- 3. S has a **justification** for believing P.\n\nIt is called **tripartite** because it has three parts: belief, truth and justification.\n\nEach condition, on its own, is **necessary** but **not sufficient**. The three **together** are **sufficient** for knowledge."
+        },
+        "uk": {
+          "title": "Традиційне (тричастинне) визначення",
+          "body": "**Теза:** знати — означає мати **істинне обґрунтоване переконання**.\n\n**S знає, що P, тоді й лише тоді, коли:**\n- 1. S **вірить**, що P;\n- 2. P **істинне**;\n- 3. S має **обґрунтування**, щоб вірити в P.\n\nВоно називається **тричастинним**, бо має три складники: переконання, істину й обґрунтування.\n\nКожна умова окремо є **необхідною**, але **не достатньою**. Усі три **разом** є **достатніми** для знання."
+        }
       }
     },
     {
       "id": "1.1-06",
       "title": "Necessária vs. suficiente",
+      "viz": "necsuf",
       "body": "Estas duas palavras aparecem sempre nos testes!\n- Uma condição é **necessária** quando, **sem ela**, não há conhecimento.\n- Uma condição é **suficiente** quando, **só com ela**, já há conhecimento.\n\nExemplo do dia a dia: ter bilhete é **necessário** para entrar no concerto, mas pode **não ser suficiente** (também precisas de chegar a horas).\n\nNa definição tradicional: crença, verdade e justificação são **necessárias** cada uma; **juntas** são **suficientes**.",
       "tr": {
-        "en": { "title": "Necessary vs. sufficient", "body": "These two words always appear in tests!\n- A condition is **necessary** when, **without it**, there is no knowledge.\n- A condition is **sufficient** when, **with it alone**, there is already knowledge.\n\nEveryday example: having a ticket is **necessary** to enter the concert, but it may **not be sufficient** (you also need to arrive on time).\n\nIn the traditional definition: belief, truth and justification are each **necessary**; **together** they are **sufficient**." },
-        "uk": { "title": "Необхідна vs. достатня умова", "body": "Ці два слова завжди є в тестах!\n- Умова **необхідна**, коли **без неї** знання немає.\n- Умова **достатня**, коли **лише її** вже вистачає для знання.\n\nПриклад із життя: мати квиток **необхідно**, щоб потрапити на концерт, але цього може бути **недостатньо** (треба ще прийти вчасно).\n\nУ традиційному визначенні: переконання, істина й обґрунтування — кожне **необхідне**; **разом** вони **достатні**." }
+        "en": {
+          "title": "Necessary vs. sufficient",
+          "body": "These two words always appear in tests!\n- A condition is **necessary** when, **without it**, there is no knowledge.\n- A condition is **sufficient** when, **with it alone**, there is already knowledge.\n\nEveryday example: having a ticket is **necessary** to enter the concert, but it may **not be sufficient** (you also need to arrive on time).\n\nIn the traditional definition: belief, truth and justification are each **necessary**; **together** they are **sufficient**."
+        },
+        "uk": {
+          "title": "Необхідна vs. достатня умова",
+          "body": "Ці два слова завжди є в тестах!\n- Умова **необхідна**, коли **без неї** знання немає.\n- Умова **достатня**, коли **лише її** вже вистачає для знання.\n\nПриклад із життя: мати квиток **необхідно**, щоб потрапити на концерт, але цього може бути **недостатньо** (треба ще прийти вчасно).\n\nУ традиційному визначенні: переконання, істина й обґрунтування — кожне **необхідне**; **разом** вони **достатні**."
+        }
       }
     },
     {
       "id": "1.1-07",
       "title": "1.ª condição: a crença",
+      "viz": "cond:cren",
       "body": "A **crença** é um estado mental de **convicção**: aceitamos que algo é assim.\n\nTodo o conhecimento envolve uma crença. Se sei que Lisboa é a capital de Portugal, então acredito nisso. Seria **contraditório** dizer «sei que P, mas não acredito que P».\n\nPor isso, a crença é **necessária**. Mas **não é suficiente**: na Antiguidade acreditava-se que a Terra estava no centro do Universo, e estavam **enganados**.\n\nPergunta para pensar: «Não acredito em bruxas, mas que as há, há…» — porque é contraditório? Porque dizer «que as há» é afirmar que acreditas que existem.",
       "tr": {
-        "en": { "title": "1st condition: belief", "body": "A **belief** is a mental state of **conviction**: we accept that something is so.\n\nAll knowledge involves a belief. If I know that Lisbon is the capital of Portugal, then I believe it. It would be **contradictory** to say \"I know that P, but I don't believe that P\".\n\nSo belief is **necessary**. But it is **not sufficient**: in Antiquity people believed the Earth was at the centre of the Universe, and they were **wrong**.\n\nQuestion to think about: \"I don't believe in witches, but they do exist…\" — why is it contradictory? Because saying \"they exist\" means you believe they exist." },
-        "uk": { "title": "1-ша умова: переконання (віра)", "body": "**Переконання** — це психічний стан **упевненості**: ми приймаємо, що щось є саме так.\n\nБудь-яке знання містить переконання. Якщо я знаю, що Лісабон — столиця Португалії, то я в це вірю. Було б **суперечливо** сказати «я знаю, що P, але не вірю, що P».\n\nТому переконання **необхідне**. Але **не достатнє**: в античності вірили, що Земля — центр Всесвіту, і **помилялися**.\n\nПитання для роздуму: «Я не вірю у відьом, але вони таки існують…» — чому це суперечливо? Бо казати «вони існують» означає вірити, що вони існують." }
+        "en": {
+          "title": "1st condition: belief",
+          "body": "A **belief** is a mental state of **conviction**: we accept that something is so.\n\nAll knowledge involves a belief. If I know that Lisbon is the capital of Portugal, then I believe it. It would be **contradictory** to say \"I know that P, but I don't believe that P\".\n\nSo belief is **necessary**. But it is **not sufficient**: in Antiquity people believed the Earth was at the centre of the Universe, and they were **wrong**.\n\nQuestion to think about: \"I don't believe in witches, but they do exist…\" — why is it contradictory? Because saying \"they exist\" means you believe they exist."
+        },
+        "uk": {
+          "title": "1-ша умова: переконання (віра)",
+          "body": "**Переконання** — це психічний стан **упевненості**: ми приймаємо, що щось є саме так.\n\nБудь-яке знання містить переконання. Якщо я знаю, що Лісабон — столиця Португалії, то я в це вірю. Було б **суперечливо** сказати «я знаю, що P, але не вірю, що P».\n\nТому переконання **необхідне**. Але **не достатнє**: в античності вірили, що Земля — центр Всесвіту, і **помилялися**.\n\nПитання для роздуму: «Я не вірю у відьом, але вони таки існують…» — чому це суперечливо? Бо казати «вони існують» означає вірити, що вони існують."
+        }
       }
     },
     {
       "id": "1.1-08",
       "title": "2.ª condição: a verdade",
+      "viz": "cond:verd",
       "body": "Para haver conhecimento, a crença tem de ser **verdadeira**.\n\nO conhecimento é **factivo**: **não podemos saber algo falso**. Saber algo implica a verdade daquilo que sabemos.\n\nA verdade é **necessária**, mas a crença verdadeira **não é suficiente**.\n\nExemplo: alguém que não te conhece diz que tens dois animais. É verdade (tens um cão e um gato)! Mas foi **sorte** ou **acaso**. O conhecimento **não pode ser obtido ao acaso**.",
       "tr": {
-        "en": { "title": "2nd condition: truth", "body": "For there to be knowledge, the belief must be **true**.\n\nKnowledge is **factive**: **we cannot know something false**. Knowing something implies the truth of what we know.\n\nTruth is **necessary**, but true belief is **not sufficient**.\n\nExample: someone who doesn't know you says you have two pets. It's true (you have a dog and a cat)! But it was **luck** or **chance**. Knowledge **cannot be obtained by chance**." },
-        "uk": { "title": "2-га умова: істина", "body": "Щоб було знання, переконання має бути **істинним**.\n\nЗнання **фактивне**: **не можна знати щось хибне**. Знати щось — означає, що це справді так.\n\nІстина **необхідна**, але істинного переконання **недостатньо**.\n\nПриклад: людина, яка тебе не знає, каже, що в тебе дві тварини. Це правда (у тебе собака й кіт)! Але це був **щасливий збіг** або **випадок**. Знання **не може бути отримане випадково**." }
+        "en": {
+          "title": "2nd condition: truth",
+          "body": "For there to be knowledge, the belief must be **true**.\n\nKnowledge is **factive**: **we cannot know something false**. Knowing something implies the truth of what we know.\n\nTruth is **necessary**, but true belief is **not sufficient**.\n\nExample: someone who doesn't know you says you have two pets. It's true (you have a dog and a cat)! But it was **luck** or **chance**. Knowledge **cannot be obtained by chance**."
+        },
+        "uk": {
+          "title": "2-га умова: істина",
+          "body": "Щоб було знання, переконання має бути **істинним**.\n\nЗнання **фактивне**: **не можна знати щось хибне**. Знати щось — означає, що це справді так.\n\nІстина **необхідна**, але істинного переконання **недостатньо**.\n\nПриклад: людина, яка тебе не знає, каже, що в тебе дві тварини. Це правда (у тебе собака й кіт)! Але це був **щасливий збіг** або **випадок**. Знання **не може бути отримане випадково**."
+        }
       }
     },
     {
       "id": "1.1-09",
       "title": "3.ª condição: a justificação",
+      "viz": "cond:just",
       "body": "Não basta ter uma crença verdadeira: precisamos de **boas razões** a favor dela. Isso é a **justificação**.\n\nA justificação é **necessária**, mas **não é suficiente**: ter boas razões **não garante** que a crença seja verdadeira.\n\nExemplo: o céu está escuro, há vento e a previsão diz que vai chover. Tens justificação para acreditar que vai chover… e, no entanto, pode **não chover**.",
       "tr": {
-        "en": { "title": "3rd condition: justification", "body": "Having a true belief is not enough: we need **good reasons** for it. That is **justification**.\n\nJustification is **necessary**, but **not sufficient**: having good reasons **does not guarantee** that the belief is true.\n\nExample: the sky is dark, it's windy and the forecast says it will rain. You are justified in believing it will rain… and yet it may **not rain**." },
-        "uk": { "title": "3-тя умова: обґрунтування", "body": "Мати істинне переконання замало: потрібні **вагомі підстави** на його користь. Це і є **обґрунтування**.\n\nОбґрунтування **необхідне**, але **не достатнє**: мати вагомі підстави **не гарантує**, що переконання істинне.\n\nПриклад: небо темне, дме вітер, прогноз обіцяє дощ. Ти маєш підстави вірити, що піде дощ… але дощу може **не бути**." }
+        "en": {
+          "title": "3rd condition: justification",
+          "body": "Having a true belief is not enough: we need **good reasons** for it. That is **justification**.\n\nJustification is **necessary**, but **not sufficient**: having good reasons **does not guarantee** that the belief is true.\n\nExample: the sky is dark, it's windy and the forecast says it will rain. You are justified in believing it will rain… and yet it may **not rain**."
+        },
+        "uk": {
+          "title": "3-тя умова: обґрунтування",
+          "body": "Мати істинне переконання замало: потрібні **вагомі підстави** на його користь. Це і є **обґрунтування**.\n\nОбґрунтування **необхідне**, але **не достатнє**: мати вагомі підстави **не гарантує**, що переконання істинне.\n\nПриклад: небо темне, дме вітер, прогноз обіцяє дощ. Ти маєш підстави вірити, що піде дощ… але дощу може **не бути**."
+        }
       }
     },
     {
       "id": "1.1-10",
       "title": "As três juntas: crença verdadeira justificada",
+      "viz": "arvore",
       "body": "Segundo a definição tradicional, se alguém tem uma **crença**, essa crença é **verdadeira** e há **boas razões** a favor dela, então essa pessoa **tem conhecimento**.\n\nExemplo: é o teu aniversário. Acreditas que os teus pais te vão dar um telemóvel, porque eles disseram que precisavas de um novo. E é verdade: recebes um telemóvel.\n\nTens uma **crença verdadeira justificada**, logo — segundo esta definição — **sabes** que a prenda é um telemóvel.\n\nResumo: crença + verdade + justificação = **condições, conjuntamente, suficientes**.",
       "tr": {
-        "en": { "title": "All three together: justified true belief", "body": "According to the traditional definition, if someone has a **belief**, the belief is **true** and there are **good reasons** for it, then that person **has knowledge**.\n\nExample: it's your birthday. You believe your parents will give you a phone, because they said you needed a new one. And it's true: you get a phone.\n\nYou have a **justified true belief**, so — according to this definition — you **know** the present is a phone.\n\nSummary: belief + truth + justification = **jointly sufficient conditions**." },
-        "uk": { "title": "Усі три разом: істинне обґрунтоване переконання", "body": "Згідно з традиційним визначенням, якщо людина має **переконання**, воно **істинне** і для нього є **вагомі підстави**, то ця людина **має знання**.\n\nПриклад: у тебе день народження. Ти віриш, що батьки подарують телефон, бо вони казали, що тобі потрібен новий. І це правда: ти отримуєш телефон.\n\nУ тебе **істинне обґрунтоване переконання**, отже — за цим визначенням — ти **знаєш**, що подарунок — телефон.\n\nПідсумок: переконання + істина + обґрунтування = **умови, разом достатні**." }
+        "en": {
+          "title": "All three together: justified true belief",
+          "body": "According to the traditional definition, if someone has a **belief**, the belief is **true** and there are **good reasons** for it, then that person **has knowledge**.\n\nExample: it's your birthday. You believe your parents will give you a phone, because they said you needed a new one. And it's true: you get a phone.\n\nYou have a **justified true belief**, so — according to this definition — you **know** the present is a phone.\n\nSummary: belief + truth + justification = **jointly sufficient conditions**."
+        },
+        "uk": {
+          "title": "Усі три разом: істинне обґрунтоване переконання",
+          "body": "Згідно з традиційним визначенням, якщо людина має **переконання**, воно **істинне** і для нього є **вагомі підстави**, то ця людина **має знання**.\n\nПриклад: у тебе день народження. Ти віриш, що батьки подарують телефон, бо вони казали, що тобі потрібен новий. І це правда: ти отримуєш телефон.\n\nУ тебе **істинне обґрунтоване переконання**, отже — за цим визначенням — ти **знаєш**, що подарунок — телефон.\n\nПідсумок: переконання + істина + обґрунтування = **умови, разом достатні**."
+        }
       }
     },
     {
       "id": "1.1-11",
       "title": "Gettier: o caso de Smith e Jones",
+      "viz": "gettier",
       "body": "**Edmund Gettier** (1927–2021), filósofo norte-americano, publicou em **1963** o ensaio **«É o Conhecimento Crença Verdadeira Justificada?»**.\n\nO caso: Smith e Jones concorrem ao mesmo emprego. Smith tem fortes razões para acreditar que **Jones** vai ficar com o emprego e que Jones tem **dez moedas** no bolso (contou-as!). Daí, Smith conclui: «O homem que vai ficar com o emprego tem dez moedas no bolso».\n\nMas, sem saber, é o **próprio Smith** que fica com o emprego — e Smith também tem dez moedas no bolso.\n\nA crença de Smith é **verdadeira** e **justificada**, mas Smith **não sabe**: acertou por **sorte**.",
       "tr": {
-        "en": { "title": "Gettier: the Smith and Jones case", "body": "**Edmund Gettier** (1927–2021), an American philosopher, published the essay **\"Is Justified True Belief Knowledge?\"** in **1963**.\n\nThe case: Smith and Jones apply for the same job. Smith has strong reasons to believe that **Jones** will get the job and that Jones has **ten coins** in his pocket (he counted them!). So Smith concludes: \"The man who will get the job has ten coins in his pocket\".\n\nBut, without knowing it, **Smith himself** gets the job — and Smith also has ten coins in his pocket.\n\nSmith's belief is **true** and **justified**, but Smith **doesn't know**: he got it right by **luck**." },
-        "uk": { "title": "Ґеттієр: випадок Сміта і Джонса", "body": "**Едмунд Ґеттієр** (1927–2021), американський філософ, у **1963** році опублікував есей **«Чи є знання істинним обґрунтованим переконанням?»**.\n\nВипадок: Сміт і Джонс претендують на ту саму роботу. Сміт має вагомі підстави вірити, що роботу отримає **Джонс** і що в Джонса в кишені **десять монет** (він їх порахував!). Тож Сміт робить висновок: «Чоловік, який отримає роботу, має в кишені десять монет».\n\nАле, сам того не знаючи, роботу отримує **сам Сміт** — і в Сміта теж десять монет у кишені.\n\nПереконання Сміта **істинне** й **обґрунтоване**, але Сміт **не знає**: він вгадав **випадково**." }
+        "en": {
+          "title": "Gettier: the Smith and Jones case",
+          "body": "**Edmund Gettier** (1927–2021), an American philosopher, published the essay **\"Is Justified True Belief Knowledge?\"** in **1963**.\n\nThe case: Smith and Jones apply for the same job. Smith has strong reasons to believe that **Jones** will get the job and that Jones has **ten coins** in his pocket (he counted them!). So Smith concludes: \"The man who will get the job has ten coins in his pocket\".\n\nBut, without knowing it, **Smith himself** gets the job — and Smith also has ten coins in his pocket.\n\nSmith's belief is **true** and **justified**, but Smith **doesn't know**: he got it right by **luck**."
+        },
+        "uk": {
+          "title": "Ґеттієр: випадок Сміта і Джонса",
+          "body": "**Едмунд Ґеттієр** (1927–2021), американський філософ, у **1963** році опублікував есей **«Чи є знання істинним обґрунтованим переконанням?»**.\n\nВипадок: Сміт і Джонс претендують на ту саму роботу. Сміт має вагомі підстави вірити, що роботу отримає **Джонс** і що в Джонса в кишені **десять монет** (він їх порахував!). Тож Сміт робить висновок: «Чоловік, який отримає роботу, має в кишені десять монет».\n\nАле, сам того не знаючи, роботу отримує **сам Сміт** — і в Сміта теж десять монет у кишені.\n\nПереконання Сміта **істинне** й **обґрунтоване**, але Сміт **не знає**: він вгадав **випадково**."
+        }
       }
     },
     {
       "id": "1.1-12",
       "title": "A tese de Gettier",
+      "viz": "venn",
       "body": "**Tese:** ter uma crença verdadeira justificada é condição **necessária**, mas **não é suficiente** para o conhecimento.\n\nGettier **refuta** a definição tradicional com **contraexemplos**: casos em que alguém tem uma crença verdadeira justificada, mas **não tem conhecimento**.\n\nPorquê? Porque a **justificação** do sujeito **não se baseia nos aspetos da realidade que tornam a crença verdadeira**. A crença é verdadeira por acaso.\n\nOs contraexemplos de Gettier usam argumentos **dedutivos**.",
       "tr": {
-        "en": { "title": "Gettier's thesis", "body": "**Thesis:** having a justified true belief is a **necessary** condition, but **not sufficient**, for knowledge.\n\nGettier **refutes** the traditional definition with **counterexamples**: cases in which someone has a justified true belief but **does not have knowledge**.\n\nWhy? Because the subject's **justification** is **not based on the aspects of reality that make the belief true**. The belief is true by chance.\n\nGettier's counterexamples use **deductive** arguments." },
-        "uk": { "title": "Теза Ґеттієра", "body": "**Теза:** мати істинне обґрунтоване переконання — **необхідна**, але **не достатня** умова знання.\n\nҐеттієр **спростовує** традиційне визначення **контрприкладами**: випадками, коли людина має істинне обґрунтоване переконання, але **не має знання**.\n\nЧому? Бо **обґрунтування** суб’єкта **не спирається на ті аспекти реальності, які роблять переконання істинним**. Переконання істинне випадково.\n\nКонтрприклади Ґеттієра використовують **дедуктивні** аргументи." }
+        "en": {
+          "title": "Gettier's thesis",
+          "body": "**Thesis:** having a justified true belief is a **necessary** condition, but **not sufficient**, for knowledge.\n\nGettier **refutes** the traditional definition with **counterexamples**: cases in which someone has a justified true belief but **does not have knowledge**.\n\nWhy? Because the subject's **justification** is **not based on the aspects of reality that make the belief true**. The belief is true by chance.\n\nGettier's counterexamples use **deductive** arguments."
+        },
+        "uk": {
+          "title": "Теза Ґеттієра",
+          "body": "**Теза:** мати істинне обґрунтоване переконання — **необхідна**, але **не достатня** умова знання.\n\nҐеттієр **спростовує** традиційне визначення **контрприкладами**: випадками, коли людина має істинне обґрунтоване переконання, але **не має знання**.\n\nЧому? Бо **обґрунтування** суб’єкта **не спирається на ті аспекти реальності, які роблять переконання істинним**. Переконання істинне випадково.\n\nКонтрприклади Ґеттієра використовують **дедуктивні** аргументи."
+        }
       }
     },
     {
       "id": "1.1-13",
       "title": "Russell: o relógio parado",
+      "viz": "relogio",
       "body": "O mesmo tipo de crítica pode ser feito com argumentos **não dedutivos**. Exemplo de **Bertrand Russell**:\n\nNuma praça há um relógio **muito fiável**. Todos os dias ele mostra a hora certa. Esta manhã olhas para ele: são **9:55**.\n\nMas o relógio **parou há exatamente 24 horas** e tu não sabes. Por coincidência, são mesmo 9:55.\n\nTens uma **crença verdadeira justificada**, mas, na realidade, **não sabes** que horas são.",
       "tr": {
-        "en": { "title": "Russell: the stopped clock", "body": "The same kind of criticism can be made with **non-deductive** arguments. An example from **Bertrand Russell**:\n\nIn a square there is a **very reliable** clock. Every day it shows the right time. This morning you look at it: it's **9:55**.\n\nBut the clock **stopped exactly 24 hours ago** and you don't know it. By coincidence, it really is 9:55.\n\nYou have a **justified true belief**, but in reality you **don't know** what time it is." },
-        "uk": { "title": "Рассел: зупинений годинник", "body": "Таку саму критику можна зробити й **недедуктивними** аргументами. Приклад **Бертрана Рассела**:\n\nНа площі є **дуже надійний** годинник. Щодня він показує точний час. Сьогодні вранці ти дивишся на нього: **9:55**.\n\nАле годинник **зупинився рівно 24 години тому**, і ти цього не знаєш. Випадково зараз справді 9:55.\n\nУ тебе **істинне обґрунтоване переконання**, але насправді ти **не знаєш**, котра година." }
+        "en": {
+          "title": "Russell: the stopped clock",
+          "body": "The same kind of criticism can be made with **non-deductive** arguments. An example from **Bertrand Russell**:\n\nIn a square there is a **very reliable** clock. Every day it shows the right time. This morning you look at it: it's **9:55**.\n\nBut the clock **stopped exactly 24 hours ago** and you don't know it. By coincidence, it really is 9:55.\n\nYou have a **justified true belief**, but in reality you **don't know** what time it is."
+        },
+        "uk": {
+          "title": "Рассел: зупинений годинник",
+          "body": "Таку саму критику можна зробити й **недедуктивними** аргументами. Приклад **Бертрана Рассела**:\n\nНа площі є **дуже надійний** годинник. Щодня він показує точний час. Сьогодні вранці ти дивишся на нього: **9:55**.\n\nАле годинник **зупинився рівно 24 години тому**, і ти цього не знаєш. Випадково зараз справді 9:55.\n\nУ тебе **істинне обґрунтоване переконання**, але насправді ти **не знаєш**, котра година."
+        }
       }
     },
     {
       "id": "1.1-14",
       "title": "Exemplo: a Joana e o lago com patos",
+      "viz": "pato",
       "body": "A Joana chega a um hotel e vê o que lhe parece um **lago com um pato**. O hotel tem mesmo um lago com patos (noutro sítio).\n\nMas o que a Joana viu era uma **piscina com um insuflável em forma de pato**.\n\nA crença «há um lago com patos no hotel» é **verdadeira** e **justificada**. Mas a Joana **não sabe**, porque a sua razão (o insuflável) não tem ligação ao facto que torna a crença verdadeira.\n\nÉ um **caso de tipo Gettier**.",
       "tr": {
-        "en": { "title": "Example: Joana and the duck pond", "body": "Joana arrives at a hotel and sees what looks like a **pond with a duck**. The hotel really does have a pond with ducks (somewhere else).\n\nBut what Joana saw was a **swimming pool with a duck-shaped inflatable**.\n\nThe belief \"there is a duck pond at the hotel\" is **true** and **justified**. But Joana **doesn't know**, because her reason (the inflatable) has no connection to the fact that makes the belief true.\n\nIt is a **Gettier-type case**." },
-        "uk": { "title": "Приклад: Жуана і ставок із качками", "body": "Жуана приїжджає в готель і бачить те, що схоже на **ставок із качкою**. У готелі справді є ставок із качками (в іншому місці).\n\nАле Жуана бачила **басейн із надувною качкою**.\n\nПереконання «у готелі є ставок із качками» **істинне** й **обґрунтоване**. Але Жуана **не знає**, бо її підстава (надувна іграшка) не пов’язана з фактом, який робить переконання істинним.\n\nЦе **випадок ґеттієрівського типу**." }
+        "en": {
+          "title": "Example: Joana and the duck pond",
+          "body": "Joana arrives at a hotel and sees what looks like a **pond with a duck**. The hotel really does have a pond with ducks (somewhere else).\n\nBut what Joana saw was a **swimming pool with a duck-shaped inflatable**.\n\nThe belief \"there is a duck pond at the hotel\" is **true** and **justified**. But Joana **doesn't know**, because her reason (the inflatable) has no connection to the fact that makes the belief true.\n\nIt is a **Gettier-type case**."
+        },
+        "uk": {
+          "title": "Приклад: Жуана і ставок із качками",
+          "body": "Жуана приїжджає в готель і бачить те, що схоже на **ставок із качкою**. У готелі справді є ставок із качками (в іншому місці).\n\nАле Жуана бачила **басейн із надувною качкою**.\n\nПереконання «у готелі є ставок із качками» **істинне** й **обґрунтоване**. Але Жуана **не знає**, бо її підстава (надувна іграшка) не пов’язана з фактом, який робить переконання істинним.\n\nЦе **випадок ґеттієрівського типу**."
+        }
       }
     },
     {
       "id": "1.1-15",
       "title": "Goldman: a quarta condição",
+      "viz": "goldman",
       "body": "**Alvin Goldman** (1938–) é um epistemólogo americano (Universidade de Rutgers).\n\nPara responder a Gettier, propõe uma **quarta condição necessária**: uma condição **causal** / de **fiabilidade**.\n\n**S sabe que P se e somente se:**\n- 1. P é verdadeira;\n- 2. S acredita que P;\n- 3. S tem justificação para acreditar em P;\n- 4. a crença foi obtida por um **processo fiável** de obtenção de crenças.\n\nUm processo é **fiável** quando tende a produzir crenças **verdadeiras** e não falsas. O sujeito tem de estar **causalmente ligado** aos aspetos da realidade que tornam a crença verdadeira.\n\nÉ uma definição **quadripartida** (quatro partes).",
       "tr": {
-        "en": { "title": "Goldman: the fourth condition", "body": "**Alvin Goldman** (1938–) is an American epistemologist (Rutgers University).\n\nTo answer Gettier, he proposes a **fourth necessary condition**: a **causal** / **reliability** condition.\n\n**S knows that P if and only if:**\n- 1. P is true;\n- 2. S believes that P;\n- 3. S is justified in believing P;\n- 4. the belief was produced by a **reliable** belief-forming **process**.\n\nA process is **reliable** when it tends to produce **true** rather than false beliefs. The subject must be **causally connected** to the aspects of reality that make the belief true.\n\nIt is a **four-part** (quadripartite) definition." },
-        "uk": { "title": "Ґолдман: четверта умова", "body": "**Елвін Ґолдман** (1938–) — американський епістемолог (Ратґерський університет).\n\nУ відповідь Ґеттієру він пропонує **четверту необхідну умову**: **причинну** умову / умову **надійності**.\n\n**S знає, що P, тоді й лише тоді, коли:**\n- 1. P істинне;\n- 2. S вірить, що P;\n- 3. S має обґрунтування вірити в P;\n- 4. переконання отримане **надійним процесом** формування переконань.\n\nПроцес **надійний**, коли він зазвичай дає **істинні**, а не хибні переконання. Суб’єкт має бути **причинно пов’язаний** з тими аспектами реальності, що роблять переконання істинним.\n\nЦе **чотиричастинне** визначення." }
+        "en": {
+          "title": "Goldman: the fourth condition",
+          "body": "**Alvin Goldman** (1938–) is an American epistemologist (Rutgers University).\n\nTo answer Gettier, he proposes a **fourth necessary condition**: a **causal** / **reliability** condition.\n\n**S knows that P if and only if:**\n- 1. P is true;\n- 2. S believes that P;\n- 3. S is justified in believing P;\n- 4. the belief was produced by a **reliable** belief-forming **process**.\n\nA process is **reliable** when it tends to produce **true** rather than false beliefs. The subject must be **causally connected** to the aspects of reality that make the belief true.\n\nIt is a **four-part** (quadripartite) definition."
+        },
+        "uk": {
+          "title": "Ґолдман: четверта умова",
+          "body": "**Елвін Ґолдман** (1938–) — американський епістемолог (Ратґерський університет).\n\nУ відповідь Ґеттієру він пропонує **четверту необхідну умову**: **причинну** умову / умову **надійності**.\n\n**S знає, що P, тоді й лише тоді, коли:**\n- 1. P істинне;\n- 2. S вірить, що P;\n- 3. S має обґрунтування вірити в P;\n- 4. переконання отримане **надійним процесом** формування переконань.\n\nПроцес **надійний**, коли він зазвичай дає **істинні**, а не хибні переконання. Суб’єкт має бути **причинно пов’язаний** з тими аспектами реальності, що роблять переконання істинним.\n\nЦе **чотиричастинне** визначення."
+        }
       }
     },
     {
       "id": "1.1-16",
       "title": "Williamson: conhecimento como estado mental",
+      "viz": "mente",
       "body": "**Timothy Williamson** (1955–) é professor de Lógica em Oxford.\n\nCrítica à definição tradicional: ela supõe, **erradamente**, que o conhecimento se pode **analisar** em partes mais básicas (crença, verdade, justificação) e que é um estado **híbrido** (mental + não mental).\n\n**Tese:** o conhecimento é um **estado inteiramente mental**, em que estamos quando os nossos pensamentos **representam corretamente o mundo**.\n\nPara Williamson, o conhecimento é o **estado epistémico mais básico**: **indefinível** e **inanalisável** (como o conceito de «matéria»).\n\nMas não está só «dentro da cabeça»: também depende do **mundo exterior**. Só posso saber que o café está quente se ele estiver **mesmo** quente.",
       "tr": {
-        "en": { "title": "Williamson: knowledge as a mental state", "body": "**Timothy Williamson** (1955–) is a professor of Logic at Oxford.\n\nCriticism of the traditional definition: it **wrongly** assumes that knowledge can be **analysed** into more basic parts (belief, truth, justification) and that it is a **hybrid** state (mental + non-mental).\n\n**Thesis:** knowledge is an **entirely mental state**, which we are in when our thoughts **correctly represent the world**.\n\nFor Williamson, knowledge is the **most basic epistemic state**: **indefinable** and **unanalysable** (like the concept of \"matter\").\n\nBut it is not only \"inside the head\": it also depends on the **external world**. I can only know the coffee is hot if it **really** is hot." },
-        "uk": { "title": "Вільямсон: знання як психічний стан", "body": "**Тімоті Вільямсон** (1955–) — професор логіки в Оксфорді.\n\nКритика традиційного визначення: воно **помилково** припускає, що знання можна **розкласти** на простіші частини (переконання, істина, обґрунтування) і що це **гібридний** стан (психічний + непсихічний).\n\n**Теза:** знання — це **цілком психічний стан**, у якому ми перебуваємо, коли наші думки **правильно відображають світ**.\n\nДля Вільямсона знання — **найбазовіший епістемічний стан**: **невизначуваний** і **нерозкладний** (як поняття «матерія»).\n\nАле він не лише «в голові»: він залежить і від **зовнішнього світу**. Я можу знати, що кава гаряча, лише якщо вона **справді** гаряча." }
+        "en": {
+          "title": "Williamson: knowledge as a mental state",
+          "body": "**Timothy Williamson** (1955–) is a professor of Logic at Oxford.\n\nCriticism of the traditional definition: it **wrongly** assumes that knowledge can be **analysed** into more basic parts (belief, truth, justification) and that it is a **hybrid** state (mental + non-mental).\n\n**Thesis:** knowledge is an **entirely mental state**, which we are in when our thoughts **correctly represent the world**.\n\nFor Williamson, knowledge is the **most basic epistemic state**: **indefinable** and **unanalysable** (like the concept of \"matter\").\n\nBut it is not only \"inside the head\": it also depends on the **external world**. I can only know the coffee is hot if it **really** is hot."
+        },
+        "uk": {
+          "title": "Вільямсон: знання як психічний стан",
+          "body": "**Тімоті Вільямсон** (1955–) — професор логіки в Оксфорді.\n\nКритика традиційного визначення: воно **помилково** припускає, що знання можна **розкласти** на простіші частини (переконання, істина, обґрунтування) і що це **гібридний** стан (психічний + непсихічний).\n\n**Теза:** знання — це **цілком психічний стан**, у якому ми перебуваємо, коли наші думки **правильно відображають світ**.\n\nДля Вільямсона знання — **найбазовіший епістемічний стан**: **невизначуваний** і **нерозкладний** (як поняття «матерія»).\n\nАле він не лише «в голові»: він залежить і від **зовнішнього світу**. Я можу знати, що кава гаряча, лише якщо вона **справді** гаряча."
+        }
       }
     },
     {
       "id": "1.1-17",
       "title": "Tradicional vs. Williamson",
+      "viz": "williamson",
       "body": "**Definição tradicional:**\n- O conhecimento **analisa-se** em conceitos mais elementares: crença, verdade e justificação.\n- É um estado **mental** (crença e justificação) + um estado **não mental** (verdade).\n\n**Williamson:**\n- O conhecimento é o estado epistémico **mais básico** (inanalisável e indefinível).\n- É **inteiramente** um estado mental (também determinado pelo mundo exterior).",
       "tr": {
-        "en": { "title": "Traditional vs. Williamson", "body": "**Traditional definition:**\n- Knowledge **can be analysed** into more elementary concepts: belief, truth and justification.\n- It is a **mental** state (belief and justification) + a **non-mental** state (truth).\n\n**Williamson:**\n- Knowledge is the **most basic** epistemic state (unanalysable and indefinable).\n- It is **entirely** a mental state (also determined by the external world)." },
-        "uk": { "title": "Традиційне визначення vs. Вільямсон", "body": "**Традиційне визначення:**\n- Знання **розкладається** на простіші поняття: переконання, істину й обґрунтування.\n- Це **психічний** стан (переконання й обґрунтування) + **непсихічний** стан (істина).\n\n**Вільямсон:**\n- Знання — **найбазовіший** епістемічний стан (нерозкладний і невизначуваний).\n- Це **цілком** психічний стан (який також визначається зовнішнім світом)." }
+        "en": {
+          "title": "Traditional vs. Williamson",
+          "body": "**Traditional definition:**\n- Knowledge **can be analysed** into more elementary concepts: belief, truth and justification.\n- It is a **mental** state (belief and justification) + a **non-mental** state (truth).\n\n**Williamson:**\n- Knowledge is the **most basic** epistemic state (unanalysable and indefinable).\n- It is **entirely** a mental state (also determined by the external world)."
+        },
+        "uk": {
+          "title": "Традиційне визначення vs. Вільямсон",
+          "body": "**Традиційне визначення:**\n- Знання **розкладається** на простіші поняття: переконання, істину й обґрунтування.\n- Це **психічний** стан (переконання й обґрунтування) + **непсихічний** стан (істина).\n\n**Вільямсон:**\n- Знання — **найбазовіший** епістемічний стан (нерозкладний і невизначуваний).\n- Це **цілком** психічний стан (який також визначається зовнішнім світом)."
+        }
       }
     },
     {
       "id": "1.1-18",
       "title": "Aplicação: fake news",
+      "viz": "fakenews",
       "body": "Em 2021, Cristiano Ronaldo afastou duas garrafas de Coca-Cola numa conferência de imprensa. Espalhou-se a notícia de que a Coca-Cola **perdeu 4 mil milhões de dólares** por causa disso.\n\nAs ações desceram mesmo (crença **verdadeira**), e o gesto foi visto por milhões (crença **justificada**). Mas a descida aconteceu **antes** do gesto e por outras razões. É uma **notícia falsa**, não conhecimento.\n\nParece um **contraexemplo de Gettier**: a justificação não se baseia no que torna a crença verdadeira.\n\nUm estudo do MIT (2018) mostrou que as notícias falsas se espalham **mais depressa** do que as verdadeiras.",
       "tr": {
-        "en": { "title": "Application: fake news", "body": "In 2021, Cristiano Ronaldo moved two Coca-Cola bottles away at a press conference. News spread that Coca-Cola **lost 4 billion dollars** because of it.\n\nThe shares really did fall (**true** belief), and millions saw the gesture (**justified** belief). But the drop happened **before** the gesture and for other reasons. It is **fake news**, not knowledge.\n\nIt looks like a **Gettier counterexample**: the justification is not based on what makes the belief true.\n\nAn MIT study (2018) showed that fake news spreads **faster** than true news." },
-        "uk": { "title": "Застосування: фейкові новини", "body": "У 2021 році Кріштіану Роналду на пресконференції відсунув дві пляшки Coca-Cola. Поширилася новина, що через це Coca-Cola **втратила 4 млрд доларів**.\n\nАкції справді впали (**істинне** переконання), і жест бачили мільйони (**обґрунтоване** переконання). Але падіння сталося **до** жесту і з інших причин. Це **фейкова новина**, а не знання.\n\nЦе схоже на **контрприклад Ґеттієра**: обґрунтування не спирається на те, що робить переконання істинним.\n\nДослідження MIT (2018) показало, що фейки поширюються **швидше**, ніж правдиві новини." }
+        "en": {
+          "title": "Application: fake news",
+          "body": "In 2021, Cristiano Ronaldo moved two Coca-Cola bottles away at a press conference. News spread that Coca-Cola **lost 4 billion dollars** because of it.\n\nThe shares really did fall (**true** belief), and millions saw the gesture (**justified** belief). But the drop happened **before** the gesture and for other reasons. It is **fake news**, not knowledge.\n\nIt looks like a **Gettier counterexample**: the justification is not based on what makes the belief true.\n\nAn MIT study (2018) showed that fake news spreads **faster** than true news."
+        },
+        "uk": {
+          "title": "Застосування: фейкові новини",
+          "body": "У 2021 році Кріштіану Роналду на пресконференції відсунув дві пляшки Coca-Cola. Поширилася новина, що через це Coca-Cola **втратила 4 млрд доларів**.\n\nАкції справді впали (**істинне** переконання), і жест бачили мільйони (**обґрунтоване** переконання). Але падіння сталося **до** жесту і з інших причин. Це **фейкова новина**, а не знання.\n\nЦе схоже на **контрприклад Ґеттієра**: обґрунтування не спирається на те, що робить переконання істинним.\n\nДослідження MIT (2018) показало, що фейки поширюються **швидше**, ніж правдиві новини."
+        }
       }
     }
   ]

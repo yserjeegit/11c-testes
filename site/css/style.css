@@ -208,3 +208,10 @@ footer { color: var(--muted); font-size: 13px; text-align: center; padding: 30px
   .card { padding: 20px 18px; }
   .tfopts { flex-direction: column; }
 }
+
+/* ---------- Diagrams ---------- */
+.viz-wrap { margin: 0 0 16px; background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 12px; }
+.viz-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.viz { display: block; width: 100%; height: auto; min-width: 540px; }
+.viz-hint { display: none; font-size: 12px; color: var(--muted); text-align: center; margin-top: 6px; }
+@media (max-width: 600px) { .viz-hint { display: block; } }

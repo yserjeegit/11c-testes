@@ -6,82 +6,145 @@
     {
       "id": "1.2-01",
       "title": "O problema: como justificamos as nossas crenças?",
+      "viz": "livro",
       "body": "Os filósofos admitem **duas fontes de justificação**:\n- a **razão** (ou pensamento) → conhecimento **a priori**;\n- a **experiência** (os sentidos) → conhecimento **a posteriori**.\n\nExemplo (Dan O’Brien): pega num livro retangular.\n- Para saber a **cor** da capa, tens de **olhar** → experiência.\n- Para saber **quantos lados** tem, basta **pensar** no que é um retângulo → razão.",
       "tr": {
-        "en": { "title": "The problem: how do we justify our beliefs?", "body": "Philosophers accept **two sources of justification**:\n- **reason** (or thought) → **a priori** knowledge;\n- **experience** (the senses) → **a posteriori** knowledge.\n\nExample (Dan O’Brien): take a rectangular book.\n- To know the **colour** of the cover, you must **look** → experience.\n- To know **how many sides** it has, you only need to **think** about what a rectangle is → reason." },
-        "uk": { "title": "Проблема: як ми обґрунтовуємо переконання?", "body": "Філософи визнають **два джерела обґрунтування**:\n- **розум** (мислення) → знання **a priori**;\n- **досвід** (органи чуття) → знання **a posteriori**.\n\nПриклад (Ден О’Браєн): візьми прямокутну книжку.\n- Щоб знати **колір** обкладинки, треба **подивитися** → досвід.\n- Щоб знати, **скільки сторін** вона має, досить **подумати**, що таке прямокутник → розум." }
+        "en": {
+          "title": "The problem: how do we justify our beliefs?",
+          "body": "Philosophers accept **two sources of justification**:\n- **reason** (or thought) → **a priori** knowledge;\n- **experience** (the senses) → **a posteriori** knowledge.\n\nExample (Dan O’Brien): take a rectangular book.\n- To know the **colour** of the cover, you must **look** → experience.\n- To know **how many sides** it has, you only need to **think** about what a rectangle is → reason."
+        },
+        "uk": {
+          "title": "Проблема: як ми обґрунтовуємо переконання?",
+          "body": "Філософи визнають **два джерела обґрунтування**:\n- **розум** (мислення) → знання **a priori**;\n- **досвід** (органи чуття) → знання **a posteriori**.\n\nПриклад (Ден О’Браєн): візьми прямокутну книжку.\n- Щоб знати **колір** обкладинки, треба **подивитися** → досвід.\n- Щоб знати, **скільки сторін** вона має, досить **подумати**, що таке прямокутник → розум."
+        }
       }
     },
     {
       "id": "1.2-02",
       "title": "Conhecimento a priori",
+      "viz": "apriori",
       "body": "Um conhecimento é **a priori** se o podemos adquirir **apenas com o pensamento** e **independentemente da experiência**.\n\nA fonte de justificação é a **razão**. Não precisamos dos sentidos.\n\nExemplos:\n- 2 + 2 = 4\n- «A metade de quatro é dois.»\n- O triângulo tem três lados.\n- Os solteiros não são casados.",
       "tr": {
-        "en": { "title": "A priori knowledge", "body": "Knowledge is **a priori** if we can acquire it **through thought alone** and **independently of experience**.\n\nThe source of justification is **reason**. We don't need the senses.\n\nExamples:\n- 2 + 2 = 4\n- \"Half of four is two.\"\n- A triangle has three sides.\n- Bachelors are not married." },
-        "uk": { "title": "Знання a priori", "body": "Знання є **a priori**, якщо ми можемо здобути його **лише мисленням** і **незалежно від досвіду**.\n\nДжерело обґрунтування — **розум**. Органи чуття не потрібні.\n\nПриклади:\n- 2 + 2 = 4\n- «Половина від чотирьох — два».\n- Трикутник має три сторони.\n- Неодружені не перебувають у шлюбі." }
+        "en": {
+          "title": "A priori knowledge",
+          "body": "Knowledge is **a priori** if we can acquire it **through thought alone** and **independently of experience**.\n\nThe source of justification is **reason**. We don't need the senses.\n\nExamples:\n- 2 + 2 = 4\n- \"Half of four is two.\"\n- A triangle has three sides.\n- Bachelors are not married."
+        },
+        "uk": {
+          "title": "Знання a priori",
+          "body": "Знання є **a priori**, якщо ми можемо здобути його **лише мисленням** і **незалежно від досвіду**.\n\nДжерело обґрунтування — **розум**. Органи чуття не потрібні.\n\nПриклади:\n- 2 + 2 = 4\n- «Половина від чотирьох — два».\n- Трикутник має три сторони.\n- Неодружені не перебувають у шлюбі."
+        }
       }
     },
     {
       "id": "1.2-03",
       "title": "Conhecimento a posteriori",
+      "viz": "fontes",
       "body": "Um conhecimento é **a posteriori** se **só** o podemos adquirir **pela experiência**.\n\nA fonte de justificação é a **experiência**: a informação que vem dos **sentidos** (visão, audição, tato, olfato, paladar). Também se chama **conhecimento empírico**.\n\nExemplos:\n- A neve é branca.\n- O Pedro é solteiro.\n- Em Portugal, fala-se português.\n- O metal dilata com o calor.",
       "tr": {
-        "en": { "title": "A posteriori knowledge", "body": "Knowledge is **a posteriori** if we can **only** acquire it **through experience**.\n\nThe source of justification is **experience**: information from the **senses** (sight, hearing, touch, smell, taste). It is also called **empirical knowledge**.\n\nExamples:\n- Snow is white.\n- Pedro is single.\n- In Portugal, people speak Portuguese.\n- Metal expands with heat." },
-        "uk": { "title": "Знання a posteriori", "body": "Знання є **a posteriori**, якщо ми можемо здобути його **тільки з досвіду**.\n\nДжерело обґрунтування — **досвід**: інформація від **органів чуття** (зір, слух, дотик, нюх, смак). Його ще називають **емпіричним знанням**.\n\nПриклади:\n- Сніг білий.\n- Педру неодружений.\n- У Португалії розмовляють португальською.\n- Метал розширюється від нагрівання." }
+        "en": {
+          "title": "A posteriori knowledge",
+          "body": "Knowledge is **a posteriori** if we can **only** acquire it **through experience**.\n\nThe source of justification is **experience**: information from the **senses** (sight, hearing, touch, smell, taste). It is also called **empirical knowledge**.\n\nExamples:\n- Snow is white.\n- Pedro is single.\n- In Portugal, people speak Portuguese.\n- Metal expands with heat."
+        },
+        "uk": {
+          "title": "Знання a posteriori",
+          "body": "Знання є **a posteriori**, якщо ми можемо здобути його **тільки з досвіду**.\n\nДжерело обґрунтування — **досвід**: інформація від **органів чуття** (зір, слух, дотик, нюх, смак). Його ще називають **емпіричним знанням**.\n\nПриклади:\n- Сніг білий.\n- Педру неодружений.\n- У Португалії розмовляють португальською.\n- Метал розширюється від нагрівання."
+        }
       }
     },
     {
       "id": "1.2-04",
       "title": "Cuidado: conceitos vs. justificação",
+      "viz": "conceito",
       "body": "A experiência pode ter **um papel** no conhecimento a priori.\n\nExemplo: «Um objeto azul é colorido» é **a priori** — não precisamos de olhar para nenhum objeto. Mas os **conceitos** de «cor» e «azul» foram aprendidos pela **experiência**.\n\nO que conta é **como justificamos** a proposição, e **não** como aprendemos os conceitos.\n\nPor isso, a frase «Se adquiri um conceito pela experiência, todo o conhecimento com esse conceito é a posteriori» é **falsa**.\n\nOutra dica: usar uma máquina de calcular dá-te o resultado **a posteriori**, mas o conhecimento matemático **é a priori**, porque **pode** ser obtido só com o pensamento.",
       "tr": {
-        "en": { "title": "Careful: concepts vs. justification", "body": "Experience can play **a role** in a priori knowledge.\n\nExample: \"A blue object is coloured\" is **a priori** — we don't need to look at any object. But the **concepts** \"colour\" and \"blue\" were learned through **experience**.\n\nWhat matters is **how we justify** the proposition, **not** how we learned the concepts.\n\nSo the sentence \"If I acquired a concept through experience, all knowledge using that concept is a posteriori\" is **false**.\n\nAnother tip: using a calculator gives you the result **a posteriori**, but mathematical knowledge **is a priori**, because it **can** be obtained by thought alone." },
-        "uk": { "title": "Увага: поняття vs. обґрунтування", "body": "Досвід може відігравати **певну роль** у знанні a priori.\n\nПриклад: «Синій предмет кольоровий» — це **a priori**, не треба дивитися на жоден предмет. Але **поняття** «колір» і «синій» ми засвоїли з **досвіду**.\n\nВажливо, **як ми обґрунтовуємо** твердження, а **не** як ми засвоїли поняття.\n\nТому твердження «Якщо я здобув поняття з досвіду, усе знання з цим поняттям — a posteriori» є **хибним**.\n\nЩе порада: калькулятор дає результат **a posteriori**, але математичне знання **є a priori**, бо його **можна** здобути лише мисленням." }
+        "en": {
+          "title": "Careful: concepts vs. justification",
+          "body": "Experience can play **a role** in a priori knowledge.\n\nExample: \"A blue object is coloured\" is **a priori** — we don't need to look at any object. But the **concepts** \"colour\" and \"blue\" were learned through **experience**.\n\nWhat matters is **how we justify** the proposition, **not** how we learned the concepts.\n\nSo the sentence \"If I acquired a concept through experience, all knowledge using that concept is a posteriori\" is **false**.\n\nAnother tip: using a calculator gives you the result **a posteriori**, but mathematical knowledge **is a priori**, because it **can** be obtained by thought alone."
+        },
+        "uk": {
+          "title": "Увага: поняття vs. обґрунтування",
+          "body": "Досвід може відігравати **певну роль** у знанні a priori.\n\nПриклад: «Синій предмет кольоровий» — це **a priori**, не треба дивитися на жоден предмет. Але **поняття** «колір» і «синій» ми засвоїли з **досвіду**.\n\nВажливо, **як ми обґрунтовуємо** твердження, а **не** як ми засвоїли поняття.\n\nТому твердження «Якщо я здобув поняття з досвіду, усе знання з цим поняттям — a posteriori» є **хибним**.\n\nЩе порада: калькулятор дає результат **a posteriori**, але математичне знання **є a priori**, бо його **можна** здобути лише мисленням."
+        }
       }
     },
     {
       "id": "1.2-05",
       "title": "Racionalismo e empirismo: a origem do conhecimento",
+      "viz": "historia",
       "body": "Qual é a fonte **fundamental**: a razão ou a experiência? É esta a discussão entre racionalistas e empiristas.\n\n**Racionalismo** (séc. XVII): **Descartes**, Leibniz, Espinosa, Malebranche. A **razão** é a fonte e origem principal do conhecimento.\n\n**Empirismo** inglês (séc. XVIII): **Locke**, Berkeley, **Hume**. Todos os conhecimentos vêm, em última análise, **dos sentidos**, da experiência sensível.\n\nO empirismo surgiu como **resposta** ao racionalismo.",
       "tr": {
-        "en": { "title": "Rationalism and empiricism: the origin of knowledge", "body": "Which source is **fundamental**: reason or experience? That is the debate between rationalists and empiricists.\n\n**Rationalism** (17th c.): **Descartes**, Leibniz, Spinoza, Malebranche. **Reason** is the main source and origin of knowledge.\n\nEnglish **empiricism** (18th c.): **Locke**, Berkeley, **Hume**. All knowledge ultimately comes **from the senses**, from sensory experience.\n\nEmpiricism arose as a **response** to rationalism." },
-        "uk": { "title": "Раціоналізм і емпіризм: походження знання", "body": "Яке джерело **основне**: розум чи досвід? Саме про це сперечаються раціоналісти й емпірики.\n\n**Раціоналізм** (XVII ст.): **Декарт**, Лейбніц, Спіноза, Мальбранш. **Розум** — головне джерело й походження знання.\n\nАнглійський **емпіризм** (XVIII ст.): **Локк**, Берклі, **Юм**. Усе знання зрештою походить **від чуттів**, із чуттєвого досвіду.\n\nЕмпіризм виник як **відповідь** на раціоналізм." }
+        "en": {
+          "title": "Rationalism and empiricism: the origin of knowledge",
+          "body": "Which source is **fundamental**: reason or experience? That is the debate between rationalists and empiricists.\n\n**Rationalism** (17th c.): **Descartes**, Leibniz, Spinoza, Malebranche. **Reason** is the main source and origin of knowledge.\n\nEnglish **empiricism** (18th c.): **Locke**, Berkeley, **Hume**. All knowledge ultimately comes **from the senses**, from sensory experience.\n\nEmpiricism arose as a **response** to rationalism."
+        },
+        "uk": {
+          "title": "Раціоналізм і емпіризм: походження знання",
+          "body": "Яке джерело **основне**: розум чи досвід? Саме про це сперечаються раціоналісти й емпірики.\n\n**Раціоналізм** (XVII ст.): **Декарт**, Лейбніц, Спіноза, Мальбранш. **Розум** — головне джерело й походження знання.\n\nАнглійський **емпіризм** (XVIII ст.): **Локк**, Берклі, **Юм**. Усе знання зрештою походить **від чуттів**, із чуттєвого досвіду.\n\nЕмпіризм виник як **відповідь** на раціоналізм."
+        }
       }
     },
     {
       "id": "1.2-06",
       "title": "Racionalismo",
+      "viz": "balanca:racionalismo",
       "body": "**Teses:**\n- O conhecimento tem um **fundamento racional**: as crenças básicas vêm da **razão**.\n- Há crenças **sobre o mundo** que podem ser justificadas **a priori**.\n\nO racionalismo dá ao conhecimento **a priori** um papel **fundamental** e **desvaloriza os sentidos**.\n\nO primado está na **razão**, que, **por si só**, garante a aquisição e a justificação do conhecimento.",
       "tr": {
-        "en": { "title": "Rationalism", "body": "**Theses:**\n- Knowledge has a **rational foundation**: basic beliefs come from **reason**.\n- There are beliefs **about the world** that can be justified **a priori**.\n\nRationalism gives **a priori** knowledge a **fundamental** role and **downplays the senses**.\n\nPrimacy belongs to **reason**, which **by itself** guarantees the acquisition and justification of knowledge." },
-        "uk": { "title": "Раціоналізм", "body": "**Тези:**\n- Знання має **раціональну основу**: базові переконання походять від **розуму**.\n- Є переконання **про світ**, які можна обґрунтувати **a priori**.\n\nРаціоналізм надає знанню **a priori** **основну** роль і **применшує роль чуттів**.\n\nПершість належить **розуму**, який **сам по собі** гарантує здобуття й обґрунтування знання." }
+        "en": {
+          "title": "Rationalism",
+          "body": "**Theses:**\n- Knowledge has a **rational foundation**: basic beliefs come from **reason**.\n- There are beliefs **about the world** that can be justified **a priori**.\n\nRationalism gives **a priori** knowledge a **fundamental** role and **downplays the senses**.\n\nPrimacy belongs to **reason**, which **by itself** guarantees the acquisition and justification of knowledge."
+        },
+        "uk": {
+          "title": "Раціоналізм",
+          "body": "**Тези:**\n- Знання має **раціональну основу**: базові переконання походять від **розуму**.\n- Є переконання **про світ**, які можна обґрунтувати **a priori**.\n\nРаціоналізм надає знанню **a priori** **основну** роль і **применшує роль чуттів**.\n\nПершість належить **розуму**, який **сам по собі** гарантує здобуття й обґрунтування знання."
+        }
       }
     },
     {
       "id": "1.2-07",
       "title": "Empirismo",
+      "viz": "balanca:empirismo",
       "body": "**Teses:**\n- O conhecimento tem um **fundamento empírico**: as crenças básicas vêm da **experiência**.\n- O conhecimento a priori **não é substancial** (não nos diz nada sobre o mundo).\n\nO empirismo dá o papel fundamental à **experiência** e aos **sentidos**.\n\nOs empiristas valorizam o conhecimento **a posteriori** e **desvalorizam** o conhecimento **a priori**: para eles, é pouco interessante, porque nada nos diz sobre o mundo.",
       "tr": {
-        "en": { "title": "Empiricism", "body": "**Theses:**\n- Knowledge has an **empirical foundation**: basic beliefs come from **experience**.\n- A priori knowledge is **not substantial** (it tells us nothing about the world).\n\nEmpiricism gives the fundamental role to **experience** and the **senses**.\n\nEmpiricists value **a posteriori** knowledge and **downplay a priori** knowledge: for them it is of little interest, because it tells us nothing about the world." },
-        "uk": { "title": "Емпіризм", "body": "**Тези:**\n- Знання має **емпіричну основу**: базові переконання походять із **досвіду**.\n- Знання a priori **не є змістовним** (нічого не каже нам про світ).\n\nЕмпіризм надає основну роль **досвіду** та **чуттям**.\n\nЕмпірики цінують знання **a posteriori** і **применшують** знання **a priori**: для них воно малоцікаве, бо нічого не повідомляє про світ." }
+        "en": {
+          "title": "Empiricism",
+          "body": "**Theses:**\n- Knowledge has an **empirical foundation**: basic beliefs come from **experience**.\n- A priori knowledge is **not substantial** (it tells us nothing about the world).\n\nEmpiricism gives the fundamental role to **experience** and the **senses**.\n\nEmpiricists value **a posteriori** knowledge and **downplay a priori** knowledge: for them it is of little interest, because it tells us nothing about the world."
+        },
+        "uk": {
+          "title": "Емпіризм",
+          "body": "**Тези:**\n- Знання має **емпіричну основу**: базові переконання походять із **досвіду**.\n- Знання a priori **не є змістовним** (нічого не каже нам про світ).\n\nЕмпіризм надає основну роль **досвіду** та **чуттям**.\n\nЕмпірики цінують знання **a posteriori** і **применшують** знання **a priori**: для них воно малоцікаве, бо нічого не повідомляє про світ."
+        }
       }
     },
     {
       "id": "1.2-08",
       "title": "Fundacionalismo",
+      "viz": "piramide",
       "body": "**Tese:** o conhecimento está fundado em **crenças básicas** (racionais ou empíricas).\n\nO fundacionalismo diz que o conhecimento assenta em **fundamentos certos, seguros e indubitáveis**. O conhecimento é como uma **pirâmide**: as crenças básicas são a base, e as outras crenças constroem-se sobre ela.\n\nDuas ideias:\n- 1. **Algumas** crenças justificadas são **básicas**: justificam-se sem precisar de outra crença.\n- 2. **Todas as outras** crenças justificadas **derivam** das crenças básicas.\n\nTanto o **racionalismo** (base na razão) como o **empirismo** (base na experiência) são **fundacionalistas**.\n\nPara um fundacionalista, sem esta base **não seria possível justificar nenhuma crença**.",
       "tr": {
-        "en": { "title": "Foundationalism", "body": "**Thesis:** knowledge is founded on **basic beliefs** (rational or empirical).\n\nFoundationalism says knowledge rests on **certain, secure and indubitable foundations**. Knowledge is like a **pyramid**: basic beliefs are the base, and other beliefs are built on top.\n\nTwo ideas:\n- 1. **Some** justified beliefs are **basic**: they are justified without needing another belief.\n- 2. **All other** justified beliefs **derive** from basic beliefs.\n\nBoth **rationalism** (base in reason) and **empiricism** (base in experience) are **foundationalist**.\n\nFor a foundationalist, without this base **it would be impossible to justify any belief**." },
-        "uk": { "title": "Фундаціоналізм", "body": "**Теза:** знання ґрунтується на **базових переконаннях** (раціональних або емпіричних).\n\nФундаціоналізм стверджує, що знання спирається на **певні, надійні й безсумнівні основи**. Знання — як **піраміда**: базові переконання — це фундамент, а інші будуються на ньому.\n\nДві ідеї:\n- 1. **Деякі** обґрунтовані переконання є **базовими**: вони обґрунтовані без потреби в іншому переконанні.\n- 2. **Усі інші** обґрунтовані переконання **походять** від базових.\n\nІ **раціоналізм** (основа в розумі), і **емпіризм** (основа в досвіді) — **фундаціоналістські** теорії.\n\nДля фундаціоналіста без цієї основи **неможливо було б обґрунтувати жодне переконання**." }
+        "en": {
+          "title": "Foundationalism",
+          "body": "**Thesis:** knowledge is founded on **basic beliefs** (rational or empirical).\n\nFoundationalism says knowledge rests on **certain, secure and indubitable foundations**. Knowledge is like a **pyramid**: basic beliefs are the base, and other beliefs are built on top.\n\nTwo ideas:\n- 1. **Some** justified beliefs are **basic**: they are justified without needing another belief.\n- 2. **All other** justified beliefs **derive** from basic beliefs.\n\nBoth **rationalism** (base in reason) and **empiricism** (base in experience) are **foundationalist**.\n\nFor a foundationalist, without this base **it would be impossible to justify any belief**."
+        },
+        "uk": {
+          "title": "Фундаціоналізм",
+          "body": "**Теза:** знання ґрунтується на **базових переконаннях** (раціональних або емпіричних).\n\nФундаціоналізм стверджує, що знання спирається на **певні, надійні й безсумнівні основи**. Знання — як **піраміда**: базові переконання — це фундамент, а інші будуються на ньому.\n\nДві ідеї:\n- 1. **Деякі** обґрунтовані переконання є **базовими**: вони обґрунтовані без потреби в іншому переконанні.\n- 2. **Усі інші** обґрунтовані переконання **походять** від базових.\n\nІ **раціоналізм** (основа в розумі), і **емпіризм** (основа в досвіді) — **фундаціоналістські** теорії.\n\nДля фундаціоналіста без цієї основи **неможливо було б обґрунтувати жодне переконання**."
+        }
       }
     },
     {
       "id": "1.2-09",
       "title": "Crenças básicas e não básicas",
+      "viz": "fundcoer",
       "body": "- **Crenças básicas**: **autojustificam-se** (justificam-se a si mesmas). Tradicionalmente, são vistas como **infalíveis** (não podem estar erradas), **incorrigíveis** (não podem ser refutadas) e **indubitáveis** (não podem ser postas em dúvida).\n- **Crenças não básicas**: são **justificadas por outras crenças**.\n\nHá outro modelo, oposto ao fundacionalismo: o **coerentismo**. Para o coerentismo, **não há** crenças básicas: uma crença justifica-se pela sua **coerência** com as outras crenças do mesmo sistema.",
       "tr": {
-        "en": { "title": "Basic and non-basic beliefs", "body": "- **Basic beliefs**: they are **self-justifying** (they justify themselves). Traditionally they are seen as **infallible** (cannot be wrong), **incorrigible** (cannot be refuted) and **indubitable** (cannot be doubted).\n- **Non-basic beliefs**: they are **justified by other beliefs**.\n\nThere is another model, opposed to foundationalism: **coherentism**. For coherentism there are **no** basic beliefs: a belief is justified by its **coherence** with the other beliefs in the same system." },
-        "uk": { "title": "Базові й небазові переконання", "body": "- **Базові переконання**: **самообґрунтовані** (обґрунтовують самі себе). Традиційно їх вважають **непомильними** (не можуть бути хибними), **невиправними** (не можна спростувати) і **безсумнівними** (не можна піддати сумніву).\n- **Небазові переконання**: **обґрунтовані іншими переконаннями**.\n\nІснує й інша модель, протилежна фундаціоналізму: **когерентизм**. Для когерентизму базових переконань **немає**: переконання обґрунтоване своєю **узгодженістю** з іншими переконаннями тієї ж системи." }
+        "en": {
+          "title": "Basic and non-basic beliefs",
+          "body": "- **Basic beliefs**: they are **self-justifying** (they justify themselves). Traditionally they are seen as **infallible** (cannot be wrong), **incorrigible** (cannot be refuted) and **indubitable** (cannot be doubted).\n- **Non-basic beliefs**: they are **justified by other beliefs**.\n\nThere is another model, opposed to foundationalism: **coherentism**. For coherentism there are **no** basic beliefs: a belief is justified by its **coherence** with the other beliefs in the same system."
+        },
+        "uk": {
+          "title": "Базові й небазові переконання",
+          "body": "- **Базові переконання**: **самообґрунтовані** (обґрунтовують самі себе). Традиційно їх вважають **непомильними** (не можуть бути хибними), **невиправними** (не можна спростувати) і **безсумнівними** (не можна піддати сумніву).\n- **Небазові переконання**: **обґрунтовані іншими переконаннями**.\n\nІснує й інша модель, протилежна фундаціоналізму: **когерентизм**. Для когерентизму базових переконань **немає**: переконання обґрунтоване своєю **узгодженістю** з іншими переконаннями тієї ж системи."
+        }
       }
     },
     {
@@ -89,8 +152,14 @@
       "title": "Resumo rápido",
       "body": "- **A priori**: fonte = razão. «O triângulo tem três lados.»\n- **A posteriori**: fonte = experiência. «A neve é branca.»\n- **Racionalismo**: crenças básicas vêm da razão; há conhecimento a priori sobre o mundo.\n- **Empirismo**: crenças básicas vêm da experiência; o a priori não é substancial.\n- **Fundacionalismo**: o conhecimento assenta em crenças básicas. Racionalismo e empirismo são fundacionalistas.\n- **Crenças básicas** justificam-se a si mesmas; **não básicas** são justificadas por outras.",
       "tr": {
-        "en": { "title": "Quick summary", "body": "- **A priori**: source = reason. \"A triangle has three sides.\"\n- **A posteriori**: source = experience. \"Snow is white.\"\n- **Rationalism**: basic beliefs come from reason; there is a priori knowledge about the world.\n- **Empiricism**: basic beliefs come from experience; the a priori is not substantial.\n- **Foundationalism**: knowledge rests on basic beliefs. Rationalism and empiricism are foundationalist.\n- **Basic beliefs** justify themselves; **non-basic** ones are justified by others." },
-        "uk": { "title": "Короткий підсумок", "body": "- **A priori**: джерело = розум. «Трикутник має три сторони».\n- **A posteriori**: джерело = досвід. «Сніг білий».\n- **Раціоналізм**: базові переконання — від розуму; є знання a priori про світ.\n- **Емпіризм**: базові переконання — з досвіду; a priori не є змістовним.\n- **Фундаціоналізм**: знання спирається на базові переконання. Раціоналізм і емпіризм — фундаціоналістські.\n- **Базові переконання** обґрунтовують самі себе; **небазові** — обґрунтовані іншими." }
+        "en": {
+          "title": "Quick summary",
+          "body": "- **A priori**: source = reason. \"A triangle has three sides.\"\n- **A posteriori**: source = experience. \"Snow is white.\"\n- **Rationalism**: basic beliefs come from reason; there is a priori knowledge about the world.\n- **Empiricism**: basic beliefs come from experience; the a priori is not substantial.\n- **Foundationalism**: knowledge rests on basic beliefs. Rationalism and empiricism are foundationalist.\n- **Basic beliefs** justify themselves; **non-basic** ones are justified by others."
+        },
+        "uk": {
+          "title": "Короткий підсумок",
+          "body": "- **A priori**: джерело = розум. «Трикутник має три сторони».\n- **A posteriori**: джерело = досвід. «Сніг білий».\n- **Раціоналізм**: базові переконання — від розуму; є знання a priori про світ.\n- **Емпіризм**: базові переконання — з досвіду; a priori не є змістовним.\n- **Фундаціоналізм**: знання спирається на базові переконання. Раціоналізм і емпіризм — фундаціоналістські.\n- **Базові переконання** обґрунтовують самі себе; **небазові** — обґрунтовані іншими."
+        }
       }
     }
   ]
