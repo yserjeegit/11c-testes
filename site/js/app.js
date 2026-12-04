@@ -1,6 +1,6 @@
 // 11C Testes — static single-page app (no build step).
 // Routes (hash): #/  ·  #/s/:subject  ·  #/s/:subject/u/:unit  ·  #/s/:subject/t/:test
-import { report, flush } from "./report.js";
+import { report, flush } from "./report.js?v=4";
 import { renderViz } from "./viz.js";
 
 const SUBJECTS = [
