@@ -1,5 +1,6 @@
 // 11C Testes — static single-page app (no build step).
 // Routes (hash): #/  ·  #/s/:subject  ·  #/s/:subject/u/:unit  ·  #/s/:subject/t/:test
+import { report, flush } from "./report.js";
 
 const SUBJECTS = [
   {
@@ -326,6 +327,16 @@ function runTest(s, t, tdata, unitIds, pool) {
     const R = results(); const prev = R[key];
     const isBest = !prev || pct > prev.pct || (pct === prev.pct && st.elapsed < prev.time);
     if (isBest) { R[key] = { pct, score: st.score, max: st.max, time: st.elapsed, date: new Date().toISOString().slice(0, 10) }; store.set("results", R); }
+    try {
+      const d = new Date(); const pad = (n) => String(n).padStart(2, "0");
+      report({
+        date: `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())} ${pad(d.getHours())}:${pad(d.getMinutes())}`,
+        subject: s.name, test: t.title, units: unitIds.join(", "),
+        score: st.score, max: st.max, pct, correct, total: qs.length,
+        time: fmtTime(st.elapsed), seconds: st.elapsed,
+        wrong: qs.filter((_, j) => st.res[j] === false).map((q) => `[${q.u}] ${q.q}`),
+      });
+    } catch (e) { console.warn("report failed", e); }
     const msg = pct >= 90 ? "Excelente! Dominas esta matéria." : pct >= 70 ? "Muito bem! Revê só os erros abaixo." : pct >= 50 ? "Bom começo. Revê os cartões e tenta outra vez." : "Podemos fazer melhor! Volta aos cartões e repete o teste.";
     const wrong = qs.filter((_, j) => st.res[j] === false);
 
@@ -374,3 +385,4 @@ async function route() {
 }
 window.addEventListener("hashchange", route);
 route();
+flush().catch(() => {});
