@@ -1,0 +1,119 @@
+{
+  "id": "9.2",
+  "title": "Conceitos necessários à Contabilidade Nacional",
+  "subtitle": "Território económico, residência, unidades e setores institucionais, ramos de atividade.",
+  "cards": [
+    {
+      "id": "9.2-01",
+      "title": "O quê, como e quando observar?",
+      "viz": "eco_estrutura",
+      "body": "Para medir a economia, a CN precisa de regras claras:\n- **Quem** é observado? Os **agentes económicos**, agrupados em **setores institucionais** (critério institucional) ou em **ramos de atividade** (critério funcional).\n- **Onde** está a fronteira da economia? Usa-se o **critério de residência** num **território económico**.\n- **O quê** se regista? As **operações** (sobre produtos, de distribuição/redistribuição do rendimento e financeiras) e o **património**.\n- **Como** se valoriza? Em **dinheiro** (tipos de valorização).\n\nA CN só mede o que se pode **medir em dinheiro**.",
+      "tr": {
+        "en": {
+          "title": "What, how and when to observe?",
+          "body": "To measure the economy, NA needs clear rules:\n- **Who** is observed? **Economic agents**, grouped into **institutional sectors** (institutional criterion) or into **industries** (functional criterion).\n- **Where** is the border of the economy? The **residence criterion** within an **economic territory** is used.\n- **What** is recorded? **Transactions** (on products, distribution/redistribution of income, and financial ones) and **assets**.\n- **How** is it valued? In **money** (types of valuation).\n\nNA only measures what can be **measured in money**."
+        },
+        "uk": {
+          "title": "Що, як і коли спостерігати?",
+          "body": "Щоб виміряти економіку, CN потрібні чіткі правила:\n- **Кого** спостерігають? **Економічних агентів**, згрупованих в **інституційні сектори** (інституційний критерій) або в **галузі діяльності** (функціональний критерій).\n- **Де** межа економіки? Використовують **критерій резидентства** на **економічній території**.\n- **Що** фіксують? **Операції** (з продуктами, розподілу/перерозподілу доходу та фінансові) і **майно**.\n- **Як** оцінюють? У **грошах** (види оцінки).\n\nCN вимірює лише те, що можна **виміряти в грошах**."
+        }
+      }
+    },
+    {
+      "id": "9.2-02",
+      "title": "Território económico",
+      "viz": "eco_territorio",
+      "body": "O **território económico** é todo o território ligado a um país **para efeitos económicos**. Inclui:\n- o território geográfico controlado pela administração do país;\n- as **zonas francas** (ex.: Zona Franca da Madeira);\n- o **espaço aéreo**, as **águas territoriais** e a **plataforma continental**;\n- os **enclaves** do país no estrangeiro: **embaixadas, consulados, bases militares** e científicas;\n- jazigos (petróleo, gás) em águas internacionais explorados por residentes.\n\nAtenção: os enclaves de **outros países** em Portugal **não** são território económico português. Ex.: a **base das Lajes** (Açores) é território económico dos **EUA**.",
+      "tr": {
+        "en": {
+          "title": "Economic territory",
+          "body": "The **economic territory** is all the territory linked to a country **for economic purposes**. It includes:\n- the geographic territory controlled by the country's administration;\n- **free zones** (e.g. Madeira Free Zone);\n- the **airspace**, **territorial waters** and **continental shelf**;\n- the country's **enclaves** abroad: **embassies, consulates, military** and scientific **bases**;\n- deposits (oil, gas) in international waters operated by residents.\n\nCareful: enclaves of **other countries** in Portugal are **not** Portuguese economic territory. E.g. the **Lajes base** (Azores) is economic territory of the **USA**."
+        },
+        "uk": {
+          "title": "Економічна територія",
+          "body": "**Економічна територія** — це вся територія, пов'язана з країною **для економічних цілей**. Вона охоплює:\n- географічну територію під управлінням держави;\n- **вільні економічні зони** (напр., вільна зона Мадейри);\n- **повітряний простір**, **територіальні води** і **континентальний шельф**;\n- **анклави** країни за кордоном: **посольства, консульства, військові** та наукові **бази**;\n- родовища (нафта, газ) у міжнародних водах, які розробляють резиденти.\n\nУвага: анклави **інших країн** у Португалії **не є** португальською економічною територією. Напр., **база Лажеш** (Азори) — економічна територія **США**."
+        }
+      }
+    },
+    {
+      "id": "9.2-03",
+      "title": "Residente e não residente",
+      "viz": "eco_residente",
+      "body": "Uma unidade é **residente** se tem o seu **centro de interesse económico** num território económico e aí faz operações de forma **duradoura** — **pelo menos um ano**.\n\nÉ **não residente** quem:\n- tem o centro de interesse **fora** do território;\n- está no território **menos de um ano**;\n- é um **organismo internacional** (ex.: Banco Europeu de Investimento).\n\nContinua **residente** em Portugal a família que tem cá o seu centro de interesse, mesmo que alguém esteja fora: **estudante** no estrangeiro (mesmo mais de 1 ano), trabalhador **sazonal**, tripulante, férias, doença…\n\n**Residência ≠ nacionalidade!** Um estrangeiro pode ser residente em Portugal.",
+      "tr": {
+        "en": {
+          "title": "Resident and non-resident",
+          "body": "A unit is **resident** if it has its **centre of economic interest** in an economic territory and carries out transactions there on a **lasting** basis — **at least one year**.\n\nA **non-resident** is one who:\n- has the centre of interest **outside** the territory;\n- has been in the territory **less than one year**;\n- is an **international organisation** (e.g. European Investment Bank).\n\nA family whose centre of interest is in Portugal **stays resident** even if someone is away: a **student** abroad (even for more than 1 year), a **seasonal** worker, crew member, holidays, illness…\n\n**Residence ≠ nationality!** A foreigner can be resident in Portugal."
+        },
+        "uk": {
+          "title": "Резидент і нерезидент",
+          "body": "Одиниця є **резидентом**, якщо її **центр економічних інтересів** розташований на економічній території і вона здійснює там операції **тривало** — **щонайменше один рік**.\n\n**Нерезидент** — це той, хто:\n- має центр інтересів **поза** територією;\n- перебуває на території **менше одного року**;\n- є **міжнародною організацією** (напр., Європейський інвестиційний банк).\n\nСім'я, центр інтересів якої в Португалії, **залишається резидентом**, навіть якщо хтось відсутній: **студент** за кордоном (навіть понад 1 рік), **сезонний** працівник, член екіпажу, відпустка, хвороба…\n\n**Резидентство ≠ громадянство!** Іноземець може бути резидентом Португалії."
+        }
+      }
+    },
+    {
+      "id": "9.2-04",
+      "title": "Unidade institucional",
+      "viz": "eco_unidade",
+      "body": "A **unidade institucional** é um **centro elementar de decisão económica** (ex.: a tua escola, a tua família, uma oficina).\n\nUma unidade residente é uma unidade institucional se:\n- tem **autonomia de decisão** na sua função principal (pode ter bens, fazer contratos, pedir empréstimos, é responsável perante a lei);\n- tem (ou pode ter) uma **contabilidade completa**.\n\nUma unidade institucional pode ter várias **UAE locais** (unidades de atividade económica a nível local), mas cada UAE local pertence a **uma só** unidade institucional.\n\nA CN não olha para cada unidade sozinha: junta as que se **comportam de forma semelhante** em **setores institucionais**.",
+      "tr": {
+        "en": {
+          "title": "Institutional unit",
+          "body": "An **institutional unit** is an **elementary centre of economic decision** (e.g. your school, your family, a garage).\n\nA resident unit is an institutional unit if:\n- it has **decision-making autonomy** in its main function (it can own assets, sign contracts, borrow, is responsible before the law);\n- it has (or could have) a **complete set of accounts**.\n\nAn institutional unit may have several **local KAUs** (local kind-of-activity units), but each local KAU belongs to **only one** institutional unit.\n\nNA does not look at each unit alone: it groups those that **behave in a similar way** into **institutional sectors**."
+        },
+        "uk": {
+          "title": "Інституційна одиниця",
+          "body": "**Інституційна одиниця** — це **елементарний центр ухвалення економічних рішень** (напр., твоя школа, твоя сім'я, автомайстерня).\n\nОдиниця-резидент є інституційною одиницею, якщо:\n- має **автономію рішень** у своїй основній функції (може володіти майном, укладати договори, брати кредити, відповідає перед законом);\n- має (або може мати) **повний бухгалтерський облік**.\n\nІнституційна одиниця може мати кілька **місцевих UAE** (одиниць економічної діяльності на місцевому рівні), але кожна місцева UAE належить **лише одній** інституційній одиниці.\n\nCN не розглядає кожну одиницю окремо: вона об'єднує ті, що **поводяться схоже**, в **інституційні сектори**."
+        }
+      }
+    },
+    {
+      "id": "9.2-05",
+      "title": "Como se escolhe o setor institucional?",
+      "viz": "eco_afetacao",
+      "body": "Um **setor institucional** é um conjunto de unidades institucionais com **comportamento económico semelhante**.\n\nPara saber o setor de uma unidade, faz estas perguntas pela ordem:\n- É **residente**? Não → **Resto do Mundo**.\n- É uma **família**? Sim → **Famílias**.\n- É produtor **mercantil** (vende no mercado)?\n- Não mercantil e controlado pelo Estado → **Administrações Públicas**; não mercantil privado → **ISFLSF**.\n- Mercantil: produz **serviços financeiros**? Sim → **Sociedades financeiras**; não → **Sociedades não financeiras** (públicas ou privadas).\n\nUma empresa do Estado que **vende no mercado** (ex.: RTP, CGD) **não** entra nas Administrações Públicas, mas sim nas **sociedades**.",
+      "tr": {
+        "en": {
+          "title": "How is the institutional sector chosen?",
+          "body": "An **institutional sector** is a group of institutional units with **similar economic behaviour**.\n\nTo find a unit's sector, ask these questions in order:\n- Is it **resident**? No → **Rest of the World**.\n- Is it a **household**? Yes → **Households**.\n- Is it a **market** producer (sells on the market)?\n- Non-market and controlled by the State → **General Government**; non-market private → **NPISHs**.\n- Market: does it produce **financial services**? Yes → **Financial corporations**; no → **Non-financial corporations** (public or private).\n\nA state company that **sells on the market** (e.g. RTP, CGD) does **not** go into General Government, but into **corporations**."
+        },
+        "uk": {
+          "title": "Як визначити інституційний сектор?",
+          "body": "**Інституційний сектор** — це сукупність інституційних одиниць зі **схожою економічною поведінкою**.\n\nЩоб визначити сектор одиниці, постав питання по черзі:\n- Чи є вона **резидентом**? Ні → **Решта світу**.\n- Чи це **домогосподарство (сім'я)**? Так → **Домогосподарства**.\n- Чи це **ринковий** виробник (продає на ринку)?\n- Неринковий і контрольований державою → **Сектор державного управління**; неринковий приватний → **НКОДГ (ISFLSF)**.\n- Ринковий: чи виробляє **фінансові послуги**? Так → **Фінансові корпорації**; ні → **Нефінансові корпорації** (державні чи приватні).\n\nДержавне підприємство, що **продає на ринку** (напр., RTP, CGD), **не** належить до державного управління, а до **корпорацій**."
+        }
+      }
+    },
+    {
+      "id": "9.2-06",
+      "title": "Os setores institucionais",
+      "viz": "eco_setores",
+      "body": "**Sociedades não financeiras** — produtores mercantis de **bens e serviços não financeiros**. Recursos: **vendas**. Ex.: Pingo Doce, Autoeuropa, RTP.\n\n**Sociedades financeiras** — **intermediação financeira** (captar poupança e emprestar) e seguros. Recursos: serviços financeiros. Ex.: CGD, Millennium BCP, Banco de Portugal, seguradoras.\n\n**Administrações Públicas** — produtores **não mercantis** públicos (serviços grátis ou baratos) e **redistribuição** do rendimento. Recursos: **impostos e contribuições obrigatórias**. Ex.: Ministério da Saúde, câmaras municipais, Segurança Social.\n\n**Famílias** — **consumir**; também empresários em nome individual (cabeleireiro, advogado com recibos verdes). Recursos: salários, rendimentos, transferências.\n\n**ISFLSF** — instituições **sem fim lucrativo** ao serviço das famílias. Recursos: **contribuições voluntárias**. Ex.: bombeiros voluntários, IPSS, igrejas, sindicatos, partidos.\n\n**Resto do Mundo** — unidades **não residentes** que fazem operações com residentes.",
+      "tr": {
+        "en": {
+          "title": "The institutional sectors",
+          "body": "**Non-financial corporations** — market producers of **non-financial goods and services**. Resources: **sales**. E.g. Pingo Doce, Autoeuropa, RTP.\n\n**Financial corporations** — **financial intermediation** (collecting savings and lending) and insurance. Resources: financial services. E.g. CGD, Millennium BCP, Bank of Portugal, insurers.\n\n**General Government** — public **non-market** producers (free or cheap services) and income **redistribution**. Resources: **taxes and compulsory contributions**. E.g. Ministry of Health, municipal councils, Social Security.\n\n**Households** — **consumption**; also sole traders (hairdresser, self-employed lawyer). Resources: wages, income, transfers.\n\n**NPISHs** — **non-profit** institutions serving households. Resources: **voluntary contributions**. E.g. volunteer firefighters, charities, churches, trade unions, parties.\n\n**Rest of the World** — **non-resident** units that carry out transactions with residents."
+        },
+        "uk": {
+          "title": "Інституційні сектори",
+          "body": "**Нефінансові корпорації** — ринкові виробники **нефінансових товарів і послуг**. Ресурси: **продажі**. Напр.: Pingo Doce, Autoeuropa, RTP.\n\n**Фінансові корпорації** — **фінансове посередництво** (залучати заощадження й надавати кредити) і страхування. Ресурси: фінансові послуги. Напр.: CGD, Millennium BCP, Банк Португалії, страхові компанії.\n\n**Державне управління** — державні **неринкові** виробники (безкоштовні або дешеві послуги) і **перерозподіл** доходу. Ресурси: **податки й обов'язкові внески**. Напр.: Міністерство охорони здоров'я, муніципалітети, соціальне страхування.\n\n**Домогосподарства** — **споживання**; також індивідуальні підприємці (перукар, адвокат-фрилансер). Ресурси: зарплати, доходи, трансферти.\n\n**ISFLSF (НКОДГ)** — **неприбуткові** організації, що обслуговують домогосподарства. Ресурси: **добровільні внески**. Напр.: добровільні пожежники, благодійні організації (IPSS), церкви, профспілки, партії.\n\n**Решта світу** — **нерезиденти**, що здійснюють операції з резидентами."
+        }
+      }
+    },
+    {
+      "id": "9.2-07",
+      "title": "Ramos e setores de atividade",
+      "viz": "eco_ramos",
+      "body": "Para estudar **como se produz**, a CN divide a economia em **ramos de atividade**.\n\nUma **unidade de produção homogénea** faz **uma só atividade**, definida por:\n- **entradas** (ex.: matérias-primas);\n- **processo** de produção;\n- **saídas** (produtos).\n\nUm **ramo de atividade** junta todas as unidades que fazem a **mesma atividade** (lista oficial: **CAE-Rev.3**, do INE).\n\nExemplo: uma empresa faz **iogurtes** (entra leite) e **embalagens** (entra cartão/plástico) → **2 unidades de produção homogénea** → a mesma empresa conta em **2 ramos**.\n\nOs ramos agrupam-se em **setores de atividade**: primário, secundário, terciário. Em Portugal, o terciário passou de **48%** do produto (1960) para **76%** (2020).",
+      "tr": {
+        "en": {
+          "title": "Industries and sectors of activity",
+          "body": "To study **how things are produced**, NA divides the economy into **industries (branches of activity)**.\n\nA **homogeneous production unit** carries out **a single activity**, defined by:\n- **inputs** (e.g. raw materials);\n- the production **process**;\n- **outputs** (products).\n\nAn **industry** groups all units that do the **same activity** (official list: **CAE-Rev.3**, from INE).\n\nExample: a company makes **yoghurts** (milk goes in) and **packaging** (cardboard/plastic goes in) → **2 homogeneous production units** → the same company counts in **2 industries**.\n\nIndustries are grouped into **sectors of activity**: primary, secondary, tertiary. In Portugal, the tertiary went from **48%** of output (1960) to **76%** (2020)."
+        },
+        "uk": {
+          "title": "Галузі та сектори діяльності",
+          "body": "Щоб вивчити, **як виробляють**, CN поділяє економіку на **галузі діяльності (ramos)**.\n\n**Однорідна виробнича одиниця** виконує **лише один вид діяльності**, який визначають:\n- **входи** (напр., сировина);\n- **процес** виробництва;\n- **виходи** (продукти).\n\n**Галузь діяльності** об'єднує всі одиниці, що виконують **однакову діяльність** (офіційний перелік: **CAE-Rev.3** від INE).\n\nПриклад: підприємство виробляє **йогурти** (вхід — молоко) і **упаковку** (вхід — картон/пластик) → **2 однорідні виробничі одиниці** → те саме підприємство враховують у **2 галузях**.\n\nГалузі групують у **сектори діяльності**: первинний, вторинний, третинний. У Португалії третинний сектор зріс з **48%** продукту (1960) до **76%** (2020)."
+        }
+      }
+    }
+  ]
+}

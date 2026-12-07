@@ -1,0 +1,71 @@
+{
+  "id": "9.4",
+  "title": "Limitações e insuficiências da Contabilidade Nacional",
+  "subtitle": "Economia não diretamente observada, externalidades e falhas estatísticas.",
+  "cards": [
+    {
+      "id": "9.4-01",
+      "title": "Porque é que a CN não é perfeita?",
+      "viz": "eco_limitacoes",
+      "body": "A CN dá informação muito útil, mas **não regista com rigor o bem-estar** das pessoas. Isto pode levar a **más decisões**, sobretudo do Estado.\n\nDuas **limitações** principais:\n- a **economia não diretamente observada** (atividades que não ficam registadas);\n- as **externalidades** (custos ou benefícios que não estão nos preços).\n\nE há **insuficiências**: falhas estatísticas, como empresas que **não enviam** a informação ou **erros na recolha** dos dados.",
+      "tr": {
+        "en": {
+          "title": "Why is NA not perfect?",
+          "body": "NA gives very useful information, but it does **not record people's well-being accurately**. This can lead to **bad decisions**, especially by the State.\n\nTwo main **limitations**:\n- the **non-observed economy** (activities that are not recorded);\n- **externalities** (costs or benefits that are not in prices).\n\nAnd there are **shortcomings**: statistical failures, such as companies that **do not send** information or **errors in data collection**."
+        },
+        "uk": {
+          "title": "Чому CN не ідеальна?",
+          "body": "CN дає дуже корисну інформацію, але **не відображає точно добробут** людей. Це може призвести до **хибних рішень**, особливо з боку держави.\n\nДва головні **обмеження**:\n- **економіка, що прямо не спостерігається** (діяльність, яку не реєструють);\n- **екстерналії** (витрати або вигоди, що не входять у ціни).\n\nІ є **недоліки**: статистичні збої, напр., підприємства **не надсилають** інформацію або трапляються **помилки при зборі** даних."
+        }
+      }
+    },
+    {
+      "id": "9.4-02",
+      "title": "Economia não diretamente observada",
+      "viz": "eco_naoobservada",
+      "body": "São atividades de produção que a CN **não vê**. Há **três tipos**:\n\n**1. Atividades ilegais** — a operação é **contra a lei** e as pessoas participam voluntariamente. Ex.: tráfico de droga, contrabando, venda de bens roubados, jogo ilegal, fraude.\n\n**2. Atividades ocultas e subterrâneas** — a atividade é **legal**, mas **não é declarada** para fugir ao controlo (e aos impostos). Ex.: **evasão fiscal**, vender sem passar **fatura**, trabalho por conta própria não declarado.\n\n**3. Atividades informais** — normalmente **não há qualquer registo**. Ex.: **agricultura para autoconsumo**, **trabalho doméstico** feito pela família, **voluntariado**, cuidadores informais.",
+      "tr": {
+        "en": {
+          "title": "Non-observed economy",
+          "body": "These are production activities that NA **does not see**. There are **three types**:\n\n**1. Illegal activities** — the transaction is **against the law** and people take part voluntarily. E.g. drug trafficking, smuggling, selling stolen goods, illegal gambling, fraud.\n\n**2. Hidden (underground) activities** — the activity is **legal**, but it is **not declared** to escape control (and taxes). E.g. **tax evasion**, selling without an **invoice**, undeclared self-employment.\n\n**3. Informal activities** — usually there is **no record at all**. E.g. **farming for own consumption**, **housework** done by the family, **volunteering**, informal carers."
+        },
+        "uk": {
+          "title": "Економіка, що прямо не спостерігається",
+          "body": "Це виробнича діяльність, яку CN **не бачить**. Є **три види**:\n\n**1. Незаконна діяльність** — операція **суперечить закону**, і люди беруть у ній участь добровільно. Напр.: наркоторгівля, контрабанда, продаж краденого, незаконні азартні ігри, шахрайство.\n\n**2. Прихована (тіньова) діяльність** — діяльність **законна**, але її **не декларують**, щоб уникнути контролю (і податків). Напр.: **ухилення від податків**, продаж без **рахунку-фактури (fatura)**, незадекларована самозайнятість.\n\n**3. Неформальна діяльність** — зазвичай **жодного обліку немає**. Напр.: **вирощування для власного споживання**, **хатня робота** членів сім'ї, **волонтерство**, неформальний догляд за людьми."
+        }
+      }
+    },
+    {
+      "id": "9.4-03",
+      "title": "Externalidades",
+      "viz": "eco_externalidades",
+      "body": "Uma **externalidade** é o efeito da ação de um agente económico (produção ou consumo) sobre o **bem-estar de outros**, que **não está no preço** de mercado.\n\n- **Externalidade negativa** → piora o bem-estar ou a produção de outros. Ex.: **poluição** de rios e do ar, resíduos tóxicos, construções que destroem a natureza. Aqui o **custo social** é **maior** do que o custo para o produtor.\n- **Externalidade positiva** → melhora o bem-estar ou a produção de outros. Ex.: **educação**, formação dos trabalhadores, **investigação científica**, **vacinas**, novas estradas.\n\nA CN só regista o **valor monetário** dos bens. **Ignora** estes custos e benefícios — por isso o PIB não mede bem o bem-estar.",
+      "tr": {
+        "en": {
+          "title": "Externalities",
+          "body": "An **externality** is the effect of an economic agent's action (production or consumption) on the **well-being of others**, which is **not in the market price**.\n\n- **Negative externality** → worsens others' well-being or production. E.g. **pollution** of rivers and air, toxic waste, buildings that destroy nature. Here the **social cost** is **higher** than the cost for the producer.\n- **Positive externality** → improves others' well-being or production. E.g. **education**, worker training, **scientific research**, **vaccines**, new roads.\n\nNA only records the **monetary value** of goods. It **ignores** these costs and benefits — so GDP does not measure well-being well."
+        },
+        "uk": {
+          "title": "Екстерналії",
+          "body": "**Екстерналія (зовнішній ефект)** — це вплив дії економічного агента (виробництва чи споживання) на **добробут інших**, який **не відображено в ринковій ціні**.\n\n- **Негативна екстерналія** → погіршує добробут або виробництво інших. Напр.: **забруднення** річок і повітря, токсичні відходи, будівництво, що руйнує природу. Тут **суспільні витрати** **більші** за витрати виробника.\n- **Позитивна екстерналія** → покращує добробут або виробництво інших. Напр.: **освіта**, навчання працівників, **наукові дослідження**, **вакцини**, нові дороги.\n\nCN фіксує лише **грошову вартість** товарів. Вона **ігнорує** ці витрати й вигоди — тому ВВП погано вимірює добробут."
+        }
+      }
+    },
+    {
+      "id": "9.4-04",
+      "title": "Exemplo: o dia da Joana",
+      "viz": "eco_joana",
+      "body": "A **Joana** é **voluntária** numa associação de apoio aos sem-abrigo e não recebe nada → **atividade informal**: não entra na CN.\n\nCom 50 €, compra umas **calças numa loja** e recebe **fatura** → **economia observada**: entra na CN.\n\nDepois, compra um **quadro a um artista de rua**, pelo mesmo preço, **sem fatura** → **atividade oculta/subterrânea**: não entra na CN.\n\nOutros casos típicos:\n- uma fábrica **despeja poluição** num rio → **externalidade negativa**;\n- a descoberta de uma **vacina** beneficia toda a humanidade → **externalidade positiva**;\n- cozinhar em casa, cortar a relva, ter uma horta para consumo próprio → **atividade informal**.",
+      "tr": {
+        "en": {
+          "title": "Example: Joana's day",
+          "body": "**Joana** **volunteers** at a homeless support association and gets nothing → **informal activity**: not in NA.\n\nWith €50, she buys **trousers in a shop** and gets an **invoice** → **observed economy**: it is in NA.\n\nThen she buys a **painting from a street artist**, for the same price, **without an invoice** → **hidden/underground activity**: not in NA.\n\nOther typical cases:\n- a factory **dumps pollution** into a river → **negative externality**;\n- the discovery of a **vaccine** benefits all humanity → **positive externality**;\n- cooking at home, mowing the lawn, a vegetable garden for own use → **informal activity**."
+        },
+        "uk": {
+          "title": "Приклад: день Жоани",
+          "body": "**Жоана** — **волонтерка** в асоціації допомоги безпритульним і нічого не отримує → **неформальна діяльність**: не потрапляє в CN.\n\nЗа 50 € вона купує **штани в магазині** й отримує **рахунок-фактуру** → **спостережувана економіка**: потрапляє в CN.\n\nПотім купує **картину у вуличного художника** за ту саму ціну, **без рахунку** → **прихована/тіньова діяльність**: не потрапляє в CN.\n\nІнші типові випадки:\n- фабрика **скидає забруднення** в річку → **негативна екстерналія**;\n- відкриття **вакцини** приносить користь усьому людству → **позитивна екстерналія**;\n- готувати вдома, косити траву, город для власного споживання → **неформальна діяльність**."
+        }
+      }
+    }
+  ]
+}

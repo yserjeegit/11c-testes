@@ -1,0 +1,71 @@
+{
+  "id": "9.1",
+  "title": "Noção e objetivos da Contabilidade Nacional",
+  "subtitle": "O que é a Contabilidade Nacional, para que serve, quem a faz e quem a usa.",
+  "cards": [
+    {
+      "id": "9.1-01",
+      "title": "O que é a Contabilidade Nacional?",
+      "viz": "eco_cn",
+      "body": "A **Contabilidade Nacional (CN)** é uma técnica que representa a economia de um país de forma:\n- **quantificada** (em números, em dinheiro);\n- **agregada** (junta muitos agentes em grandes grupos);\n- **simplificada** (mostra o essencial).\n\nA CN regista, num período de tempo (normalmente **um ano**):\n- a **produção** de bens e serviços;\n- os **rendimentos** pagos aos fatores produtivos;\n- a **despesa** feita com esses rendimentos.\n\nOu seja: a CN **mede a atividade económica** de um país.",
+      "tr": {
+        "en": {
+          "title": "What is National Accounting?",
+          "body": "**National Accounting (NA)** is a technique that represents a country's economy in a way that is:\n- **quantified** (in numbers, in money);\n- **aggregated** (it groups many agents into large groups);\n- **simplified** (it shows the essentials).\n\nNA records, over a period of time (usually **one year**):\n- the **production** of goods and services;\n- the **incomes** paid to the factors of production;\n- the **spending** made with those incomes.\n\nIn other words: NA **measures the economic activity** of a country."
+        },
+        "uk": {
+          "title": "Що таке національні рахунки?",
+          "body": "**Національні рахунки (Contabilidade Nacional, CN)** — це техніка, яка показує економіку країни у формі:\n- **кількісній** (у числах, у грошах);\n- **агрегованій** (об'єднує багато агентів у великі групи);\n- **спрощеній** (показує лише головне).\n\nCN фіксує за певний період (зазвичай **один рік**):\n- **виробництво** товарів і послуг;\n- **доходи**, виплачені факторам виробництва;\n- **витрати**, зроблені за рахунок цих доходів.\n\nТобто CN **вимірює економічну діяльність** країни."
+        }
+      }
+    },
+    {
+      "id": "9.1-02",
+      "title": "O objetivo principal da CN",
+      "viz": "eco_objetivos",
+      "body": "O objetivo da CN é **registar, de forma quantificada, o conjunto da atividade económica de um país**.\n\nCom essa informação é possível:\n- **validar e fundamentar** teorias, decisões e argumentos;\n- fazer **comparações no tempo** (anos) **e no espaço** (países, regiões);\n- fazer **previsões**;\n- **definir políticas económicas** e avaliar se resultam.\n\nAtenção (pergunta de exame!): a CN **não decide**, **não aprova** políticas e **não faz** as contas de cada empresa. Ela **dá informação** para quem decide.",
+      "tr": {
+        "en": {
+          "title": "The main goal of NA",
+          "body": "The goal of NA is to **record, in a quantified way, all the economic activity of a country**.\n\nWith this information it is possible to:\n- **validate and support** theories, decisions and arguments;\n- make **comparisons over time** (years) **and space** (countries, regions);\n- make **forecasts**;\n- **define economic policies** and check whether they work.\n\nCareful (exam question!): NA does **not decide**, does **not approve** policies and does **not do** the accounts of each company. It **provides information** to those who decide."
+        },
+        "uk": {
+          "title": "Головна мета CN",
+          "body": "Мета CN — **кількісно фіксувати всю економічну діяльність країни**.\n\nЗавдяки цій інформації можна:\n- **перевіряти й обґрунтовувати** теорії, рішення та аргументи;\n- **порівнювати в часі** (роки) **і в просторі** (країни, регіони);\n- робити **прогнози**;\n- **визначати економічну політику** та оцінювати її результати.\n\nУвага (питання з іспиту!): CN **не ухвалює рішень**, **не затверджує** політику і **не веде** бухгалтерію окремих підприємств. Вона **дає інформацію** тим, хто ухвалює рішення."
+        }
+      }
+    },
+    {
+      "id": "9.1-03",
+      "title": "Quem faz as contas e com que regras?",
+      "viz": "eco_entidades",
+      "body": "Em Portugal há **duas entidades** responsáveis:\n- **INE** (Instituto Nacional de Estatística) → **contas não financeiras** (produção, rendimento, despesa: fluxos de recursos e empregos);\n- **Banco de Portugal** → **contas financeiras** (depósitos, empréstimos: como os agentes aplicam ou pedem dinheiro).\n\nAs regras (a **metodologia**) estão no **SEC2010** — Sistema Europeu de Contas Nacionais e Regionais. É **obrigatório** em todos os países da UE.\n\nPorquê? Para que os dados sejam **comparáveis** entre países. Como o SEC se baseia no sistema da **ONU** (SCN), a comparação funciona também **fora da UE**.",
+      "tr": {
+        "en": {
+          "title": "Who makes the accounts and with what rules?",
+          "body": "In Portugal there are **two bodies** in charge:\n- **INE** (National Statistics Institute) → **non-financial accounts** (production, income, spending: flows of resources and uses);\n- **Bank of Portugal** → **financial accounts** (deposits, loans: how agents invest or borrow money).\n\nThe rules (the **methodology**) are in **ESA 2010** — the European System of National and Regional Accounts. It is **mandatory** in all EU countries.\n\nWhy? So that data are **comparable** between countries. Because ESA is based on the **UN** system (SNA), comparison also works **outside the EU**."
+        },
+        "uk": {
+          "title": "Хто складає рахунки і за якими правилами?",
+          "body": "У Португалії відповідають **дві установи**:\n- **INE** (Національний інститут статистики) → **нефінансові рахунки** (виробництво, доходи, витрати: потоки ресурсів і використань);\n- **Банк Португалії** → **фінансові рахунки** (депозити, кредити: як агенти розміщують або позичають гроші).\n\nПравила (**методологія**) викладено в **SEC2010** — Європейській системі національних і регіональних рахунків. Вона **обов'язкова** для всіх країн ЄС.\n\nНавіщо? Щоб дані були **порівнюваними** між країнами. Оскільки SEC спирається на систему **ООН** (SCN), порівняння можливе й **поза ЄС**."
+        }
+      }
+    },
+    {
+      "id": "9.1-04",
+      "title": "Quem usa a informação da CN?",
+      "viz": "eco_utilizadores",
+      "body": "Há **dois grandes grupos** de utilizadores:\n\n**1. Responsáveis e decisores políticos** (UE, Governo, câmaras municipais):\n- a **UE** controla o **défice e a dívida** em % do **PIB**;\n- a contribuição de cada país para o orçamento da UE usa o **RNB** (rendimento nacional bruto);\n- os **fundos estruturais** usam as contas **regionais**;\n- o **PIB trimestral** é referência para a política monetária da Zona Euro;\n- o **Governo** usa a CN para criar e avaliar políticas e preparar o Orçamento do Estado.\n\n**2. Organizações e profissionais**: empresários (decidir se investem), **OCDE e FMI** (comparar países), investigadores, professores, sindicatos, jornalistas.",
+      "tr": {
+        "en": {
+          "title": "Who uses NA information?",
+          "body": "There are **two large groups** of users:\n\n**1. Policy makers** (EU, Government, local councils):\n- the **EU** monitors **deficit and debt** as a % of **GDP**;\n- each country's contribution to the EU budget uses **GNI** (gross national income);\n- **structural funds** use **regional** accounts;\n- **quarterly GDP** is a reference for euro area monetary policy;\n- the **Government** uses NA to design and evaluate policies and prepare the State Budget.\n\n**2. Organisations and professionals**: business owners (deciding whether to invest), **OECD and IMF** (comparing countries), researchers, teachers, trade unions, journalists."
+        },
+        "uk": {
+          "title": "Хто користується інформацією CN?",
+          "body": "Є **дві великі групи** користувачів:\n\n**1. Політики й особи, що ухвалюють рішення** (ЄС, уряд, муніципалітети):\n- **ЄС** контролює **дефіцит і борг** у % від **ВВП**;\n- внесок кожної країни до бюджету ЄС рахують за **ВНД** (валовим національним доходом);\n- **структурні фонди** розподіляють за **регіональними** рахунками;\n- **квартальний ВВП** — орієнтир для монетарної політики єврозони;\n- **уряд** використовує CN, щоб розробляти й оцінювати політику та готувати держбюджет.\n\n**2. Організації та фахівці**: підприємці (вирішити, чи інвестувати), **ОЕСР і МВФ** (порівнювати країни), науковці, вчителі, профспілки, журналісти."
+        }
+      }
+    }
+  ]
+}

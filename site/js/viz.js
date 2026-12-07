@@ -272,6 +272,272 @@ D.fundcoer = () => {
     "Fundacionalismo versus coerentismo");
 };
 
+/* ------------------------------------------------------------------ Economia 9 */
+const arrowsDown = (from, xs, yTop, yMid, yEnd) => xs.map((x) => P(`M${from} ${yTop} V${yMid} H${x} V${yEnd}`, { arrow: true })).join("");
+
+D.eco_cn = () => svg(640, 180,
+  T(320, 26, "A CN mede a atividade económica de um país (normalmente num ano)", { fs: 14, fw: 700, fill: C.navy }) +
+  B(20, 52, 170, 60, "Produção\nbens e serviços", "navy", { fs: 14.5 }) + L(190, 82, 233, 82, { arrow: true }) +
+  B(235, 52, 170, 60, "Rendimento\nsalários, lucros…", "yellow", { fs: 14.5 }) + L(405, 82, 448, 82, { arrow: true }) +
+  B(450, 52, 170, 60, "Despesa\nconsumo, investimento", "green", { fs: 14 }) +
+  P("M535 112 V150 H105 V116", { arrow: true }) + T(320, 140, "o circuito repete-se", { fs: 12.5, fill: C.ink2, it: true }),
+  "Produção, rendimento e despesa");
+
+D.eco_objetivos = () => svg(640, 250,
+  B(14, 80, 180, 64, "Contabilidade\nNacional", "red", { fs: 16 }) +
+  ["validar e fundamentar teorias e decisões", "comparar no tempo e no espaço", "fazer previsões", "definir políticas e avaliar a sua eficácia"]
+    .map((t, i) => P(`M194 112 C226 112 226 ${30 + i * 50} 258 ${30 + i * 50}`, { arrow: true }) + B(260, 10 + i * 50, 366, 40, t, "white", { fs: 14 })).join("") +
+  T(320, 232, "✗ não decide   ✗ não aprova políticas   ✗ não faz as contas de cada empresa", { fs: 13.5, fw: 700, fill: C.koT }),
+  "Para que serve a Contabilidade Nacional");
+
+D.eco_entidades = () => svg(640, 230,
+  B(20, 12, 290, 44, "INE", "navy", { fs: 16 }) + B(20, 64, 290, 58, "Contas não financeiras\nprodução · rendimento · despesa", "blue", { fs: 13.5 }) +
+  B(330, 12, 290, 44, "Banco de Portugal", "navy", { fs: 16 }) + B(330, 64, 290, 58, "Contas financeiras\ndepósitos · empréstimos", "blue", { fs: 13.5 }) +
+  L(165, 122, 165, 148, { arrow: true }) + L(475, 122, 475, 148, { arrow: true }) +
+  B(20, 150, 600, 40, "Regras comuns: SEC2010 (obrigatório em toda a UE)", "yellow", { fs: 14.5 }) +
+  T(320, 212, "baseado no SCN da ONU → dados comparáveis dentro e fora da UE", { fs: 13, fill: C.ink2 }),
+  "Entidades responsáveis e SEC2010");
+
+D.eco_utilizadores = () => svg(640, 236,
+  B(10, 10, 305, 40, "Decisores políticos", "navy", { fs: 15 }) +
+  ["UE: défice e dívida em % do PIB", "UE: contribuições calculadas pelo RNB", "Fundos estruturais: contas regionais", "Governo: Orçamento e políticas"]
+    .map((t, i) => B(10, 58 + i * 43, 305, 36, t, "white", { fs: 13 })).join("") +
+  B(325, 10, 305, 40, "Organizações e profissionais", "brand", { fs: 15 }) +
+  ["Empresários: investir ou esperar?", "OCDE e FMI: comparar países", "Investigadores e sindicatos: argumentar", "Jornalistas: informar sobre a economia"]
+    .map((t, i) => B(325, 58 + i * 43, 305, 36, t, "white", { fs: 13 })).join(""),
+  "Utilizadores da Contabilidade Nacional");
+
+D.eco_estrutura = () => svg(640, 236,
+  B(10, 88, 150, 60, "Contabilidade\nNacional", "red", { fs: 15 }) +
+  [["Quem?", "agentes → setores institucionais\nou ramos de atividade"], ["Onde?", "critério de residência\nno território económico"],
+   ["O quê?", "operações (produtos, distribuição,\nfinanceiras) e património"], ["Como?", "valorização em dinheiro"]]
+    .map(([q, t], i) => { const y = 8 + i * 57; return P(`M160 118 C182 118 182 ${y + 24} 202 ${y + 24}`, { arrow: true }) + B(204, y, 90, 48, q, "navy", { fs: 15 }) + B(302, y, 328, 48, t, "white", { fs: 13 }); }).join(""),
+  "Estrutura da Contabilidade Nacional");
+
+D.eco_territorio = () => svg(640, 232,
+  B(10, 8, 424, 216, "", "blue") + T(222, 28, "Território económico português", { fs: 15, fw: 700, fill: C.navy }) +
+  [["Território geográfico", 24, 46], ["Zonas francas (Madeira)", 226, 46], ["Espaço aéreo", 24, 90], ["Águas territoriais", 226, 90], ["Plataforma continental", 24, 134], ["Embaixadas e consulados\nde PT no estrangeiro", 226, 134]]
+    .map(([t, x, y]) => B(x, y, 194, 38, t, "white", { fs: 12.5 })).join("") +
+  B(24, 180, 396, 34, "Jazigos em águas internacionais explorados por residentes", "white", { fs: 12.5 }) +
+  T(537, 30, "Fica de fora:", { fs: 14, fw: 700, fill: C.koT }) +
+  B(446, 46, 184, 58, "Base das Lajes\n(território dos EUA)", "red", { fs: 13 }) +
+  B(446, 114, 184, 58, "Embaixadas de outros\npaíses em Portugal", "red", { fs: 13 }) +
+  T(538, 196, "enclaves de outros\npaíses", { fs: 12, fill: C.ink2 }),
+  "O que é território económico");
+
+D.eco_residente = () => svg(640, 220,
+  B(10, 18, 200, 58, "Centro de interesse\nno território?", "white", { fs: 13.5 }) + L(210, 47, 248, 47, { arrow: true }) + T(229, 34, "Sim", { fs: 12, fw: 700, fill: C.okT }) +
+  B(250, 18, 170, 58, "Há pelo menos\n1 ano?", "white", { fs: 13.5 }) + L(420, 47, 458, 47, { arrow: true }) + T(439, 34, "Sim", { fs: 12, fw: 700, fill: C.okT }) +
+  B(460, 18, 170, 58, "RESIDENTE", "green", { fs: 16, fw: 800 }) +
+  P("M110 76 V140 H148", { arrow: true }) + T(122, 108, "Não", { fs: 12, fw: 700, fill: C.koT, a: "start" }) +
+  P("M335 76 V116", { arrow: true }) + T(347, 98, "Não", { fs: 12, fw: 700, fill: C.koT, a: "start" }) +
+  B(150, 118, 340, 44, "NÃO RESIDENTE (Resto do Mundo)", "red", { fs: 14.5 }) +
+  T(320, 194, "Residência ≠ nacionalidade · estudantes no estrangeiro continuam residentes", { fs: 13, fw: 600, fill: C.navy }),
+  "Critério de residência");
+
+D.eco_unidade = () => svg(640, 220,
+  B(10, 8, 404, 204, "", "blue") + T(212, 28, "Setor institucional", { fs: 15, fw: 700, fill: C.navy }) +
+  [24, 154, 284].map((x, i) => B(x, 44, 118, 158, "", "white") + T(x + 59, 64, "Unidade\ninstitucional", { fs: 12.5, fw: 700 }) +
+    (i === 0 ? [0, 1] : [0]).map((k) => B(x + 10, 96 + k * 50, 98, 40, "UAE local", "yellow", { fs: 12 })).join("")).join("") +
+  T(428, 40, "É unidade institucional se:", { fs: 14, fw: 700, a: "start" }) +
+  T(428, 82, "✓ tem autonomia de decisão", { fs: 13.5, a: "start", fill: C.okT, fw: 600 }) +
+  T(428, 116, "✓ tem contabilidade completa", { fs: 13.5, a: "start", fill: C.okT, fw: 600 }) +
+  T(428, 170, "Ex.: a tua escola, a tua\nfamília, uma oficina", { fs: 13, a: "start", fill: C.ink2 }),
+  "Unidades institucionais, UAE locais e setores");
+
+D.eco_afetacao = () => {
+  const lab = (x, y, t, ok) => T(x, y, t, { fs: 12, fw: 700, fill: ok ? C.okT : C.koT, a: "start" });
+  return svg(640, 316,
+    B(10, 10, 150, 40, "É residente?", "white", { fs: 14 }) + L(160, 30, 478, 30, { arrow: true }) + lab(300, 22, "Não") + B(480, 10, 150, 40, "Resto do Mundo", "grey", { fs: 13.5 }) +
+    L(85, 50, 85, 68, { arrow: true }) + lab(92, 61, "Sim", true) +
+    B(10, 70, 150, 40, "É uma família?", "white", { fs: 14 }) + L(160, 90, 478, 90, { arrow: true }) + lab(300, 82, "Sim", true) + B(480, 70, 150, 40, "Famílias", "green", { fs: 14 }) +
+    L(85, 110, 85, 128, { arrow: true }) + lab(92, 121, "Não") +
+    B(10, 130, 150, 40, "É mercantil?", "white", { fs: 14 }) + L(160, 150, 198, 150, { arrow: true }) + lab(164, 142, "Sim", true) +
+    B(200, 130, 180, 40, "Serviços financeiros?", "white", { fs: 13 }) +
+    L(380, 142, 478, 134, { arrow: true }) + lab(410, 128, "Sim", true) + B(480, 118, 150, 34, "Soc. financeiras", "blue", { fs: 13 }) +
+    L(380, 160, 478, 176, { arrow: true }) + lab(410, 182, "Não") + B(480, 160, 150, 34, "Soc. não financeiras", "blue", { fs: 12.5 }) +
+    P("M85 170 V266 H198", { arrow: true }) + lab(92, 222, "Não") +
+    B(200, 246, 180, 40, "Controlada pelas AP?", "white", { fs: 13 }) +
+    L(380, 258, 478, 248, { arrow: true }) + lab(410, 244, "Sim", true) + B(480, 230, 150, 34, "Administrações Públicas", "navy", { fs: 11.5 }) +
+    L(380, 276, 478, 290, { arrow: true }) + lab(410, 298, "Não") + B(480, 274, 150, 34, "ISFLSF", "yellow", { fs: 13.5 }),
+    "Como afetar uma unidade ao seu setor institucional");
+};
+
+D.eco_setores = () => {
+  const rows = [["Soc. não financeiras", "vendas", "Pingo Doce, Autoeuropa, RTP", "blue"], ["Soc. financeiras", "serviços financeiros", "CGD, BCP, seguradoras", "blue"],
+    ["Administrações Públicas", "impostos e contribuições", "câmaras, Segurança Social", "navy"], ["Famílias", "salários, rendimentos", "consumidores, cabeleireiro", "green"],
+    ["ISFLSF", "contribuições voluntárias", "bombeiros voluntários, IPSS", "yellow"], ["Resto do Mundo", "(não residentes)", "empresa chinesa que exporta", "grey"]];
+  return svg(640, 306,
+    [["Setor", 10, 186], ["Recursos principais", 202, 196], ["Exemplos", 404, 226]].map(([t, x, w]) => B(x, 8, w, 30, t, "white", { fs: 13, r: 6 })).join("") +
+    rows.map(([s, r, e, k], i) => { const y = 46 + i * 43; return B(10, y, 186, 36, s, k, { fs: 12.5, r: 6 }) + B(202, y, 196, 36, r, "white", { fs: 12.5, fw: 500, r: 6 }) + B(404, y, 226, 36, e, "grey", { fs: 12, fw: 500, r: 6 }); }).join(""),
+    "Setores institucionais: recursos e exemplos");
+};
+
+D.eco_ramos = () => {
+  const bar = (y, label, parts) => { let x = 70; return T(36, y + 14, label, { fs: 13, fw: 700 }) + parts.map(([p, k, t]) => { const w = 560 * p / 100; const r = B(x, y, w, 28, w > 40 ? t : "", k, { fs: 12, r: 4 }); x += w; return r; }).join(""); };
+  return svg(640, 250,
+    B(10, 8, 200, 112, "", "grey") + T(110, 26, "1 empresa", { fs: 14, fw: 700 }) +
+    B(22, 42, 176, 32, "iogurtes ← leite", "white", { fs: 13 }) + B(22, 80, 176, 32, "embalagens ← cartão", "white", { fs: 13 }) +
+    L(198, 58, 298, 58, { arrow: true }) + L(198, 96, 298, 96, { arrow: true }) +
+    B(300, 42, 330, 32, "Ramo: indústrias alimentares", "blue", { fs: 13 }) + B(300, 80, 330, 32, "Ramo: papel e cartão", "blue", { fs: 13 }) +
+    T(10, 150, "Estrutura setorial do produto em Portugal (primário · secundário · terciário)", { fs: 13, fw: 700, a: "start" }) +
+    bar(166, "1960", [[20, "green", "I 20%"], [32, "yellow", "II 32%"], [48, "blue", "III 48%"]]) +
+    bar(206, "2020", [[2, "green", ""], [22, "yellow", "II 22%"], [76, "blue", "III 76%"]]),
+    "Unidades de produção homogénea, ramos e setores de atividade");
+};
+
+const ladder = (a, b, c, l1, l2, s1, s2, bottom) =>
+  B(10, 56, 150, 62, a, "grey", { fs: 14 }) + L(160, 87, 243, 87, { arrow: true }) + T(202, 72, l1, { fs: 12.5, fw: 700 }) + T(202, 106, s1, { fs: 11.5, fill: C.ink2 }) +
+  B(245, 56, 150, 62, b, "yellow", { fs: 14 }) + L(395, 87, 478, 87, { arrow: true }) + T(437, 72, l2, { fs: 12.5, fw: 700 }) + T(437, 106, s2, { fs: 11.5, fill: C.ink2 }) +
+  B(480, 56, 150, 62, c, "navy", { fs: 14 }) + (bottom ? P("M85 118 V158 H555 V122", { arrow: true }) + T(320, 176, bottom, { fs: 13, fw: 600, fill: C.navy }) : "");
+
+D.eco_valorizacao = () => svg(640, 196,
+  T(85, 30, "salários, rendas,\njuros, lucros", { fs: 12.5, fill: C.ink2 }) + T(555, 30, "preço pago pelo\nconsumidor", { fs: 12.5, fill: C.ink2 }) +
+  ladder("Custo de\nfatores (cf)", "Preços de\nbase (pb)", "Preços de\nmercado (pm)", "+ (T − Z)", "+ (Ti − Zi)", "produção", "produtos",
+    "+ impostos s/ produção e importação − subsídios"),
+  "Custo de fatores, preços de base e preços de mercado");
+
+D.eco_valorex = () => svg(640, 196,
+  T(320, 28, "Exemplo (u.m.)", { fs: 14, fw: 700, fill: C.navy }) +
+  ladder("Pcf\n7500", "Ppb\n8270", "Ppm\n9243", "+ 770", "+ 973", "950 − 180", "1268 − 295", "7500 + 2218 − 475 = 9243"),
+  "Exemplo de cálculo de cf para pm");
+
+D.eco_correntes = () => svg(640, 206,
+  B(10, 8, 120, 38, "Ano", "grey") + B(140, 8, 240, 38, "Preços correntes (nominal)", "navy", { fs: 13 }) + B(390, 8, 240, 38, "Preços constantes de 2020 (real)", "yellow", { fs: 13 }) +
+  B(10, 54, 120, 48, "2020", "white", { fs: 15, fw: 700 }) + B(140, 54, 240, 48, "Q2020 × P2020 = 200", "white", { fs: 14 }) + B(390, 54, 240, 48, "Q2020 × P2020 = 200", "white", { fs: 14 }) +
+  B(10, 110, 120, 48, "2021", "white", { fs: 15, fw: 700 }) + B(140, 110, 240, 48, "Q2021 × P2021 = 250", "white", { fs: 14 }) + B(390, 110, 240, 48, "Q2021 × P2020 = 180", "white", { fs: 14 }) +
+  T(260, 184, "+25% (preços e quantidades)", { fs: 13.5, fw: 700, fill: C.navy }) + T(510, 184, "−10% (só quantidades)", { fs: 13.5, fw: 700, fill: C.koT }),
+  "Produto a preços correntes e a preços constantes");
+
+D.eco_deflator = () => {
+  const base = 180, k = 0.6;
+  const bar = (x, v, kind, lab) => { const h = v * k; return B(x, base - h, 48, h, "", kind, { r: 4 }) + T(x + 24, base - h - 10, String(v), { fs: 13, fw: 700 }); };
+  return svg(640, 226,
+    L(30, base, 350, base, { c: C.greyS }) +
+    bar(50, 200, "navy") + bar(104, 200, "yellow") + T(102, 200, "2020", { fs: 13.5, fw: 700 }) +
+    bar(210, 250, "navy") + bar(264, 180, "yellow") + T(262, 200, "2021", { fs: 13.5, fw: 700 }) +
+    B(380, 18, 250, 62, "Deflator 2021 = 250 ÷ 180 × 100\n= 138,9", "navy", { fs: 14 }) +
+    T(505, 102, "preços subiram ≈ 39%", { fs: 14, fw: 700, fill: C.koT }) +
+    `<rect x="392" y="134" width="16" height="16" rx="3" fill="${C.navy}"/>` + T(416, 142, "nominal (preços correntes): +25%", { fs: 12.5, a: "start" }) +
+    `<rect x="392" y="162" width="16" height="16" rx="3" fill="${C.yellow}" stroke="${C.yellowS}"/>` + T(416, 170, "real (preços constantes): −10%", { fs: 12.5, a: "start" }),
+    "Produto nominal, real e deflator");
+};
+
+D.eco_pipn = () => svg(640, 212,
+  B(10, 10, 262, 140, "", "blue") + T(141, 30, "Território económico", { fs: 14, fw: 700, fill: C.navy }) +
+  B(30, 50, 222, 84, "PI: valor criado aqui\npor residentes\n(nacionais ou estrangeiros)", "white", { fs: 13 }) +
+  B(420, 10, 210, 140, "Resto do Mundo", "grey", { fs: 15 }) +
+  L(418, 62, 274, 62, { arrow: true }) + T(346, 52, "+ rend. recebidos", { fs: 12, fw: 600, fill: C.okT }) +
+  L(274, 112, 418, 112, { arrow: true }) + T(346, 130, "− rend. pagos", { fs: 12, fw: 600, fill: C.koT }) +
+  B(10, 166, 620, 38, "PN = PI + SRRM     ·     SRRM = recebidos − pagos ao RM", "yellow", { fs: 14.5 }),
+  "Produto interno, produto nacional e SRRM");
+
+D.eco_brutoliquido = () => svg(640, 236,
+  T(120, 14, "Interno", { fs: 12.5, fw: 700, fill: C.ink2 }) + T(480, 14, "Nacional", { fs: 12.5, fw: 700, fill: C.ink2 }) +
+  B(40, 26, 160, 50, "PIB", "navy", { fs: 18 }) + B(400, 26, 160, 50, "PNB", "navy", { fs: 18 }) +
+  B(40, 146, 160, 50, "PIL", "yellow", { fs: 18 }) + B(400, 146, 160, 50, "PNL", "yellow", { fs: 18 }) +
+  L(200, 51, 398, 51, { arrow: true }) + T(300, 40, "+ SRRM", { fs: 14, fw: 700 }) +
+  L(200, 171, 398, 171, { arrow: true }) + T(300, 160, "+ SRRM", { fs: 14, fw: 700 }) +
+  L(120, 76, 120, 144, { arrow: true }) + T(130, 110, "− CCF", { fs: 14, fw: 700, a: "start" }) +
+  L(480, 76, 480, 144, { arrow: true }) + T(490, 110, "− CCF", { fs: 14, fw: 700, a: "start" }) +
+  T(320, 222, "Cada um pode estar a pm ou a cf:  cf = pm − (impostos − subsídios)", { fs: 13, fill: C.ink2 }),
+  "Interno e nacional, bruto e líquido");
+
+D.eco_oticas = () => svg(640, 166,
+  B(10, 30, 180, 76, "Ótica da produção\norigem:\nque ramos?", "navy", { fs: 13.5 }) + T(210, 70, "=", { fs: 30, fw: 800, fill: C.navy }) +
+  B(230, 30, 180, 76, "Ótica do rendimento\nrepartição:\nquem recebe?", "yellow", { fs: 13.5 }) + T(430, 70, "=", { fs: 30, fw: 800, fill: C.navy }) +
+  B(450, 30, 180, 76, "Ótica da despesa\ndestino:\npara que serviu?", "green", { fs: 13.5 }) +
+  T(320, 140, "O PIB é um só: as três óticas dão o mesmo valor", { fs: 14, fw: 700, fill: C.navy }),
+  "As três óticas: produção, rendimento e despesa");
+
+D.eco_cadeia = () => svg(640, 226,
+  B(10, 12, 170, 60, "Silvicultura\nmadeira: 1000", "white", { fs: 13.5 }) + L(180, 42, 233, 42, { arrow: true }) +
+  B(235, 12, 170, 60, "Fábrica\nmóveis: 5000", "white", { fs: 13.5 }) + L(405, 42, 458, 42, { arrow: true }) +
+  B(460, 12, 170, 60, "Loja\nvenda final: 7000", "white", { fs: 13.5 }) +
+  B(10, 84, 170, 34, "VAB = 1000", "green", { fs: 13 }) + B(235, 84, 170, 34, "VAB = 5000 − 1000 = 4000", "green", { fs: 12 }) + B(460, 84, 170, 34, "VAB = 7000 − 5000 = 2000", "green", { fs: 12 }) +
+  B(10, 144, 300, 66, "Soma dos VBP = 13 000 ✗\nmadeira contada 3 vezes", "red", { fs: 14 }) +
+  B(330, 144, 300, 66, "Σ VAB = 7000 ✓\n= valor dos bens finais", "green", { fs: 14 }),
+  "Valor acrescentado e múltipla contagem");
+
+D.eco_metodos = () => svg(640, 216,
+  B(10, 10, 300, 70, "Método dos valores acrescentados\n1000 + 4000 + 2000", "blue", { fs: 13.5 }) +
+  B(330, 10, 300, 70, "Método dos produtos finais\nvendas ao consumidor final", "blue", { fs: 13.5 }) +
+  P("M160 80 C160 108 320 96 320 116", { arrow: true }) + P("M480 80 C480 108 320 96 320 116", { arrow: true }) +
+  B(210, 118, 220, 46, "Produto = 7000", "navy", { fs: 17 }) +
+  T(320, 192, "PIBpb = Σ VAB    ·    PIBpm = Σ VAB + (impostos − subsídios aos produtos)", { fs: 13, fw: 600, fill: C.ink2 }),
+  "Dois métodos com o mesmo resultado");
+
+D.eco_rendimento = () => {
+  const parts = [[600, "yellow", "Salários (S) 600"], [50, "grey", "R"], [80, "grey", "J"], [270, "grey", "Lucros (L) 270"]];
+  let x = 10;
+  const bar = parts.map(([v, k, t]) => { const w = 620 * v / 1000; const r = B(x, 14, w, 44, t, k, { fs: 12.5, r: 4 }); x += w; return r; }).join("");
+  return svg(640, 226,
+    bar + T(196, 76, "trabalho", { fs: 12.5, fw: 600, fill: C.ink2 }) + T(506, 76, "capital: rendas, juros, lucros (EBE)", { fs: 12.5, fw: 600, fill: C.ink2 }) +
+    B(10, 104, 140, 52, "RI = PIBcf\n1000", "navy", { fs: 14 }) + L(150, 130, 248, 130, { arrow: true }) + T(199, 120, "+ 150", { fs: 13, fw: 700 }) + T(199, 146, "imp. líquidos", { fs: 11, fill: C.ink2 }) +
+    B(250, 104, 140, 52, "PIBpm\n1150", "navy", { fs: 14 }) + L(390, 130, 488, 130, { arrow: true }) + T(439, 120, "− 30", { fs: 13, fw: 700 }) + T(439, 146, "SRRM", { fs: 11, fill: C.ink2 }) +
+    B(490, 104, 140, 52, "RNBpm = PNBpm\n1120", "yellow", { fs: 13.5 }) +
+    T(320, 196, "RI = S + R + J + L = S + EBE", { fs: 14, fw: 700, fill: C.navy }),
+    "Ótica do rendimento");
+};
+
+D.eco_rndb = () => svg(640, 200,
+  B(10, 60, 170, 60, "RNBpm\n1120", "yellow", { fs: 15 }) +
+  P("M180 90 C206 90 206 45 233 45", { arrow: true }) + P("M180 90 C206 90 206 135 233 135", { arrow: true }) +
+  B(235, 16, 170, 58, "+ recebidas 60\nremessas, fundos UE", "green", { fs: 12.5 }) +
+  B(235, 106, 170, 58, "− pagas 20\npara o estrangeiro", "red", { fs: 12.5 }) +
+  P("M405 45 C432 45 432 90 458 90", { arrow: true }) + P("M405 135 C432 135 432 90 458 90", { arrow: true }) +
+  B(460, 60, 170, 60, "RNDB\n1160", "navy", { fs: 15 }) +
+  T(320, 186, "RNDB = RNBpm + (transferências correntes recebidas − pagas)", { fs: 13.5, fw: 600, fill: C.navy }),
+  "Rendimento nacional disponível bruto");
+
+D.eco_despesa = () => {
+  const k = 0.4, x0 = 40, X = (v) => x0 + v * k;
+  return svg(640, 226,
+    B(X(0), 20, 600 * k, 42, "C 600", "yellow", { fs: 14, r: 4 }) + B(X(600), 20, 200 * k, 42, "G 200", "green", { fs: 13, r: 4 }) +
+    B(X(800), 20, 200 * k, 42, "I 200", "blue", { fs: 13, r: 4 }) + B(X(1000), 20, 400 * k, 42, "X 400", "brand", { fs: 14, r: 4 }) +
+    B(X(950), 72, 450 * k, 34, "− M 450 (feito lá fora)", "red", { fs: 12.5, r: 4 }) +
+    L(X(950), 64, X(950), 176, { dash: true }) +
+    B(X(0), 120, 950 * k, 42, "PIBpm = despesa interna = 950", "navy", { fs: 14, r: 4 }) +
+    T(320, 206, "PIBpm = C + G + (FBCF + VE) + (X − M)", { fs: 14.5, fw: 700, fill: C.navy }),
+    "Ótica da despesa");
+};
+
+D.eco_procura = () => {
+  const rows = [["Consumo total = C + G", 800, "yellow", ""], ["Procura interna", 1000, "green", "+ I 200"], ["Procura global", 1400, "blue", "+ X 400"],
+    ["Despesa interna = PIBpm", 950, "navy", "− M 450"], ["Despesa nacional = PNBpm", 920, "navy", "+ SRRM (−30)"]];
+  return svg(640, 222,
+    rows.map(([t, v, kd, n], i) => { const y = 8 + i * 42, w = v * 0.35; return B(10, y, w, 34, `${t}: ${v}`, kd, { fs: 12.5, r: 4 }) + (n ? T(w + 18, y + 17, n, { fs: 12.5, fw: 700, a: "start", fill: C.ink2 }) : ""); }).join(""),
+    "Procura interna, global, despesa interna e nacional");
+};
+
+D.eco_limitacoes = () => svg(640, 180,
+  B(160, 8, 320, 50, "A CN não mede bem o bem-estar", "red", { fs: 15 }) +
+  arrowsDown(320, [105, 320, 535], 58, 84, 106) +
+  B(10, 108, 190, 60, "Economia não\ndiretamente observada", "yellow", { fs: 13.5 }) +
+  B(225, 108, 190, 60, "Externalidades\n(negativas e positivas)", "yellow", { fs: 13.5 }) +
+  B(440, 108, 190, 60, "Insuficiências\n(falhas estatísticas)", "grey", { fs: 13.5 }),
+  "Limitações e insuficiências da CN");
+
+D.eco_naoobservada = () => svg(640, 230,
+  [["Ilegais", "red", "contra a lei,\nparticipação voluntária", "tráfico, contrabando,\nbens roubados,\njogo ilegal, fraude"],
+   ["Ocultas e subterrâneas", "brand", "legais, mas\nnão declaradas", "evasão fiscal,\nvender sem fatura"],
+   ["Informais", "yellow", "sem qualquer\nregisto", "autoconsumo, trabalho\ndoméstico, voluntariado,\ncuidadores informais"]]
+    .map(([t, k, d, e], i) => { const x = 10 + i * 210; return B(x, 8, 200, 44, t, k, { fs: 13.5 }) + B(x, 60, 200, 58, d, "white", { fs: 13 }) + B(x, 126, 200, 94, e, "grey", { fs: 12.5, fw: 500 }); }).join(""),
+  "Economia não diretamente observada");
+
+D.eco_externalidades = () => svg(640, 220,
+  B(150, 8, 340, 44, "Efeito sobre outros que NÃO está no preço", "navy", { fs: 13.5 }) +
+  arrowsDown(320, [160, 480], 52, 66, 80) +
+  B(10, 82, 300, 38, "Negativa", "red", { fs: 15 }) + B(10, 126, 300, 86, "piora o bem-estar de outros\ncusto social > custo do produtor\nex.: poluição, resíduos tóxicos", "white", { fs: 12.5, fw: 500 }) +
+  B(330, 82, 300, 38, "Positiva", "green", { fs: 15 }) + B(330, 126, 300, 86, "melhora o bem-estar de outros\nex.: educação, investigação,\nvacinas, novas estradas", "white", { fs: 12.5, fw: 500 }),
+  "Externalidades negativas e positivas");
+
+D.eco_joana = () => svg(640, 200,
+  [["Voluntária numa\nassociação\n(sem pagamento)", "Informal\nnão entra na CN", "yellow"], ["Calças numa loja\ncom fatura", "Observada\nentra na CN ✓", "green"], ["Quadro de artista\nde rua sem fatura", "Oculta / subterrânea\nnão entra na CN", "red"]]
+    .map(([a, b, k], i) => { const x = 10 + i * 210; return B(x, 8, 200, 70, a, "white", { fs: 13 }) + L(x + 100, 78, x + 100, 98, { arrow: true }) + B(x, 100, 200, 52, b, k, { fs: 13 }); }).join("") +
+  T(320, 180, "Só a compra com fatura fica registada no PIB", { fs: 14, fw: 700, fill: C.navy }),
+  "O dia da Joana");
+
 export function renderViz(spec) {
   if (!spec) return "";
   const [name, arg] = spec.split(":");

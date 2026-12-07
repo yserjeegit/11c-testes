@@ -1,7 +1,7 @@
 // 11C Testes — static single-page app (no build step).
 // Routes (hash): #/  ·  #/s/:subject  ·  #/s/:subject/u/:unit  ·  #/s/:subject/t/:test
-import { report, flush } from "./report.js?v=4";
-import { renderViz } from "./viz.js";
+import { report, flush } from "./report.js?v=5";
+import { renderViz } from "./viz.js?v=5";
 
 const SUBJECTS = [
   {
@@ -21,7 +21,14 @@ const SUBJECTS = [
     name: "Economia A",
     cover: "img/economia.webp",
     book: "Tudo é Economia 11 · Porto Editora",
-    available: false,
+    available: true,
+    units: [
+      { id: "9.1", file: "data/economia/unit-9-1.json" },
+      { id: "9.2", file: "data/economia/unit-9-2.json" },
+      { id: "9.3", file: "data/economia/unit-9-3.json" },
+      { id: "9.4", file: "data/economia/unit-9-4.json" },
+    ],
+    tests: "data/economia/tests.json",
   },
 ];
 
@@ -63,6 +70,7 @@ const cache = {};
 async function load(url) { if (!cache[url]) cache[url] = fetch(url).then((r) => { if (!r.ok) throw new Error(url); return r.json(); }); return cache[url]; }
 const subjectById = (id) => SUBJECTS.find((s) => s.id === id);
 const unitsLabel = (ids) => (ids.length > 1 ? `Unidades ${ids[0]}–${ids[ids.length - 1]}` : `Unidade ${ids[0]}`);
+const unitsText = (ids) => (ids.length === 1 ? `Unidade ${ids[0]}` : ids.length === 2 ? `Unidades ${ids[0]} e ${ids[1]}` : `Unidades ${ids[0]}–${ids[ids.length - 1]}`);
 
 function topbar(crumbs = []) {
   const c = crumbs.length
@@ -80,11 +88,14 @@ function clearTimer() { if (stopTimer) { stopTimer(); stopTimer = null; } }
 
 async function viewHome() {
   const lang = getLang();
-  const filo = SUBJECTS[0];
-  const units = await Promise.all(filo.units.map((u) => load(u.file)));
-  const total = units.reduce((n, u) => n + u.cards.length, 0);
-  const done = Object.keys(learned()).filter((k) => units.some((u) => u.cards.some((c) => c.id === k))).length;
-  const pct = total ? Math.round((done / total) * 100) : 0;
+  const L = learned();
+  const prog = {};
+  await Promise.all(SUBJECTS.filter((s) => s.available).map(async (s) => {
+    const units = await Promise.all(s.units.map((u) => load(u.file)));
+    const total = units.reduce((n, u) => n + u.cards.length, 0);
+    const done = units.reduce((n, u) => n + u.cards.filter((c) => L[c.id]).length, 0);
+    prog[s.id] = { total, done, pct: total ? Math.round((done / total) * 100) : 0 };
+  }));
 
   app.innerHTML = `${topbar()}
   <main class="wrap">
@@ -106,8 +117,8 @@ async function viewHome() {
     <div class="subjects">
       ${SUBJECTS.map((s) => s.available
         ? `<a class="subject" href="#/s/${s.id}"><img src="${s.cover}" alt="Capa do manual de ${esc(s.name)}">
-            <div><h3>${esc(s.name)}</h3><p>${esc(s.book)}<br>Unidades 1.1 e 1.2 · 3 testes</p>
-            <div class="bar"><i style="width:${pct}%"></i></div><div class="mini">${done}/${total} cartões aprendidos</div>
+            <div><h3>${esc(s.name)}</h3><p>${esc(s.book)}<br>${unitsText(s.units.map((u) => u.id))} · 3 testes</p>
+            <div class="bar"><i style="width:${prog[s.id].pct}%"></i></div><div class="mini">${prog[s.id].done}/${prog[s.id].total} cartões aprendidos</div>
             <p style="margin-top:12px"><span class="go">Começar →</span></p></div></a>`
         : `<div class="subject soon" aria-disabled="true"><img src="${s.cover}" alt="Capa do manual de ${esc(s.name)}">
             <div><h3>${esc(s.name)}</h3><p>${esc(s.book)}</p><span class="badge soon">Em breve</span></div></div>`).join("")}
@@ -144,7 +155,7 @@ async function viewSubject(sid) {
     <div class="grid2">
       ${tdata.tests.map((t) => {
         const best = Object.entries(R).filter(([k]) => k.startsWith(`${sid}/${t.id}|`)).map(([, v]) => v).sort((a, b) => b.pct - a.pct)[0];
-        return `<a class="tile" href="#/s/${sid}/t/${t.id}"><span class="k">${esc(t.title.toUpperCase())}</span><h3>Unidades 1.1 e 1.2</h3>
+        return `<a class="tile" href="#/s/${sid}/t/${t.id}"><span class="k">${esc(t.title.toUpperCase())}</span><h3>${unitsText(Object.keys(tdata.units))}</h3>
           <p>Perguntas mistas: fáceis, médias e difíceis.</p>
           <div class="row"><span class="mini">${best ? `Melhor: ${best.pct}% · ${best.score}/${best.max} pts` : "Ainda não feito"}</span><span class="go" style="color:var(--navy);font-weight:700">Fazer →</span></div></a>`;
       }).join("")}

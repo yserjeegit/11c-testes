@@ -1,0 +1,230 @@
+{
+  "id": "9.3",
+  "title": "Óticas de cálculo do valor do produto",
+  "subtitle": "Valorização do produto, PIB/PNB, bruto/líquido e as óticas da produção, do rendimento e da despesa.",
+  "cards": [
+    {
+      "id": "9.3-01",
+      "title": "Custo de fatores, preços de base e preços de mercado",
+      "viz": "eco_valorizacao",
+      "body": "O valor do produto muda conforme os **impostos** e **subsídios** do Estado. Há **três** formas de o valorizar:\n- **a custo de fatores (cf)** — só a remuneração dos fatores produtivos (salários, rendas, juros, lucros);\n- **a preços de base (pb)** — cf + impostos **ligados à produção** (não ao produto) − subsídios à produção;\n- **a preços de mercado (pm)** — o preço que o **consumidor paga**: inclui **todos** os impostos líquidos de subsídios.\n\nFórmulas:\n- **Ppb = Pcf + (T − Z)** ligados à produção\n- **Ppm = Ppb + (Ti − Zi)** sobre os produtos\n- **Ppm = Pcf + impostos s/ produção e importação − subsídios**\n\nDica: «impostos líquidos de subsídios» = impostos − subsídios.",
+      "tr": {
+        "en": {
+          "title": "Factor cost, basic prices and market prices",
+          "body": "The value of output changes with State **taxes** and **subsidies**. There are **three** ways to value it:\n- **at factor cost (cf)** — only the payment to the factors of production (wages, rents, interest, profits);\n- **at basic prices (pb)** — cf + taxes **on production** (not on products) − production subsidies;\n- **at market prices (pm)** — the price the **consumer pays**: it includes **all** taxes net of subsidies.\n\nFormulas:\n- **Ppb = Pcf + (T − Z)** on production\n- **Ppm = Ppb + (Ti − Zi)** on products\n- **Ppm = Pcf + taxes on production and imports − subsidies**\n\nTip: «taxes net of subsidies» = taxes − subsidies."
+        },
+        "uk": {
+          "title": "Факторна вартість, базові ціни та ринкові ціни",
+          "body": "Вартість продукту змінюється залежно від державних **податків** і **субсидій**. Є **три** способи її оцінити:\n- **за факторною вартістю (cf)** — лише оплата факторів виробництва (зарплати, рента, відсотки, прибутки);\n- **за базовими цінами (pb)** — cf + податки, **пов'язані з виробництвом** (не з продуктом) − субсидії на виробництво;\n- **за ринковими цінами (pm)** — ціна, яку **платить споживач**: містить **усі** податки за вирахуванням субсидій.\n\nФормули:\n- **Ppb = Pcf + (T − Z)** пов'язані з виробництвом\n- **Ppm = Ppb + (Ti − Zi)** на продукти\n- **Ppm = Pcf + податки на виробництво та імпорт − субсидії**\n\nПорада: «податки за вирахуванням субсидій» = податки − субсидії."
+        }
+      }
+    },
+    {
+      "id": "9.3-02",
+      "title": "Exemplo: de cf para pm",
+      "viz": "eco_valorex",
+      "body": "Dados (u.m.):\n- Pcf = **7500**\n- impostos ligados à produção (T) = **950**; subsídios ligados à produção (Z) = **180**\n- impostos sobre os produtos (Ti) = **1268**; subsídios aos produtos (Zi) = **295**\n\n**Passo 1 — preços de base**\nPpb = 7500 + (950 − 180) = 7500 + 770 = **8270 u.m.**\n\n**Passo 2 — preços de mercado**\nPpm = 8270 + (1268 − 295) = 8270 + 973 = **9243 u.m.**\n\nVerificação: Ppm = 7500 + (950 + 1268) − (180 + 295) = 7500 + 2218 − 475 = **9243** ✓",
+      "tr": {
+        "en": {
+          "title": "Example: from cf to pm",
+          "body": "Data (m.u.):\n- Pcf = **7500**\n- taxes on production (T) = **950**; production subsidies (Z) = **180**\n- taxes on products (Ti) = **1268**; product subsidies (Zi) = **295**\n\n**Step 1 — basic prices**\nPpb = 7500 + (950 − 180) = 7500 + 770 = **8270 m.u.**\n\n**Step 2 — market prices**\nPpm = 8270 + (1268 − 295) = 8270 + 973 = **9243 m.u.**\n\nCheck: Ppm = 7500 + (950 + 1268) − (180 + 295) = 7500 + 2218 − 475 = **9243** ✓"
+        },
+        "uk": {
+          "title": "Приклад: від cf до pm",
+          "body": "Дані (гр. од.):\n- Pcf = **7500**\n- податки, пов'язані з виробництвом (T) = **950**; субсидії на виробництво (Z) = **180**\n- податки на продукти (Ti) = **1268**; субсидії на продукти (Zi) = **295**\n\n**Крок 1 — базові ціни**\nPpb = 7500 + (950 − 180) = 7500 + 770 = **8270 гр. од.**\n\n**Крок 2 — ринкові ціни**\nPpm = 8270 + (1268 − 295) = 8270 + 973 = **9243 гр. од.**\n\nПеревірка: Ppm = 7500 + (950 + 1268) − (180 + 295) = 7500 + 2218 − 475 = **9243** ✓"
+        }
+      }
+    },
+    {
+      "id": "9.3-03",
+      "title": "Preços correntes e preços constantes",
+      "viz": "eco_correntes",
+      "body": "Produto = **quantidade × preço**. Se o produto sobe, foi porque se produziu **mais** ou porque os **preços subiram**? Para saber, usamos dois tipos de valorização:\n- **a preços correntes** (produto **nominal**) = quantidade do ano n × **preço do ano n**;\n- **a preços constantes** (produto **real**) = quantidade do ano n × **preço do ano base**.\n\nO produto a preços constantes **tira o efeito dos preços**: só mostra a variação das **quantidades** (do volume).\n\nNo **ano base**, o produto a preços correntes e a preços constantes é **igual**.",
+      "tr": {
+        "en": {
+          "title": "Current prices and constant prices",
+          "body": "Output = **quantity × price**. If output rises, is it because **more** was produced or because **prices went up**? To find out, we use two types of valuation:\n- **at current prices** (**nominal** output) = quantity of year n × **price of year n**;\n- **at constant prices** (**real** output) = quantity of year n × **price of the base year**.\n\nOutput at constant prices **removes the effect of prices**: it only shows the change in **quantities** (volume).\n\nIn the **base year**, output at current prices and at constant prices is **the same**."
+        },
+        "uk": {
+          "title": "Поточні та постійні ціни",
+          "body": "Продукт = **кількість × ціна**. Якщо продукт зріс, то через те, що виробили **більше**, чи через те, що **зросли ціни**? Щоб з'ясувати, використовують два види оцінки:\n- **у поточних цінах** (**номінальний** продукт) = кількість року n × **ціна року n**;\n- **у постійних цінах** (**реальний** продукт) = кількість року n × **ціна базового року**.\n\nПродукт у постійних цінах **прибирає вплив цін**: він показує лише зміну **кількості** (обсягу).\n\nУ **базовому році** продукт у поточних і в постійних цінах **однаковий**."
+        }
+      }
+    },
+    {
+      "id": "9.3-04",
+      "title": "Crescimento nominal, crescimento real e deflator",
+      "viz": "eco_deflator",
+      "body": "- **Taxa de crescimento nominal** = (Produto corrente n − Produto corrente n−1) ÷ Produto corrente n−1 × 100\n- **Taxa de crescimento real** = (Produto constante n − Produto constante n−1) ÷ Produto constante n−1 × 100\n- **Deflator** = Produto nominal ÷ Produto real × 100 → mede a **evolução média dos preços**.\n\nExemplo do país X (base 2020):\n- 2020: corrente **200**, constante **200**\n- 2021: corrente **250**, constante **180**\n\nNominal: (250 − 200) ÷ 200 × 100 = **+25%**\nReal: (180 − 200) ÷ 200 × 100 = **−10%** (produziu-se menos!)\nDeflator 2021: 250 ÷ 180 × 100 = **138,9** → os preços subiram cerca de **39%**.\n\nO deflator do PIB ≠ IPC: o deflator é mais amplo; o IPC sai todos os meses.",
+      "tr": {
+        "en": {
+          "title": "Nominal growth, real growth and the deflator",
+          "body": "- **Nominal growth rate** = (Current output n − Current output n−1) ÷ Current output n−1 × 100\n- **Real growth rate** = (Constant output n − Constant output n−1) ÷ Constant output n−1 × 100\n- **Deflator** = Nominal output ÷ Real output × 100 → measures the **average change in prices**.\n\nExample of country X (base 2020):\n- 2020: current **200**, constant **200**\n- 2021: current **250**, constant **180**\n\nNominal: (250 − 200) ÷ 200 × 100 = **+25%**\nReal: (180 − 200) ÷ 200 × 100 = **−10%** (less was produced!)\nDeflator 2021: 250 ÷ 180 × 100 = **138.9** → prices rose by about **39%**.\n\nGDP deflator ≠ CPI: the deflator is broader; the CPI comes out every month."
+        },
+        "uk": {
+          "title": "Номінальне зростання, реальне зростання і дефлятор",
+          "body": "- **Темп номінального зростання** = (Продукт у поточних цінах n − Продукт у поточних цінах n−1) ÷ Продукт у поточних цінах n−1 × 100\n- **Темп реального зростання** = (Продукт у постійних цінах n − Продукт у постійних цінах n−1) ÷ Продукт у постійних цінах n−1 × 100\n- **Дефлятор** = Номінальний продукт ÷ Реальний продукт × 100 → показує **середню зміну цін**.\n\nПриклад країни X (база 2020):\n- 2020: поточні **200**, постійні **200**\n- 2021: поточні **250**, постійні **180**\n\nНомінальне: (250 − 200) ÷ 200 × 100 = **+25%**\nРеальне: (180 − 200) ÷ 200 × 100 = **−10%** (виробили менше!)\nДефлятор 2021: 250 ÷ 180 × 100 = **138,9** → ціни зросли приблизно на **39%**.\n\nДефлятор ВВП ≠ ІСЦ: дефлятор ширший; ІСЦ публікують щомісяця."
+        }
+      }
+    },
+    {
+      "id": "9.3-05",
+      "title": "Produto interno e produto nacional",
+      "viz": "eco_pipn",
+      "body": "- **Produto interno (PI)** — valor criado **dentro do território económico** por residentes (nacionais ou estrangeiros). Critério da **territorialidade**.\n- **Produto nacional (PN)** — valor criado pelos **residentes**, **dentro ou fora** do território. Conta a **propriedade** dos fatores, não onde estão. Critério da **residência**.\n\nA ligação faz-se com o **SRRM** — saldo dos rendimentos primários com o Resto do Mundo:\n- **SRRM = rendimentos primários recebidos do RM − rendimentos primários pagos ao RM**\n- **PN = PI + SRRM**\n\nSe o SRRM é **negativo** (o país paga mais ao exterior do que recebe), então **PN < PI**.",
+      "tr": {
+        "en": {
+          "title": "Domestic product and national product",
+          "body": "- **Domestic product (PI)** — value created **inside the economic territory** by residents (nationals or foreigners). **Territoriality** criterion.\n- **National product (PN)** — value created by **residents**, **inside or outside** the territory. What counts is the **ownership** of the factors, not where they are. **Residence** criterion.\n\nThe link is the **SRRM** — net primary income with the Rest of the World:\n- **SRRM = primary income received from RoW − primary income paid to RoW**\n- **PN = PI + SRRM**\n\nIf SRRM is **negative** (the country pays more abroad than it receives), then **PN < PI**."
+        },
+        "uk": {
+          "title": "Внутрішній продукт і національний продукт",
+          "body": "- **Внутрішній продукт (PI)** — вартість, створена **всередині економічної території** резидентами (громадянами чи іноземцями). Критерій **території**.\n- **Національний продукт (PN)** — вартість, створена **резидентами**, **всередині чи поза** територією. Важить **власність** на фактори, а не їхнє розташування. Критерій **резидентства**.\n\nЗв'язок між ними — **SRRM**, сальдо первинних доходів з рештою світу:\n- **SRRM = первинні доходи, отримані з-за кордону − первинні доходи, сплачені за кордон**\n- **PN = PI + SRRM**\n\nЯкщо SRRM **від'ємне** (країна платить за кордон більше, ніж отримує), то **PN < PI**."
+        }
+      }
+    },
+    {
+      "id": "9.3-06",
+      "title": "Produto bruto e produto líquido",
+      "viz": "eco_brutoliquido",
+      "body": "As máquinas e os edifícios **gastam-se** com o uso e com o tempo. Esse desgaste chama-se **amortização**, **depreciação** ou **consumo de capital fixo (CCF)**.\n- **Produto bruto (PB)** — **inclui** as amortizações.\n- **Produto líquido (PL)** — **não inclui** as amortizações.\n- **PB = PL + CCF** · **PL = PB − CCF**\n\nJuntando tudo, com um exemplo (u.m.): PIBpm = **1000**, SRRM = **−50**, CCF = **120**, impostos líquidos de subsídios = **100**.\n- PNBpm = 1000 + (−50) = **950**\n- PILpm = 1000 − 120 = **880**\n- PNLpm = 950 − 120 = **830**\n- PIBcf = 1000 − 100 = **900**\n- PNLcf = 830 − 100 = **730**\n\nRegra: cada letra muda com a sua operação (I→N: + SRRM; B→L: − CCF; pm→cf: − impostos líquidos).",
+      "tr": {
+        "en": {
+          "title": "Gross product and net product",
+          "body": "Machines and buildings **wear out** with use and time. This wear is called **depreciation** or **consumption of fixed capital (CCF)**.\n- **Gross product (PB)** — **includes** depreciation.\n- **Net product (PL)** — does **not include** depreciation.\n- **PB = PL + CCF** · **PL = PB − CCF**\n\nPutting it all together, with an example (m.u.): GDPmp = **1000**, SRRM = **−50**, CCF = **120**, taxes net of subsidies = **100**.\n- GNPmp = 1000 + (−50) = **950**\n- NDPmp = 1000 − 120 = **880**\n- NNPmp = 950 − 120 = **830**\n- GDPfc = 1000 − 100 = **900**\n- NNPfc = 830 − 100 = **730**\n\nRule: each letter changes with its own operation (D→N: + SRRM; G→N(et): − CCF; mp→fc: − net taxes)."
+        },
+        "uk": {
+          "title": "Валовий і чистий продукт",
+          "body": "Машини та будівлі **зношуються** з використанням і часом. Цей знос називають **амортизацією** або **споживанням основного капіталу (CCF)**.\n- **Валовий продукт (PB)** — **включає** амортизацію.\n- **Чистий продукт (PL)** — **не включає** амортизацію.\n- **PB = PL + CCF** · **PL = PB − CCF**\n\nУсе разом на прикладі (гр. од.): PIBpm = **1000**, SRRM = **−50**, CCF = **120**, податки за вирахуванням субсидій = **100**.\n- PNBpm = 1000 + (−50) = **950**\n- PILpm = 1000 − 120 = **880**\n- PNLpm = 950 − 120 = **830**\n- PIBcf = 1000 − 100 = **900**\n- PNLcf = 830 − 100 = **730**\n\nПравило: кожна літера змінюється своєю дією (I→N: + SRRM; B→L: − CCF; pm→cf: − чисті податки)."
+        }
+      }
+    },
+    {
+      "id": "9.3-07",
+      "title": "A igualdade básica: Produto = Rendimento = Despesa",
+      "viz": "eco_oticas",
+      "body": "O valor da produção é usado para pagar aos **fatores produtivos** (rendimento). Esse rendimento é **gasto** em consumo e investimento (despesa). Por isso, numa economia em equilíbrio:\n\n**Valor do Produto = Valor do Rendimento = Valor da Despesa**\n\nDaí as **três óticas** de cálculo do PIB — o resultado é **sempre o mesmo**:\n- **Ótica da produção** (ou da oferta) → mostra a **origem**: o contributo de cada ramo/setor.\n- **Ótica do rendimento** → mostra a **repartição**: como o rendimento foi dividido.\n- **Ótica da despesa** (ou da procura) → mostra o **destino**: como a produção foi utilizada.\n\nAtenção: para comparar, os três valores têm de estar na **mesma valorização** (pm, pb ou cf).",
+      "tr": {
+        "en": {
+          "title": "The basic identity: Output = Income = Expenditure",
+          "body": "The value of production is used to pay the **factors of production** (income). That income is **spent** on consumption and investment (expenditure). So, in an economy in equilibrium:\n\n**Value of Output = Value of Income = Value of Expenditure**\n\nHence the **three approaches** to calculate GDP — the result is **always the same**:\n- **Production (output) approach** → shows the **origin**: the contribution of each industry/sector.\n- **Income approach** → shows the **distribution**: how income was shared.\n- **Expenditure (demand) approach** → shows the **destination**: how output was used.\n\nCareful: to compare, the three values must use the **same valuation** (mp, bp or fc)."
+        },
+        "uk": {
+          "title": "Основна тотожність: Продукт = Дохід = Витрати",
+          "body": "Вартість виробництва йде на оплату **факторів виробництва** (дохід). Цей дохід **витрачають** на споживання та інвестиції (витрати). Тому в економіці в рівновазі:\n\n**Вартість продукту = Вартість доходу = Вартість витрат**\n\nЗвідси **три методи** розрахунку ВВП — результат **завжди однаковий**:\n- **Виробничий метод** (пропозиції) → показує **походження**: внесок кожної галузі/сектору.\n- **Метод доходів** → показує **розподіл**: як поділили дохід.\n- **Метод витрат** (попиту) → показує **призначення**: як використали продукцію.\n\nУвага: для порівняння всі три значення мають бути в **однаковій оцінці** (pm, pb або cf)."
+        }
+      }
+    },
+    {
+      "id": "9.3-08",
+      "title": "Ótica da produção e o problema da múltipla contagem",
+      "viz": "eco_cadeia",
+      "body": "- **VBP** (valor bruto da produção) — valor de tudo o que a empresa produz.\n- **CI** (consumo intermédio) — bens e serviços **gastos** na produção (matérias-primas, energia…).\n- **VAB** (valor acrescentado bruto) — o valor **novo** criado: **VAB = VBP − CI** (ou vendas − compras).\n\nExemplo (milhões €): a silvicultura produz madeira (**1000**) → a fábrica faz móveis (**5000**) → a loja vende aos consumidores (**7000**).\n- Soma dos VBP = 1000 + 5000 + 7000 = **13 000** ✗\n- Porquê errado? A madeira foi contada **3 vezes** e os móveis **2 vezes**. É o **problema da múltipla contagem**: registar a mesma produção mais do que uma vez.\n- Valor certo do produto = **7000**.",
+      "tr": {
+        "en": {
+          "title": "Production approach and the multiple counting problem",
+          "body": "- **VBP** (gross output) — value of everything the company produces.\n- **CI** (intermediate consumption) — goods and services **used up** in production (raw materials, energy…).\n- **VAB** (gross value added, GVA) — the **new** value created: **VAB = VBP − CI** (or sales − purchases).\n\nExample (€ million): forestry produces wood (**1000**) → the factory makes furniture (**5000**) → the shop sells to consumers (**7000**).\n- Sum of gross outputs = 1000 + 5000 + 7000 = **13 000** ✗\n- Why wrong? The wood was counted **3 times** and the furniture **2 times**. This is the **multiple counting problem**: recording the same production more than once.\n- Correct value of output = **7000**."
+        },
+        "uk": {
+          "title": "Виробничий метод і проблема повторного рахунку",
+          "body": "- **VBP** (валовий випуск) — вартість усього, що виробило підприємство.\n- **CI** (проміжне споживання) — товари й послуги, **витрачені** у виробництві (сировина, енергія…).\n- **VAB** (валова додана вартість) — **нова** створена вартість: **VAB = VBP − CI** (або продажі − закупівлі).\n\nПриклад (млн €): лісове господарство виробляє деревину (**1000**) → фабрика робить меблі (**5000**) → магазин продає споживачам (**7000**).\n- Сума випусків = 1000 + 5000 + 7000 = **13 000** ✗\n- Чому неправильно? Деревину пораховано **3 рази**, а меблі — **2 рази**. Це **проблема повторного (багаторазового) рахунку**: одну й ту саму продукцію записують більше одного разу.\n- Правильна вартість продукту = **7000**."
+        }
+      }
+    },
+    {
+      "id": "9.3-09",
+      "title": "Dois métodos para evitar a múltipla contagem",
+      "viz": "eco_metodos",
+      "body": "**1. Método dos valores acrescentados** — soma o VAB de todas as empresas/ramos. Não conta os consumos intermédios, por isso nada é contado duas vezes.\nNo exemplo: 1000 + (5000 − 1000) + (7000 − 5000) = 1000 + 4000 + 2000 = **7000**\n\n**2. Método dos produtos finais** — soma só o valor dos **bens finais** (vendidos ao consumidor final, que não voltam a ser transformados).\nNo exemplo: **7000**\n\nOs dois métodos dão **o mesmo valor**.\n\nPara chegar ao **PIBpm** na ótica da produção:\n- **PIBpb = Σ VAB**\n- **PIBpm = Σ VAB + (impostos sobre os produtos − subsídios aos produtos)**",
+      "tr": {
+        "en": {
+          "title": "Two methods to avoid multiple counting",
+          "body": "**1. Value-added method** — add up the GVA of all companies/industries. It does not count intermediate consumption, so nothing is counted twice.\nIn the example: 1000 + (5000 − 1000) + (7000 − 5000) = 1000 + 4000 + 2000 = **7000**\n\n**2. Final products method** — add up only the value of **final goods** (sold to the final consumer, not transformed again).\nIn the example: **7000**\n\nBoth methods give **the same value**.\n\nTo get **GDPmp** in the production approach:\n- **GDPbp = Σ GVA**\n- **GDPmp = Σ GVA + (taxes on products − subsidies on products)**"
+        },
+        "uk": {
+          "title": "Два методи уникнути повторного рахунку",
+          "body": "**1. Метод доданої вартості** — додають VAB усіх підприємств/галузей. Проміжне споживання не враховують, тож ніщо не рахується двічі.\nУ прикладі: 1000 + (5000 − 1000) + (7000 − 5000) = 1000 + 4000 + 2000 = **7000**\n\n**2. Метод кінцевих продуктів** — додають лише вартість **кінцевих товарів** (проданих кінцевому споживачу, які більше не переробляють).\nУ прикладі: **7000**\n\nОбидва методи дають **однаковий результат**.\n\nЩоб отримати **PIBpm** за виробничим методом:\n- **PIBpb = Σ VAB**\n- **PIBpm = Σ VAB + (податки на продукти − субсидії на продукти)**"
+        }
+      }
+    },
+    {
+      "id": "9.3-10",
+      "title": "Ótica do rendimento",
+      "viz": "eco_rendimento",
+      "body": "O VAB serve para **pagar aos fatores produtivos**:\n- trabalho → **salários (S)**;\n- capital → **rendas (R)**, **juros (J)** e **lucros (L)** = rendimento de empresa e propriedade (**EBE** — excedente bruto de exploração — e **rendimento misto**).\n\n**Rendimento interno: RI = S + R + J + L = S + EBE**\n**RI = PIBcf**\n\nDepois:\n- **PIBpm = RI + impostos s/ produção e importação − subsídios**\n- **RNBpm = PIBpm + SRRM** (e **RNBpm = PNBpm**)\n\nExemplo (u.m.): S = 600, R = 50, J = 80, L = 270 → RI = **1000** = PIBcf. Impostos líquidos = 150 → PIBpm = **1150**. SRRM = −30 → RNBpm = **1120**.\n\n**Rendimento misto**: rendimento de quem trabalha por conta própria — é em parte salário, em parte lucro.",
+      "tr": {
+        "en": {
+          "title": "Income approach",
+          "body": "GVA is used to **pay the factors of production**:\n- labour → **wages (S)**;\n- capital → **rents (R)**, **interest (J)** and **profits (L)** = entrepreneurial and property income (**EBE** — gross operating surplus — and **mixed income**).\n\n**Domestic income: RI = S + R + J + L = S + EBE**\n**RI = GDPfc**\n\nThen:\n- **GDPmp = RI + taxes on production and imports − subsidies**\n- **GNImp = GDPmp + SRRM** (and **GNImp = GNPmp**)\n\nExample (m.u.): S = 600, R = 50, J = 80, L = 270 → RI = **1000** = GDPfc. Net taxes = 150 → GDPmp = **1150**. SRRM = −30 → GNImp = **1120**.\n\n**Mixed income**: income of the self-employed — partly wage, partly profit."
+        },
+        "uk": {
+          "title": "Метод доходів",
+          "body": "VAB іде на **оплату факторів виробництва**:\n- праця → **зарплати (S)**;\n- капітал → **рента (R)**, **відсотки (J)** і **прибутки (L)** = доходи від підприємницької діяльності та власності (**EBE** — валовий операційний надлишок — і **змішаний дохід**).\n\n**Внутрішній дохід: RI = S + R + J + L = S + EBE**\n**RI = PIBcf**\n\nДалі:\n- **PIBpm = RI + податки на виробництво та імпорт − субсидії**\n- **RNBpm = PIBpm + SRRM** (і **RNBpm = PNBpm**)\n\nПриклад (гр. од.): S = 600, R = 50, J = 80, L = 270 → RI = **1000** = PIBcf. Чисті податки = 150 → PIBpm = **1150**. SRRM = −30 → RNBpm = **1120**.\n\n**Змішаний дохід**: дохід самозайнятих — частково зарплата, частково прибуток."
+        }
+      }
+    },
+    {
+      "id": "9.3-11",
+      "title": "Rendimento nacional disponível bruto (RNDB)",
+      "viz": "eco_rndb",
+      "body": "Além dos rendimentos primários, os países **trocam transferências correntes** com o Resto do Mundo, sem contrapartida:\n- **remessas** dos emigrantes e imigrantes;\n- subsídios recebidos da **União Europeia**;\n- impostos sobre o rendimento, contribuições e prestações sociais, etc.\n\n**RNDB = RNBpm + (transferências correntes recebidas do RM − transferências correntes pagas ao RM)**\n\nou **RNDB = PIBpm + SRRM + saldo das transferências correntes**\n\nContinuando o exemplo: RNBpm = 1120; transferências recebidas = 60; pagas = 20 → RNDB = 1120 + 40 = **1160 u.m.**\n\nSe o saldo das transferências for **zero**, então **RNDB = RNBpm = PNBpm**.",
+      "tr": {
+        "en": {
+          "title": "Gross national disposable income (RNDB)",
+          "body": "Besides primary income, countries **exchange current transfers** with the Rest of the World, with nothing in return:\n- **remittances** from emigrants and immigrants;\n- subsidies received from the **European Union**;\n- income taxes, social contributions and benefits, etc.\n\n**RNDB = GNImp + (current transfers received from RoW − current transfers paid to RoW)**\n\nor **RNDB = GDPmp + SRRM + net current transfers**\n\nContinuing the example: GNImp = 1120; transfers received = 60; paid = 20 → RNDB = 1120 + 40 = **1160 m.u.**\n\nIf net transfers are **zero**, then **RNDB = GNImp = GNPmp**."
+        },
+        "uk": {
+          "title": "Валовий наявний національний дохід (RNDB)",
+          "body": "Крім первинних доходів, країни **обмінюються поточними трансфертами** з рештою світу, без зустрічної оплати:\n- **грошові перекази** емігрантів та іммігрантів;\n- субсидії від **Європейського Союзу**;\n- податки на доходи, соціальні внески та виплати тощо.\n\n**RNDB = RNBpm + (поточні трансферти, отримані з-за кордону − поточні трансферти, сплачені за кордон)**\n\nабо **RNDB = PIBpm + SRRM + сальдо поточних трансфертів**\n\nПродовжуємо приклад: RNBpm = 1120; отримані трансферти = 60; сплачені = 20 → RNDB = 1120 + 40 = **1160 гр. од.**\n\nЯкщо сальдо трансфертів **нульове**, то **RNDB = RNBpm = PNBpm**."
+        }
+      }
+    },
+    {
+      "id": "9.3-12",
+      "title": "Ótica da despesa",
+      "viz": "eco_despesa",
+      "body": "Aqui o PIB é a **despesa** feita em bens e serviços finais produzidos no território:\n- **C** — consumo privado (famílias, ISFLSF);\n- **G** — consumo público (Administrações Públicas);\n- **I** — investimento = **FBCF** (máquinas, edifícios) **+ VE** (variação de existências = existências finais − iniciais; pode ser **negativa**);\n- **X − M** — exportações menos importações (procura externa líquida).\n\n**PIBpm = DI = C + G + FBCF + VE + (X − M)**\n\nPorque se subtraem as **importações**? Porque foram produzidas **lá fora**, não no território.\n\nNesta ótica, o PIB vem a **preços de mercado**, porque as despesas são feitas aos preços que se pagam.",
+      "tr": {
+        "en": {
+          "title": "Expenditure approach",
+          "body": "Here GDP is the **spending** on final goods and services produced in the territory:\n- **C** — private consumption (households, NPISHs);\n- **G** — government consumption;\n- **I** — investment = **GFCF** (machines, buildings) **+ VE** (change in inventories = closing − opening stocks; can be **negative**);\n- **X − M** — exports minus imports (net external demand).\n\n**GDPmp = DI = C + G + GFCF + VE + (X − M)**\n\nWhy subtract **imports**? Because they were produced **abroad**, not in the territory.\n\nIn this approach GDP comes at **market prices**, because spending is done at the prices paid."
+        },
+        "uk": {
+          "title": "Метод витрат",
+          "body": "Тут ВВП — це **витрати** на кінцеві товари й послуги, вироблені на території:\n- **C** — приватне споживання (домогосподарства, НКОДГ);\n- **G** — державне споживання;\n- **I** — інвестиції = **FBCF** (машини, будівлі) **+ VE** (зміна запасів = кінцеві − початкові запаси; може бути **від'ємною**);\n- **X − M** — експорт мінус імпорт (чистий зовнішній попит).\n\n**PIBpm = DI = C + G + FBCF + VE + (X − M)**\n\nЧому віднімаємо **імпорт**? Бо його вироблено **за кордоном**, а не на території.\n\nЗа цим методом ВВП отримують у **ринкових цінах**, бо витрати здійснюються за цінами, які реально платять."
+        }
+      }
+    },
+    {
+      "id": "9.3-13",
+      "title": "Procura interna, procura global, despesa interna e nacional",
+      "viz": "eco_procura",
+      "body": "- **Consumo total** = C + G\n- **Procura interna** = consumo total + investimento = C + G + I\n- **Procura externa** = exportações (X)\n- **Procura externa líquida** = X − M\n- **Procura global** = procura interna + X\n- **Despesa interna (DI)** = procura global − M = procura interna + (X − M) = **PIBpm**\n- **Despesa nacional (DN)** = DI + SRRM = **PNBpm**\n\nExemplo (u.m.): C = 600, G = 200, FBCF = 180, VE = 20, X = 400, M = 450, SRRM = −30.\n- Consumo total = **800**; I = **200**; procura interna = **1000**\n- Procura global = 1000 + 400 = **1400**\n- DI = 1400 − 450 = **950** (= PIBpm)\n- Procura externa líquida = **−50**; DN = 950 − 30 = **920**\n\nNão confundas: a **procura interna** é só uma **parte** da despesa interna.",
+      "tr": {
+        "en": {
+          "title": "Domestic demand, global demand, domestic and national expenditure",
+          "body": "- **Total consumption** = C + G\n- **Domestic demand** = total consumption + investment = C + G + I\n- **External demand** = exports (X)\n- **Net external demand** = X − M\n- **Global demand** = domestic demand + X\n- **Domestic expenditure (DI)** = global demand − M = domestic demand + (X − M) = **GDPmp**\n- **National expenditure (DN)** = DI + SRRM = **GNPmp**\n\nExample (m.u.): C = 600, G = 200, GFCF = 180, VE = 20, X = 400, M = 450, SRRM = −30.\n- Total consumption = **800**; I = **200**; domestic demand = **1000**\n- Global demand = 1000 + 400 = **1400**\n- DI = 1400 − 450 = **950** (= GDPmp)\n- Net external demand = **−50**; DN = 950 − 30 = **920**\n\nDon't confuse them: **domestic demand** is only **one part** of domestic expenditure."
+        },
+        "uk": {
+          "title": "Внутрішній попит, сукупний попит, внутрішні та національні витрати",
+          "body": "- **Загальне споживання** = C + G\n- **Внутрішній попит** = загальне споживання + інвестиції = C + G + I\n- **Зовнішній попит** = експорт (X)\n- **Чистий зовнішній попит** = X − M\n- **Сукупний (глобальний) попит** = внутрішній попит + X\n- **Внутрішні витрати (DI)** = сукупний попит − M = внутрішній попит + (X − M) = **PIBpm**\n- **Національні витрати (DN)** = DI + SRRM = **PNBpm**\n\nПриклад (гр. од.): C = 600, G = 200, FBCF = 180, VE = 20, X = 400, M = 450, SRRM = −30.\n- Загальне споживання = **800**; I = **200**; внутрішній попит = **1000**\n- Сукупний попит = 1000 + 400 = **1400**\n- DI = 1400 − 450 = **950** (= PIBpm)\n- Чистий зовнішній попит = **−50**; DN = 950 − 30 = **920**\n\nНе плутай: **внутрішній попит** — лише **частина** внутрішніх витрат."
+        }
+      }
+    },
+    {
+      "id": "9.3-14",
+      "title": "Formulário rápido (para os exercícios)",
+      "body": "**Valorização**\n- pm = cf + (impostos − subsídios) · cf = pm − (impostos − subsídios)\n- Deflator = nominal ÷ real × 100\n- Taxa de crescimento = (ano n − ano n−1) ÷ ano n−1 × 100\n\n**Interno / nacional · bruto / líquido**\n- PN = PI + SRRM · SRRM = recebidos − pagos\n- PL = PB − CCF\n\n**Produção**\n- VAB = VBP − CI · PIBpm = Σ VAB + (Ti − Zi)\n\n**Rendimento**\n- RI = S + R + J + L = S + EBE = PIBcf\n- RNBpm = PIBpm + SRRM = PNBpm\n- RNDB = RNBpm + (transf. recebidas − transf. pagas)\n\n**Despesa**\n- I = FBCF + VE · Procura interna = C + G + I\n- Procura global = procura interna + X\n- DI = procura global − M = PIBpm · DN = DI + SRRM",
+      "tr": {
+        "en": {
+          "title": "Quick formula sheet (for exercises)",
+          "body": "**Valuation**\n- mp = fc + (taxes − subsidies) · fc = mp − (taxes − subsidies)\n- Deflator = nominal ÷ real × 100\n- Growth rate = (year n − year n−1) ÷ year n−1 × 100\n\n**Domestic / national · gross / net**\n- PN = PI + SRRM · SRRM = received − paid\n- PL = PB − CCF\n\n**Production**\n- GVA = gross output − intermediate consumption · GDPmp = Σ GVA + (Ti − Zi)\n\n**Income**\n- RI = S + R + J + L = S + EBE = GDPfc\n- GNImp = GDPmp + SRRM = GNPmp\n- RNDB = GNImp + (transfers received − transfers paid)\n\n**Expenditure**\n- I = GFCF + VE · Domestic demand = C + G + I\n- Global demand = domestic demand + X\n- DI = global demand − M = GDPmp · DN = DI + SRRM"
+        },
+        "uk": {
+          "title": "Швидка шпаргалка формул (для задач)",
+          "body": "**Оцінка**\n- pm = cf + (податки − субсидії) · cf = pm − (податки − субсидії)\n- Дефлятор = номінальний ÷ реальний × 100\n- Темп зростання = (рік n − рік n−1) ÷ рік n−1 × 100\n\n**Внутрішній / національний · валовий / чистий**\n- PN = PI + SRRM · SRRM = отримані − сплачені\n- PL = PB − CCF\n\n**Виробництво**\n- VAB = VBP − CI · PIBpm = Σ VAB + (Ti − Zi)\n\n**Доходи**\n- RI = S + R + J + L = S + EBE = PIBcf\n- RNBpm = PIBpm + SRRM = PNBpm\n- RNDB = RNBpm + (отримані трансферти − сплачені трансферти)\n\n**Витрати**\n- I = FBCF + VE · Внутрішній попит = C + G + I\n- Сукупний попит = внутрішній попит + X\n- DI = сукупний попит − M = PIBpm · DN = DI + SRRM"
+        }
+      }
+    }
+  ]
+}
