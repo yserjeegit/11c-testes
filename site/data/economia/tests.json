@@ -1,118 +1,2242 @@
 {
-  "units": {
-    "9.1": "Noção e objetivos da Contabilidade Nacional",
-    "9.2": "Conceitos necessários à Contabilidade Nacional",
-    "9.3": "Óticas de cálculo do valor do produto",
-    "9.4": "Limitações e insuficiências da Contabilidade Nacional"
-  },
-  "tests": [
+ "units": {
+  "9.1": "Noção e objetivos da Contabilidade Nacional",
+  "9.2": "Conceitos necessários à Contabilidade Nacional",
+  "9.3": "Óticas de cálculo do valor do produto",
+  "9.4": "Limitações e insuficiências da Contabilidade Nacional"
+ },
+ "tests": [
+  {
+   "id": "u91",
+   "title": "Teste 9.1",
+   "questions": [
     {
-      "id": "t1",
-      "title": "Teste 1",
-      "questions": [
-        { "u": "9.1", "d": 1, "q": "Um dos objetivos da Contabilidade Nacional é…", "o": ["registar, de forma quantificada, o conjunto da atividade económica de um país", "decidir quais as operações económicas que os agentes devem fazer", "elaborar o balanço e as contas anuais de cada empresa", "aprovar as medidas de política económica do país"], "a": 0, "e": "A CN regista a atividade económica em números. Não decide (decidem os agentes), não faz as contas de cada empresa (é a própria empresa) e não aprova políticas (é o Governo). Ela dá a informação para essas decisões." },
-        { "u": "9.1", "d": 1, "tf": true, "q": "A Contabilidade Nacional representa a economia de forma quantificada, agregada e simplificada.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "É exatamente a definição: quantificada (em dinheiro), agregada (por grandes grupos de agentes) e simplificada (só o essencial)." },
-        { "u": "9.1", "d": 2, "q": "Em Portugal, as **contas financeiras** (depósitos, empréstimos…) são da responsabilidade…", "o": ["do Banco de Portugal", "do Instituto Nacional de Estatística (INE)", "do Ministério das Finanças", "da Comissão Europeia"], "a": 0, "e": "O Banco de Portugal faz as contas financeiras; o INE faz as contas não financeiras (produção, rendimento, despesa)." },
-        { "u": "9.1", "d": 2, "q": "A União Europeia calcula a contribuição de cada país para o orçamento comunitário com base…", "o": ["no rendimento nacional bruto (RNB)", "no número de habitantes", "no valor das exportações", "no consumo das famílias"], "a": 0, "e": "As contas nacionais são usadas pela UE para calcular as contribuições dos Estados-membros com base no RNB de cada um." },
-        { "u": "9.2", "d": 1, "q": "Para ser considerada **residente**, uma unidade tem de ter o seu centro de interesse no território e aí fazer operações de forma duradoura durante, pelo menos…", "o": ["um ano", "seis meses", "dois anos", "cinco anos"], "a": 0, "e": "O critério do SEC2010 é o centro de interesse económico predominante com carácter duradouro: pelo menos um ano." },
-        { "u": "9.2", "d": 2, "q": "A base militar das Lajes, nos Açores, usada pelos EUA, é território económico…", "o": ["dos Estados Unidos da América", "de Portugal", "de Portugal e dos EUA ao mesmo tempo", "de nenhum país"], "a": 0, "e": "É um enclave: fica no território geográfico português, mas é território económico dos EUA. Os enclaves de outros países não pertencem ao território económico nacional." },
-        { "u": "9.2", "d": 2, "q": "Qual destas unidades é **residente** em Portugal?", "o": ["Um engenheiro brasileiro que trabalha numa empresa em Portugal há três anos", "Um turista francês que visita a família em Portugal durante seis meses", "O Banco Europeu de Investimento, com escritório em Lisboa", "Uma família portuguesa que emigrou para a Suíça há cinco anos"], "a": 0, "e": "O engenheiro tem cá o centro de interesse há mais de um ano: é residente (residência ≠ nacionalidade). O turista está menos de um ano, os organismos internacionais são não residentes e a família emigrada é residente na Suíça." },
-        { "u": "9.2", "d": 1, "q": "Uma associação de bombeiros voluntários pertence ao setor institucional…", "o": ["ISFLSF", "Administrações Públicas", "sociedades não financeiras", "famílias"], "a": 0, "e": "É uma instituição privada, sem fim lucrativo, ao serviço das famílias, financiada sobretudo por contribuições voluntárias: ISFLSF." },
-        { "u": "9.2", "d": 2, "q": "A Caixa Geral de Depósitos é um banco controlado pelo Estado. Em que setor institucional se inclui?", "o": ["Sociedades financeiras", "Administrações Públicas", "Sociedades não financeiras", "ISFLSF"], "a": 0, "e": "É um produtor mercantil de serviços financeiros. Mesmo sendo do Estado, como vende no mercado não entra nas Administrações Públicas: é uma sociedade financeira (pública)." },
-        { "u": "9.2", "d": 1, "tf": true, "q": "Um cabeleireiro que trabalha por conta própria, em nome individual, pertence ao setor das famílias.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "Os empresários em nome individual e os profissionais liberais estão no setor famílias, porque não há separação entre o património da pessoa e o da empresa." },
-        { "u": "9.2", "d": 3, "q": "Uma empresa produz queijo (a partir de leite) e também as embalagens de cartão onde o vende. Para a Contabilidade Nacional…", "o": ["tem duas unidades de produção homogénea e conta em dois ramos de atividade", "é uma só unidade institucional e por isso conta num só ramo", "conta em dois setores institucionais diferentes", "só conta em dois ramos se tiver duas sedes"], "a": 0, "e": "Entradas diferentes (leite / cartão), processos diferentes e produtos diferentes = duas unidades de produção homogénea. A mesma empresa fica em dois ramos de atividade, mas continua a ser uma só unidade institucional num só setor." },
-        { "u": "9.2", "d": 3, "q": "Considera: I. base militar do país A no país E; II. embaixada do país B no país A; III. base militar do país C no país A; IV. embaixada do país A no país D. São território económico do país **A**:", "o": ["I e IV", "II e III", "I e II", "III e IV"], "a": 0, "e": "Os enclaves de A no estrangeiro (I e IV) são território económico de A. Os enclaves de outros países dentro de A (II e III) não são. (Exame Nacional 2019, Época Especial.)" },
-        { "u": "9.3", "d": 1, "q": "O produto a **preços de mercado** inclui…", "o": ["todos os impostos sobre a produção e a importação, líquidos de subsídios", "apenas a remuneração dos fatores produtivos", "apenas os impostos ligados à produção", "os subsídios, mas não os impostos"], "a": 0, "e": "Preços de mercado = o que o consumidor paga. Inclui todos os impostos (ligados à produção, aos produtos e à importação) menos os subsídios." },
-        { "u": "9.3", "d": 2, "q": "Pcf = 5000 u.m.; impostos sobre a produção e a importação = 900 u.m.; subsídios à produção e à importação = 300 u.m. Qual é o Ppm?", "o": ["5600 u.m.", "6200 u.m.", "4400 u.m.", "5900 u.m."], "a": 0, "e": "Ppm = Pcf + (impostos − subsídios) = 5000 + (900 − 300) = 5000 + 600 = 5600 u.m." },
-        { "u": "9.3", "d": 2, "q": "O produto a preços correntes foi 400 u.m. em 2020 e 460 u.m. em 2021. A taxa de crescimento nominal foi…", "o": ["+15%", "+13%", "+60%", "+1,15%"], "a": 0, "e": "Taxa nominal = (460 − 400) ÷ 400 × 100 = 60 ÷ 400 × 100 = 15%." },
-        { "u": "9.3", "d": 3, "q": "Em 2021, o produto a preços correntes foi 330 u.m. e a preços constantes de 2020 foi 300 u.m. O deflator de 2021 é…", "o": ["110 — os preços subiram, em média, 10%", "90,9 — os preços desceram cerca de 9%", "110 — as quantidades produzidas subiram 10%", "30 — os preços subiram 30%"], "a": 0, "e": "Deflator = nominal ÷ real × 100 = 330 ÷ 300 × 100 = 110. O deflator mede a evolução dos preços (não das quantidades): face à base (100), subiram 10%." },
-        { "u": "9.3", "d": 1, "q": "Para conhecer a evolução **real** da produção (das quantidades), devemos analisar…", "o": ["o produto a preços constantes", "o produto a preços correntes", "o produto a custo de fatores", "o produto a preços de mercado"], "a": 0, "e": "O produto a preços constantes usa sempre os preços do ano base, por isso tira o efeito da variação dos preços e mostra só a variação do volume." },
-        { "u": "9.3", "d": 2, "q": "PIBpm = 2000 u.m.; rendimentos primários recebidos do Resto do Mundo = 120 u.m.; rendimentos primários pagos ao Resto do Mundo = 200 u.m. Qual é o PNBpm?", "o": ["1920 u.m.", "2080 u.m.", "2320 u.m.", "1680 u.m."], "a": 0, "e": "SRRM = 120 − 200 = −80. PNBpm = PIBpm + SRRM = 2000 + (−80) = 1920 u.m." },
-        { "u": "9.3", "d": 2, "q": "PNB = 1500 u.m. e consumo de capital fixo (amortizações) = 180 u.m. Qual é o PNL?", "o": ["1320 u.m.", "1680 u.m.", "1500 u.m.", "1200 u.m."], "a": 0, "e": "Produto líquido = produto bruto − amortizações: PNL = 1500 − 180 = 1320 u.m." },
-        { "u": "9.3", "d": 1, "q": "O problema da **múltipla contagem** consiste em…", "o": ["registar mais do que uma vez o valor da mesma produção", "não contar as importações", "esquecer as amortizações", "somar os impostos duas vezes"], "a": 0, "e": "Se somarmos a produção de todas as empresas, os consumos intermédios (ex.: a madeira dos móveis) são contados várias vezes." },
-        { "u": "9.3", "d": 2, "q": "Um pescador vende peixe a um grossista por 5000 u.m.; o grossista vende-o a uma peixaria por 7500 u.m.; a peixaria vende-o ao consumidor final por 10 000 u.m. Qual é o valor do produto desta economia?", "o": ["10 000 u.m.", "22 500 u.m.", "17 500 u.m.", "2500 u.m."], "a": 0, "e": "Método dos produtos finais: só conta a venda ao consumidor final = 10 000. Método dos VA: 5000 + (7500 − 5000) + (10 000 − 7500) = 5000 + 2500 + 2500 = 10 000. Somar tudo (22 500) seria múltipla contagem." },
-        { "u": "9.3", "d": 3, "q": "Numa economia com três empresas: A — VBP 5400, CI 2100; B — VBP 7590, CI 4760; C — VBP 9440, CI 6125 (u.m.). Qual é o valor do produto?", "o": ["9445 u.m.", "22 430 u.m.", "12 985 u.m.", "35 415 u.m."], "a": 0, "e": "VAB = VBP − CI. A: 3300; B: 2830; C: 3315. Produto = Σ VAB = 3300 + 2830 + 3315 = 9445 u.m. (22 430 é o VBP total, que tem múltipla contagem.)" },
-        { "u": "9.3", "d": 2, "q": "Na ótica do rendimento, o rendimento interno (RI = S + R + J + L) é igual ao…", "o": ["PIBcf", "PIBpm", "PNBpm", "RNDB"], "a": 0, "e": "As remunerações dos fatores são custos dos fatores produtivos, por isso RI = PIB a custo de fatores. Para chegar ao PIBpm somam-se os impostos líquidos de subsídios." },
-        { "u": "9.3", "d": 3, "q": "Remunerações do trabalho = 7028 u.m.; EBE = 5739 u.m.; impostos sobre a produção e a importação = 1145 u.m.; subsídios = 930 u.m. Qual é o PIBpm?", "o": ["12 982 u.m.", "12 767 u.m.", "14 842 u.m.", "12 552 u.m."], "a": 0, "e": "RI = S + EBE = 7028 + 5739 = 12 767 = PIBcf. PIBpm = 12 767 + (1145 − 930) = 12 767 + 215 = 12 982 u.m." },
-        { "u": "9.3", "d": 2, "q": "C = 500; G = 150; FBCF = 120; variação de existências = −10; X = 300; M = 280 (u.m.). Qual é o PIBpm pela ótica da despesa?", "o": ["780 u.m.", "800 u.m.", "1060 u.m.", "790 u.m."], "a": 0, "e": "I = FBCF + VE = 120 + (−10) = 110. PIBpm = C + G + I + (X − M) = 500 + 150 + 110 + (300 − 280) = 780 u.m." },
-        { "u": "9.3", "d": 3, "q": "Se, mantendo-se tudo o resto constante, os salários aumentarem num país, então…", "o": ["o rendimento nacional disponível bruto aumenta", "o PIBpm diminui", "o excedente bruto de exploração aumenta", "o rendimento nacional não se altera"], "a": 0, "e": "RI = S + R + J + L sobe → PIBpm = RI + impostos líquidos sobe → RNDB = PIBpm + SRRM + transferências sobe. O EBE é a remuneração do capital: não depende dos salários. (Exame Nacional.)" },
-        { "u": "9.4", "d": 1, "q": "O trabalho voluntário numa associação é um exemplo de…", "o": ["atividade informal", "atividade ilegal", "atividade oculta e subterrânea", "externalidade negativa"], "a": 0, "e": "As atividades informais (voluntariado, trabalho doméstico, autoconsumo) normalmente não têm registo, por isso não entram na CN." },
-        { "u": "9.4", "d": 2, "q": "Um vendedor de castanhas na rua, que exerce uma atividade legal mas não passa fatura, faz uma atividade…", "o": ["oculta e subterrânea", "ilegal", "informal de autoconsumo", "observada pela CN"], "a": 0, "e": "A atividade em si é legal, mas não é declarada para fugir ao controlo das autoridades (e aos impostos): é oculta/subterrânea." },
-        { "u": "9.4", "d": 2, "tf": true, "q": "Quando há uma externalidade negativa, o custo para a sociedade (custo social) é maior do que o custo para o produtor.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "Ex.: uma fábrica que polui não paga os custos de saúde e ambiente que provoca. Esses custos recaem sobre outros, por isso o custo social é superior ao custo económico do produtor." },
-        { "u": "9.4", "d": 3, "q": "A descoberta de vacinas gera para a humanidade benefícios muito maiores do que os lucros das farmacêuticas. Isto mostra que a CN…", "o": ["não regista as externalidades positivas", "não regista a economia ilegal", "regista a mesma produção duas vezes", "não inclui as sociedades financeiras"], "a": 0, "e": "Os benefícios para terceiros não estão no preço das vacinas, por isso a CN não os conta: é uma externalidade positiva, uma das limitações da CN." }
-      ]
+     "u": "9.1",
+     "d": 1,
+     "q": "A Contabilidade Nacional é uma técnica de representação…",
+     "o": [
+      "quantificada, agregada e simplificada da atividade económica",
+      "qualitativa e individual de cada empresa",
+      "apenas das contas do Estado",
+      "das contas bancárias de cada família"
+     ],
+     "a": 0,
+     "e": "É a definição de CN: em números (dinheiro), por grandes grupos de agentes e só com o essencial."
     },
     {
-      "id": "t2",
-      "title": "Teste 2",
-      "questions": [
-        { "u": "9.1", "d": 1, "q": "A Contabilidade Nacional regista a atividade económica de um país, normalmente durante…", "o": ["um ano", "um mês", "dez anos", "uma semana"], "a": 0, "e": "O período de referência habitual é o ano (há também contas trimestrais)." },
-        { "u": "9.1", "d": 2, "q": "Porque é importante que todos os países da UE usem o SEC2010?", "o": ["Para que os resultados sejam comparáveis entre países", "Para que todos os países tenham o mesmo PIB", "Para que o BCE faça a contabilidade das empresas", "Para que os impostos sejam iguais em todos os países"], "a": 0, "e": "O SEC2010 é a metodologia comum e obrigatória: as mesmas regras e definições garantem dados consistentes e comparáveis." },
-        { "u": "9.1", "d": 2, "tf": true, "q": "A Contabilidade Nacional aprova as medidas de política económica do Governo.", "o": ["Verdadeiro", "Falso"], "a": 1, "e": "Falso. Quem aprova é o Governo. A CN dá a informação que fundamenta e ajuda a avaliar essas medidas." },
-        { "u": "9.1", "d": 2, "tf": true, "q": "A comparabilidade internacional dos dados da Contabilidade Nacional aplica-se apenas aos países da União Europeia.", "o": ["Verdadeiro", "Falso"], "a": 1, "e": "Falso. O SEC baseia-se no Sistema de Contas Nacionais (SCN) da ONU, por isso permite comparar também com países fora da UE." },
-        { "u": "9.2", "d": 1, "tf": true, "q": "Um estrangeiro pode ser residente em Portugal.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "Verdadeiro. O critério é a residência (centro de interesse económico há pelo menos um ano), não a nacionalidade." },
-        { "u": "9.2", "d": 1, "q": "A Câmara Municipal de Faro pertence ao setor institucional…", "o": ["Administrações Públicas", "sociedades não financeiras", "ISFLSF", "famílias"], "a": 0, "e": "É um produtor público não mercantil, financiado por impostos e taxas: Administrações Públicas (subsetor da administração local)." },
-        { "u": "9.2", "d": 2, "q": "Uma estudante portuguesa está a fazer o curso em Inglaterra há dois anos, mas a sua família vive em Portugal. Para a CN, ela…", "o": ["continua residente em Portugal", "passou a ser residente em Inglaterra", "é não residente nos dois países", "passou a pertencer a um organismo internacional"], "a": 0, "e": "Segundo o SEC2010, os estudantes no estrangeiro continuam residentes no território onde a família tem o centro de interesse, mesmo que o estudo dure mais de um ano." },
-        { "u": "9.2", "d": 2, "q": "Uma unidade residente é uma **unidade institucional** se…", "o": ["tem autonomia de decisão na sua função principal e uma contabilidade completa", "tem mais de dez trabalhadores", "tem lucro todos os anos", "tem sede em Lisboa"], "a": 0, "e": "A unidade institucional é um centro elementar de decisão económica: autonomia de decisão + contabilidade completa (ou possibilidade de a ter)." },
-        { "u": "9.2", "d": 2, "q": "Uma empresa residente na China que exporta para uma empresa portuguesa pertence, para a CN portuguesa, ao setor…", "o": ["Resto do Mundo", "sociedades não financeiras", "sociedades financeiras", "ISFLSF"], "a": 0, "e": "É uma unidade não residente que faz operações com residentes em Portugal: Resto do Mundo." },
-        { "u": "9.2", "d": 1, "q": "Os principais recursos das Administrações Públicas são…", "o": ["impostos, taxas e contribuições obrigatórias", "as vendas de bens no mercado", "as contribuições voluntárias das famílias", "os serviços financeiros prestados"], "a": 0, "e": "As Administrações Públicas são financiadas por pagamentos obrigatórios feitos por outros setores (impostos, taxas, contribuições sociais)." },
-        { "u": "9.2", "d": 3, "q": "A Lusa – Agência de Notícias de Portugal, S.A. e a Operação Nariz Vermelho (associação sem fim lucrativo) pertencem, respetivamente, aos setores…", "o": ["sociedades não financeiras e ISFLSF", "Administrações Públicas e ISFLSF", "sociedades não financeiras e Administrações Públicas", "ISFLSF e sociedades não financeiras"], "a": 0, "e": "A Lusa é uma sociedade anónima que vende serviços não financeiros (mesmo com capital público, é mercantil). A Operação Nariz Vermelho é privada, sem fim lucrativo, ao serviço das famílias: ISFLSF." },
-        { "u": "9.2", "d": 3, "q": "Um **ramo de atividade** agrupa…", "o": ["unidades que exercem o mesmo tipo de atividade produtiva, sejam mercantis ou não", "unidades institucionais com o mesmo comportamento económico", "todas as empresas do mesmo dono", "todas as empresas da mesma região"], "a": 0, "e": "O ramo junta unidades de produção homogénea com a mesma atividade (critério funcional). Agrupar por comportamento semelhante é o setor institucional." },
-        { "u": "9.3", "d": 1, "q": "O produto a **custo de fatores** corresponde…", "o": ["à remuneração dos fatores produtivos usados na produção", "ao preço pago pelo consumidor", "ao valor com todos os impostos incluídos", "ao valor das exportações"], "a": 0, "e": "Custo de fatores = salários, rendas, juros e lucros, sem impostos nem subsídios." },
-        { "u": "9.3", "d": 2, "q": "Ppb = 22 400 u.m.; impostos sobre os produtos = 6113 u.m.; subsídios aos produtos = 581 u.m. Qual é o Ppm?", "o": ["27 932 u.m.", "28 513 u.m.", "16 868 u.m.", "21 819 u.m."], "a": 0, "e": "Ppm = Ppb + (impostos s/ produtos − subsídios aos produtos) = 22 400 + (6113 − 581) = 22 400 + 5532 = 27 932 u.m." },
-        { "u": "9.3", "d": 2, "q": "Pcf = 7500 u.m.; impostos ligados à produção = 950 u.m.; subsídios ligados à produção = 180 u.m. Qual é o Ppb?", "o": ["8270 u.m.", "8450 u.m.", "7320 u.m.", "8630 u.m."], "a": 0, "e": "Ppb = Pcf + (T − Z) = 7500 + (950 − 180) = 7500 + 770 = 8270 u.m." },
-        { "u": "9.3", "d": 3, "q": "Uma economia produz só um bem. Em 2020 (ano base): 100 unidades a 5 u.m. Em 2021: 110 unidades a 6 u.m. Qual foi a taxa de crescimento **real**?", "o": ["+10%", "+32%", "+20%", "+12%"], "a": 0, "e": "Produto real 2020 = 100 × 5 = 500. Produto real 2021 (a preços de 2020) = 110 × 5 = 550. Taxa real = (550 − 500) ÷ 500 × 100 = 10%. (+32% seria a taxa nominal: 660 vs 500.)" },
-        { "u": "9.3", "d": 3, "q": "Uma economia produz só um bem. Em 2020 (ano base): 100 unidades a 5 u.m. Em 2021: 110 unidades a 6 u.m. Qual é o deflator de 2021?", "o": ["120", "132", "110", "83,3"], "a": 0, "e": "Nominal 2021 = 110 × 6 = 660. Real 2021 = 110 × 5 = 550. Deflator = 660 ÷ 550 × 100 = 120: os preços subiram 20%." },
-        { "u": "9.3", "d": 1, "tf": true, "q": "No ano base, o produto a preços correntes é igual ao produto a preços constantes.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "Verdadeiro: no ano base, os «preços do ano» e os «preços do ano base» são os mesmos." },
-        { "u": "9.3", "d": 2, "q": "O **produto nacional** (PN) corresponde ao valor criado…", "o": ["pelos residentes, dentro ou fora do território económico", "dentro do território económico, por residentes de qualquer nacionalidade", "apenas por cidadãos portugueses", "apenas fora do território económico"], "a": 0, "e": "O PN segue o critério da residência (propriedade dos fatores). O que está dentro do território é o produto interno. PN = PI + SRRM." },
-        { "u": "9.3", "d": 2, "q": "PIB = 104 268,7 u.m. e consumo de capital fixo = 20 456,3 u.m. Qual é o PIL?", "o": ["83 812,4 u.m.", "124 725,0 u.m.", "84 812,4 u.m.", "20 456,3 u.m."], "a": 0, "e": "PIL = PIB − CCF = 104 268,7 − 20 456,3 = 83 812,4 u.m." },
-        { "u": "9.3", "d": 3, "q": "PIBpm = 150 900; impostos s/ produção e importação líquidos de subsídios = 4025; CCF = 2387 (milhões u.m.). Os rendimentos pagos ao RM são iguais aos recebidos. Qual é o PNLcf?", "o": ["144 488", "146 875", "148 513", "157 312"], "a": 0, "e": "SRRM = 0, logo PNB = PIB. PNLcf = PIBpm + SRRM − CCF − impostos líquidos = 150 900 + 0 − 2387 − 4025 = 144 488 milhões u.m." },
-        { "u": "9.3", "d": 1, "q": "O **método dos produtos finais** evita a múltipla contagem porque…", "o": ["só conta os bens vendidos ao consumidor final", "conta todas as vendas de todas as empresas", "soma os consumos intermédios", "exclui os serviços"], "a": 0, "e": "Os bens finais já não voltam a ser transformados, por isso o valor dos bens intermédios não é contado outra vez." },
-        { "u": "9.3", "d": 2, "q": "A silvicultura vende madeira por 1000 à fábrica de móveis; a fábrica vende móveis por 5000 às lojas; as lojas vendem-nos por 7000 aos consumidores (milhões €). Qual é o VAB da fábrica de móveis?", "o": ["4000", "5000", "6000", "2000"], "a": 0, "e": "VAB = VBP − CI = 5000 − 1000 = 4000 milhões €." },
-        { "u": "9.3", "d": 3, "q": "EBE = 74 005,2; remunerações do trabalho = 84 836,7; impostos líquidos de subsídios = 20 768,8; rendimentos primários recebidos do RM = 11 035,8; pagos ao RM = 16 750,5 (milhares u.m.). Qual é o RNBpm?", "o": ["173 896,0", "185 325,4", "179 610,7", "158 841,9"], "a": 0, "e": "RI = 84 836,7 + 74 005,2 = 158 841,9. PIBpm = 158 841,9 + 20 768,8 = 179 610,7. SRRM = 11 035,8 − 16 750,5 = −5714,7. RNBpm = 179 610,7 − 5714,7 = 173 896,0." },
-        { "u": "9.3", "d": 1, "q": "O investimento (formação bruta de capital) é igual a…", "o": ["FBCF + variação de existências", "consumo privado + consumo público", "exportações − importações", "poupança − consumo"], "a": 0, "e": "I = FBCF (máquinas, edifícios…) + VE (existências finais − existências iniciais)." },
-        { "u": "9.3", "d": 3, "q": "Portugal, 2019 (milhões €): PIBpm = 214 374,6; FBC = 39 643,4; exportações = 93 271,0; importações = 92 301,8. Qual foi o consumo total (C + G)?", "o": ["173 762,0", "175 700,4", "213 405,4", "306 676,4"], "a": 0, "e": "PIBpm = (C + G) + I + (X − M). X − M = 969,2. C + G = 214 374,6 − 39 643,4 − 969,2 = 173 762,0. (306 676,4 seria a procura global = PIB + M.)" },
-        { "u": "9.4", "d": 1, "q": "Qual destas é uma **atividade ilegal**?", "o": ["Contrabando", "Trabalho doméstico feito pela família", "Voluntariado", "Horta para autoconsumo"], "a": 0, "e": "O contrabando é contra a lei. As outras são atividades informais." },
-        { "u": "9.4", "d": 2, "q": "A formação dos trabalhadores e a investigação científica são exemplos de…", "o": ["externalidades positivas", "externalidades negativas", "atividades ocultas", "atividades ilegais"], "a": 0, "e": "Trazem benefícios a outros agentes (mais produtividade, conhecimento) que não estão refletidos nos preços." },
-        { "u": "9.4", "d": 2, "tf": true, "q": "A evasão fiscal é uma atividade informal.", "o": ["Verdadeiro", "Falso"], "a": 1, "e": "Falso. A evasão fiscal é uma atividade oculta e subterrânea: a atividade é legal, mas não é declarada para fugir aos impostos." },
-        { "u": "9.4", "d": 3, "q": "Uma empresa não enviou ao INE a informação sobre a sua produção. Isto é…", "o": ["uma insuficiência da CN (falha estatística)", "uma externalidade positiva", "uma atividade ilegal", "um problema de múltipla contagem"], "a": 0, "e": "As falhas no envio de informação pelas empresas ou erros na recolha de dados são insuficiências da CN: produções que deviam ser contadas e não são." }
-      ]
+     "u": "9.1",
+     "d": 1,
+     "tf": true,
+     "q": "A CN regista a produção, o rendimento e a despesa de um país.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. A CN mede a produção, os rendimentos pagos aos fatores e a despesa feita com esses rendimentos."
     },
     {
-      "id": "t3",
-      "title": "Teste 3",
-      "questions": [
-        { "u": "9.1", "d": 1, "q": "Dizer que a informação da CN é **agregada** significa que…", "o": ["junta muitos agentes económicos em grandes grupos", "apresenta os dados empresa a empresa", "é só qualitativa, sem números", "inclui apenas as famílias"], "a": 0, "e": "A CN não mostra cada agente sozinho, mas grupos (setores, ramos) com comportamento ou atividade semelhante." },
-        { "u": "9.1", "d": 2, "q": "Os empresários usam a informação da CN sobretudo para…", "o": ["perceber a sua posição no mercado e decidir se devem investir", "calcular os salários dos seus trabalhadores", "pagar o IVA", "elaborar o seu balanço anual"], "a": 0, "e": "Conhecer a evolução da sua atividade e das outras ajuda a decidir se é altura de investir ou de esperar." },
-        { "u": "9.1", "d": 2, "q": "Qual destas é uma utilização da CN pela União Europeia?", "o": ["Controlar o défice e a dívida pública em percentagem do PIB", "Fixar os preços dos produtos nos supermercados", "Decidir o salário de cada trabalhador", "Aprovar o orçamento de cada família"], "a": 0, "e": "O controlo dos défices excessivos usa rácios do défice e da dívida em % do PIB, calculados com as contas nacionais." },
-        { "u": "9.1", "d": 1, "tf": true, "q": "O INE é responsável pelas contas não financeiras em Portugal.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "Verdadeiro. O INE faz as contas não financeiras; o Banco de Portugal faz as contas financeiras." },
-        { "u": "9.2", "d": 1, "tf": true, "q": "O espaço aéreo e as águas territoriais portuguesas fazem parte do território económico português.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "Verdadeiro. O território económico inclui o espaço aéreo, as águas territoriais e a plataforma continental." },
-        { "u": "9.2", "d": 2, "q": "A embaixada de Portugal em Cabo Verde é território económico…", "o": ["de Portugal", "de Cabo Verde", "de Portugal e de Cabo Verde", "de nenhum dos dois países"], "a": 0, "e": "É um enclave territorial de Portugal no estrangeiro: pertence ao território económico português." },
-        { "u": "9.2", "d": 2, "q": "O Banco de Portugal pertence ao setor institucional…", "o": ["sociedades financeiras", "Administrações Públicas", "ISFLSF", "Resto do Mundo"], "a": 0, "e": "A sua atividade principal é financeira. O manual inclui o Banco de Portugal nos exemplos de sociedades financeiras." },
-        { "u": "9.2", "d": 2, "q": "Um pequeno agricultor que produz legumes apenas para consumo da sua casa pertence ao setor…", "o": ["famílias", "sociedades não financeiras", "ISFLSF", "Administrações Públicas"], "a": 0, "e": "Quem produz bens exclusivamente para consumo próprio está incluído no setor famílias." },
-        { "u": "9.2", "d": 3, "q": "Qual destas afirmações é **verdadeira**?", "o": ["A embaixada da Colômbia em Portugal é território económico da Colômbia", "A base das Lajes, nos Açores, é território económico português", "Uma filial de uma empresa portuguesa instalada na Bélgica há nove meses é residente na Bélgica", "Uma plataforma de petróleo da francesa Total em águas internacionais é território económico português"], "a": 0, "e": "Os enclaves pertencem ao país que os usa (Colômbia; EUA nas Lajes). Nove meses é menos de um ano, por isso a filial não é residente na Bélgica. A plataforma da Total é território económico francês." },
-        { "u": "9.2", "d": 2, "q": "As ISFLSF obtêm os seus recursos principalmente através de…", "o": ["contribuições voluntárias das famílias ou das Administrações Públicas", "vendas de bens no mercado", "juros de empréstimos concedidos", "impostos obrigatórios"], "a": 0, "e": "As ISFLSF são produtores não mercantis privados: vivem sobretudo de donativos, quotas e apoios voluntários." },
-        { "u": "9.2", "d": 3, "q": "Uma unidade é residente, não é uma família, é produtora **não mercantil** e é **controlada pelas Administrações Públicas**. Em que setor fica?", "o": ["Administrações Públicas", "ISFLSF", "Sociedades não financeiras públicas", "Resto do Mundo"], "a": 0, "e": "Segue o esquema: residente → não é família → não mercantil → controlada pelo Estado → Administrações Públicas. Se fosse não mercantil privada, seria ISFLSF." },
-        { "u": "9.2", "d": 1, "q": "Os setores de atividade (primário, secundário e terciário) agrupam…", "o": ["ramos de atividade semelhantes", "setores institucionais", "famílias e empresas", "países da União Europeia"], "a": 0, "e": "Os ramos de atividade agregam-se em três setores de atividade. Em Portugal, o terciário vale hoje cerca de 3/4 do produto." },
-        { "u": "9.3", "d": 1, "q": "Qual é a igualdade básica da Contabilidade Nacional?", "o": ["Produto = Rendimento = Despesa", "Produto = Consumo = Poupança", "PIB = PNB = RNDB", "Exportações = Importações"], "a": 0, "e": "O valor da produção é distribuído como rendimento, que é gasto em despesa. Por isso as três óticas dão o mesmo resultado." },
-        { "u": "9.3", "d": 1, "q": "A ótica da **despesa** permite saber…", "o": ["qual foi o destino (a utilização) da produção", "como foi repartido o rendimento", "o contributo de cada ramo para o produto", "quantas empresas existem"], "a": 0, "e": "Produção → origem (contributo dos ramos); rendimento → repartição; despesa → destino/utilização." },
-        { "u": "9.3", "d": 2, "q": "País X: em 2019 produziu 100 000 canetas a 0,60 e 30 000 marcadores a 1,80; em 2020, 85 000 canetas a 0,75 e 35 000 marcadores a 1,90 (u.m.). Qual é o produto de 2020 a **preços correntes**?", "o": ["130 250 u.m.", "114 000 u.m.", "120 000 u.m.", "244 250 u.m."], "a": 0, "e": "Preços correntes = quantidades de 2020 × preços de 2020 = 85 000 × 0,75 + 35 000 × 1,90 = 63 750 + 66 500 = 130 250 u.m." },
-        { "u": "9.3", "d": 3, "q": "Com os mesmos dados (2019: 100 000 canetas a 0,60 e 30 000 marcadores a 1,80; 2020: 85 000 canetas a 0,75 e 35 000 marcadores a 1,90), qual foi a taxa de crescimento **real** (base 2019)?", "o": ["0%", "+14,3%", "−14,3%", "+12,5%"], "a": 0, "e": "Real 2019 = 60 000 + 54 000 = 114 000. Real 2020 (preços de 2019) = 85 000 × 0,60 + 35 000 × 1,80 = 51 000 + 63 000 = 114 000. Taxa real = 0%. O produto nominal subiu (+14,3%) só por causa dos preços." },
-        { "u": "9.3", "d": 2, "q": "PIBpm = 505 538,2 e impostos s/ produção e importação líquidos de subsídios = 35 451,9 (milhões u.m.). Qual é o PIBcf?", "o": ["470 086,3", "540 990,1", "503 088,2", "501 238,2"], "a": 0, "e": "PIBcf = PIBpm − impostos líquidos de subsídios = 505 538,2 − 35 451,9 = 470 086,3 milhões u.m." },
-        { "u": "9.3", "d": 3, "q": "PIBpm = 505 538,2; impostos líquidos de subsídios = 35 451,9; CCF = 2450; SRRM = 4300 (milhões u.m.). Qual é o PNLcf?", "o": ["471 936,3", "463 336,3", "507 388,2", "474 386,3"], "a": 0, "e": "PNLcf = PIBpm + SRRM − CCF − impostos líquidos = 505 538,2 + 4300 − 2450 − 35 451,9 = 471 936,3. (507 388,2 é o PNLpm; 474 386,3 esquece o CCF.)" },
-        { "u": "9.3", "d": 1, "tf": true, "q": "As amortizações (consumo de capital fixo) correspondem ao desgaste das máquinas e dos edifícios ao longo da produção.", "o": ["Verdadeiro", "Falso"], "a": 0, "e": "Verdadeiro. É a perda de valor do capital fixo pelo uso, pelo tempo e pela desatualização tecnológica. PL = PB − CCF." },
-        { "u": "9.3", "d": 2, "q": "Se o SRRM de um país é **negativo**, então…", "o": ["o PNB é menor do que o PIB", "o PNB é maior do que o PIB", "o PNB é igual ao PIB", "o PIL é maior do que o PIB"], "a": 0, "e": "PNB = PIB + SRRM. Com SRRM negativo (o país paga mais rendimentos ao exterior do que recebe), PNB < PIB." },
-        { "u": "9.3", "d": 2, "q": "A empresa agrícola vende algodão por 2250 à fábrica de tecidos; esta vende tecido por 3900 à fábrica de camisas; esta vende camisas por 5400 às lojas; as lojas vendem-nas por 6000 aos consumidores (u.m.). Qual é o valor do produto?", "o": ["6000 u.m.", "17 550 u.m.", "11 550 u.m.", "5400 u.m."], "a": 0, "e": "VA: 2250 + (3900 − 2250) + (5400 − 3900) + (6000 − 5400) = 2250 + 1650 + 1500 + 600 = 6000 = valor do produto final. 17 550 é a soma de todas as vendas (múltipla contagem)." },
-        { "u": "9.3", "d": 3, "q": "Três empresas: A — VBP 28 700, VAB 16 680; B — VBP 26 000, VAB 14 500; C — VBP 45 000, VAB 36 100 (u.m.). Qual é o valor dos **consumos intermédios** desta economia?", "o": ["32 420 u.m.", "67 280 u.m.", "99 700 u.m.", "166 980 u.m."], "a": 0, "e": "CI = VBP − VAB. A: 12 020; B: 11 500; C: 8900. Total = 32 420 u.m. (99 700 é o VBP total e 67 280 é o produto.)" },
-        { "u": "9.3", "d": 2, "q": "O **rendimento misto** é…", "o": ["o rendimento de quem trabalha por conta própria, em parte salário e em parte lucro", "o rendimento das rendas e dos juros", "o saldo das transferências com o estrangeiro", "o total dos subsídios pagos pelo Estado"], "a": 0, "e": "O trabalhador por conta própria é ao mesmo tempo trabalhador e empresário: o seu rendimento não é só salário nem só lucro." },
-        { "u": "9.3", "d": 3, "q": "RNBpm = 12 619 u.m.; transferências correntes recebidas do RM = 632 u.m.; transferências correntes pagas ao RM = 548 u.m. Qual é o RNDB?", "o": ["12 703 u.m.", "12 535 u.m.", "13 799 u.m.", "12 619 u.m."], "a": 0, "e": "RNDB = RNBpm + (recebidas − pagas) = 12 619 + (632 − 548) = 12 619 + 84 = 12 703 u.m." },
-        { "u": "9.3", "d": 3, "q": "C = 118 409,3; G = 36 987,5; investimento = 37 944,6; X = 54 007,7; M = 67 738,4 (milhares u.m.). Qual é a **despesa interna**?", "o": ["179 610,7", "247 349,1", "193 341,4", "315 087,5"], "a": 0, "e": "Procura interna = 118 409,3 + 36 987,5 + 37 944,6 = 193 341,4. Procura global = 193 341,4 + 54 007,7 = 247 349,1. DI = 247 349,1 − 67 738,4 = 179 610,7 (= PIBpm)." },
-        { "u": "9.3", "d": 2, "q": "Exportações = 93 271,0 e importações = 92 301,8 (milhões €). A procura externa líquida é…", "o": ["+969,2 milhões €", "−969,2 milhões €", "185 572,8 milhões €", "93 271,0 milhões €"], "a": 0, "e": "Procura externa líquida = X − M = 93 271,0 − 92 301,8 = +969,2 milhões €. (93 271,0 seria a procura externa, só as exportações.)" },
-        { "u": "9.4", "d": 1, "q": "Cozinhar as refeições em casa e cortar a relva do próprio jardim são exemplos de…", "o": ["atividades informais, não registadas pela CN", "atividades ilegais", "externalidades negativas", "produção mercantil registada no PIB"], "a": 0, "e": "Os serviços que as famílias produzem para si próprias aumentam o bem-estar, mas não têm registo nem preço: não entram no PIB." },
-        { "u": "9.4", "d": 2, "q": "Uma empresa faz uma descarga poluente num rio e a praia próxima fica interdita. Para a CN, isto é…", "o": ["uma externalidade negativa, que não está refletida no preço", "uma atividade informal", "uma perda já descontada no PIB", "um erro na recolha da informação"], "a": 0, "e": "A poluição piora o bem-estar de outros sem que a empresa pague por isso. A CN não desconta esse custo: é uma limitação." },
-        { "u": "9.4", "d": 2, "tf": true, "q": "O PIB é uma medida perfeita do bem-estar da população.", "o": ["Verdadeiro", "Falso"], "a": 1, "e": "Falso. O PIB ignora a economia não observada e as externalidades, por isso não mede com rigor o bem-estar." },
-        { "u": "9.4", "d": 3, "q": "Qual destas situações é uma **atividade oculta e subterrânea**?", "o": ["Um eletricista faz trabalhos legais, mas não declara os rendimentos", "Uma pessoa vende bens roubados", "Uma família planta legumes para consumo próprio", "Uma pessoa faz voluntariado num hospital"], "a": 0, "e": "Oculta = atividade legal não declarada (evasão fiscal). Vender bens roubados é ilegal; a horta e o voluntariado são atividades informais." }
-      ]
+     "u": "9.1",
+     "d": 1,
+     "q": "Em Portugal, as **contas não financeiras** são produzidas pelo…",
+     "o": [
+      "INE",
+      "Banco de Portugal",
+      "Ministério da Economia",
+      "Eurostat"
+     ],
+     "a": 0,
+     "e": "O INE faz as contas não financeiras; o Banco de Portugal faz as contas financeiras."
+    },
+    {
+     "u": "9.1",
+     "d": 1,
+     "q": "As regras usadas para produzir as contas nacionais na União Europeia estão no…",
+     "o": [
+      "SEC2010",
+      "CAE-Rev.3",
+      "IPC",
+      "Código do IVA"
+     ],
+     "a": 0,
+     "e": "O SEC2010 (Sistema Europeu de Contas Nacionais e Regionais) é a metodologia obrigatória na UE. A CAE é a lista de ramos de atividade."
+    },
+    {
+     "u": "9.1",
+     "d": 1,
+     "q": "A CN mede a atividade económica em…",
+     "o": [
+      "valor monetário (dinheiro)",
+      "unidades físicas (kg, litros)",
+      "horas de trabalho apenas",
+      "opiniões dos cidadãos"
+     ],
+     "a": 0,
+     "e": "A CN só mede o que pode ser medido em dinheiro: quantidades × preços."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "As **contas financeiras** mostram sobretudo…",
+     "o": [
+      "como os agentes aplicam as poupanças ou se financiam (depósitos, empréstimos)",
+      "o valor da produção de cada ramo",
+      "quantas pessoas estão empregadas",
+      "a evolução dos preços no consumidor"
+     ],
+     "a": 0,
+     "e": "As contas financeiras registam ativos e passivos financeiros: depósitos, empréstimos, etc."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "Elaborar o balanço e as contas anuais de uma empresa é tarefa…",
+     "o": [
+      "da própria empresa, não da CN",
+      "da Contabilidade Nacional",
+      "do INE",
+      "do Banco de Portugal"
+     ],
+     "a": 0,
+     "e": "A contabilidade da empresa é microeconómica. A CN descreve a economia em termos agregados (macroeconomia), embora use informação das empresas."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "tf": true,
+     "q": "A CN pertence à Macroeconomia: descreve as relações entre os agentes em termos agregados.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. A CN não olha para cada agente sozinho, mas para grandes grupos (setores, ramos)."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "Na União Europeia, a atribuição dos **fundos estruturais** baseia-se sobretudo…",
+     "o": [
+      "nas contas regionais",
+      "no número de empresas de cada país",
+      "no valor das importações",
+      "no índice de preços no consumidor"
+     ],
+     "a": 0,
+     "e": "As contas regionais, coerentes com as nacionais, são usadas para distribuir os fundos estruturais."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "A OCDE e o FMI usam a informação da CN de cada país para…",
+     "o": [
+      "fazer comparações internacionais",
+      "aprovar os orçamentos nacionais",
+      "cobrar impostos",
+      "fazer a contabilidade das empresas"
+     ],
+     "a": 0,
+     "e": "Como as contas seguem regras comuns, estas organizações podem comparar países."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "Que dado da CN é uma referência importante para a política monetária da Zona Euro?",
+     "o": [
+      "as taxas de crescimento trimestrais do PIB",
+      "o número de bancos de cada país",
+      "o salário mínimo",
+      "as exportações de cada empresa"
+     ],
+     "a": 0,
+     "e": "O Banco Central Europeu acompanha o crescimento trimestral do PIB para decidir a política monetária."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "tf": true,
+     "q": "Jornalistas e sindicatos também são utilizadores da informação da CN.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. Jornalistas informam sobre a economia; sindicatos e investigadores fundamentam argumentos com dados da CN."
+    },
+    {
+     "u": "9.1",
+     "d": 3,
+     "q": "Porque é que os dados produzidos com o SEC2010 também podem ser comparados com países fora da UE?",
+     "o": [
+      "porque o SEC tem como referência o SCN das Nações Unidas",
+      "porque todos esses países usam o euro",
+      "porque o BCE calcula as contas de todos os países",
+      "porque o FMI aprova cada conta"
+     ],
+     "a": 0,
+     "e": "O SEC baseia-se no Sistema de Contas Nacionais (SCN) da ONU, usado em todo o mundo."
+    },
+    {
+     "u": "9.1",
+     "d": 3,
+     "q": "Um governo aplica uma medida e, um ano depois, usa os dados da CN para ver se o desemprego desceu. Que objetivo da CN está em causa?",
+     "o": [
+      "avaliar a eficácia das políticas económicas",
+      "fazer a contabilidade das empresas",
+      "aprovar a medida",
+      "decidir as compras das famílias"
+     ],
+     "a": 0,
+     "e": "Um dos objetivos da CN é dar informação para definir políticas e avaliar se resultaram."
+    },
+    {
+     "u": "9.1",
+     "d": 3,
+     "q": "Qual destas afirmações sobre a CN está **errada**?",
+     "o": [
+      "A CN decide quais as operações que os agentes económicos devem realizar",
+      "A CN permite comparações no tempo e no espaço",
+      "A CN apoia a elaboração de previsões",
+      "A CN ajuda a fundamentar argumentações"
+     ],
+     "a": 0,
+     "e": "A CN não decide nada: os agentes é que decidem, usando a informação da CN. As outras três são objetivos da CN."
     }
-  ]
+   ]
+  },
+  {
+   "id": "u92",
+   "title": "Teste 9.2",
+   "questions": [
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Qual destes faz parte do território económico português?",
+     "o": [
+      "a Zona Franca da Madeira",
+      "a embaixada de Espanha em Lisboa",
+      "a base das Lajes, usada pelos EUA",
+      "um consulado do Brasil no Porto"
+     ],
+     "a": 0,
+     "e": "As zonas francas fazem parte do território económico. Os enclaves de outros países em Portugal (embaixadas, consulados, bases) não."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "tf": true,
+     "q": "Residência e nacionalidade são o mesmo critério.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 1,
+     "e": "Falso. A residência depende do centro de interesse económico (pelo menos 1 ano), não do passaporte. Um estrangeiro pode ser residente em Portugal."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Uma IPSS (instituição particular de solidariedade social) pertence ao setor…",
+     "o": [
+      "ISFLSF",
+      "Administrações Públicas",
+      "sociedades não financeiras",
+      "famílias"
+     ],
+     "a": 0,
+     "e": "É privada, sem fim lucrativo e ao serviço das famílias: ISFLSF."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Um hipermercado pertence ao setor…",
+     "o": [
+      "sociedades não financeiras",
+      "sociedades financeiras",
+      "Administrações Públicas",
+      "ISFLSF"
+     ],
+     "a": 0,
+     "e": "Vende bens no mercado (produtor mercantil de bens e serviços não financeiros)."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Uma companhia de seguros pertence ao setor…",
+     "o": [
+      "sociedades financeiras",
+      "sociedades não financeiras",
+      "Administrações Públicas",
+      "famílias"
+     ],
+     "a": 0,
+     "e": "Os seguros são serviços financeiros: o setor das sociedades financeiras inclui bancos e seguradoras."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Os organismos internacionais (ex.: Banco Europeu de Investimento) são considerados…",
+     "o": [
+      "não residentes",
+      "residentes no país onde têm escritório",
+      "Administrações Públicas",
+      "sociedades financeiras residentes"
+     ],
+     "a": 0,
+     "e": "Pelo SEC2010, os organismos internacionais são sempre não residentes."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Um trabalhador português vai todos os anos 4 meses trabalhar na apanha da fruta em França. Para a CN, é…",
+     "o": [
+      "residente em Portugal",
+      "residente em França",
+      "Resto do Mundo para Portugal",
+      "um organismo internacional"
+     ],
+     "a": 0,
+     "e": "Os trabalhadores sazonais ausentes menos de um ano continuam residentes no país onde está o seu centro de interesse."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "A Autoeuropa, empresa alemã com fábrica em Palmela há muitos anos, é…",
+     "o": [
+      "residente em Portugal",
+      "não residente em Portugal",
+      "Resto do Mundo",
+      "residente apenas na Alemanha"
+     ],
+     "a": 0,
+     "e": "Tem centro de interesse e produz em Portugal há mais de um ano: é residente, mesmo sendo de capital alemão."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Um reformado inglês passa, todos os anos, os três meses de verão em Portugal. Para Portugal, ele é…",
+     "o": [
+      "não residente",
+      "residente",
+      "uma ISFLSF",
+      "uma unidade das Administrações Públicas"
+     ],
+     "a": 0,
+     "e": "Está cá menos de um ano e o seu centro de interesse é no Reino Unido."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "A Universidade Nova de Lisboa (universidade pública) pertence ao setor…",
+     "o": [
+      "Administrações Públicas",
+      "sociedades não financeiras",
+      "ISFLSF",
+      "famílias"
+     ],
+     "a": 0,
+     "e": "É pública e não mercantil: as propinas são inferiores ao custo do serviço."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "A RTP é uma empresa pública que vende publicidade e serviços no mercado. Pertence ao setor…",
+     "o": [
+      "sociedades não financeiras",
+      "Administrações Públicas",
+      "sociedades financeiras",
+      "ISFLSF"
+     ],
+     "a": 0,
+     "e": "Uma entidade controlada pelo Estado mas mercantil vai para as sociedades, não para as Administrações Públicas."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Os principais recursos das sociedades não financeiras vêm…",
+     "o": [
+      "das vendas de bens e serviços",
+      "dos impostos",
+      "de donativos",
+      "de juros de depósitos"
+     ],
+     "a": 0,
+     "e": "São produtores mercantis: vivem do que vendem."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Um advogado que trabalha por conta própria, com recibos verdes, pertence ao setor…",
+     "o": [
+      "famílias",
+      "sociedades não financeiras",
+      "sociedades financeiras",
+      "ISFLSF"
+     ],
+     "a": 0,
+     "e": "Profissionais liberais e empresários em nome individual estão no setor famílias."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "tf": true,
+     "q": "Cada unidade institucional pertence a um único setor institucional.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. Uma unidade pode estar em vários ramos (se tiver várias atividades), mas só num setor."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Emigrantes portugueses (há mais de um ano no estrangeiro) que depositam poupanças num banco em Portugal são, para a CN portuguesa…",
+     "o": [
+      "Resto do Mundo",
+      "famílias residentes",
+      "sociedades financeiras",
+      "ISFLSF"
+     ],
+     "a": 0,
+     "e": "São não residentes que fazem operações com residentes: Resto do Mundo."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Uma **unidade de produção homogénea** define-se…",
+     "o": [
+      "pelas entradas, pelo processo de produção e pelas saídas",
+      "pelo número de trabalhadores",
+      "pelo dono da empresa",
+      "pela localização da fábrica"
+     ],
+     "a": 0,
+     "e": "Faz uma só atividade, identificada pelas entradas, pelo processo e pelos produtos que saem."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Uma padaria produz pão e bolos e também serve café ao balcão. Quantas unidades de produção homogénea tem?",
+     "o": [
+      "duas",
+      "uma",
+      "três",
+      "nenhuma"
+     ],
+     "a": 0,
+     "e": "Pão e bolos têm entradas e processo semelhantes (uma unidade); o serviço de cafetaria é outra atividade. São duas, logo dois ramos."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Rita diz: «Um hipermercado que vende móveis, tem restaurante e tem fábrica de móveis é uma só empresa, logo é um só ramo.» Ela tem razão?",
+     "o": [
+      "Não: são três atividades diferentes, logo três ramos de atividade",
+      "Sim: uma empresa corresponde sempre a um ramo",
+      "Sim: só há um setor institucional",
+      "Não: são três setores institucionais"
+     ],
+     "a": 0,
+     "e": "O ramo agrupa atividades, não empresas. Comércio, restauração e fabrico de móveis são três ramos. Setor institucional, esse sim, é só um."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Uma sociedade controlada pelo Estado, que vende no mercado serviços não financeiros, é classificada como…",
+     "o": [
+      "sociedade não financeira pública",
+      "Administrações Públicas",
+      "ISFLSF",
+      "sociedade financeira pública"
+     ],
+     "a": 0,
+     "e": "No esquema: residente → não é família → mercantil → não produz serviços financeiros → sociedade não financeira, pública por ser controlada pelo Estado."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Em Portugal, entre 1960 e 2020, o peso do setor terciário no produto…",
+     "o": [
+      "aumentou de cerca de 48% para 76%",
+      "diminuiu de 76% para 48%",
+      "manteve-se perto de 50%",
+      "aumentou de 20% para 32%"
+     ],
+     "a": 0,
+     "e": "A economia portuguesa terciarizou-se: os serviços valem hoje cerca de 3/4 do produto."
+    }
+   ]
+  },
+  {
+   "id": "u93",
+   "title": "Teste 9.3",
+   "questions": [
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "Produto a preços de base = …",
+     "o": [
+      "Pcf + impostos ligados à produção − subsídios ligados à produção",
+      "Ppm + impostos sobre os produtos",
+      "Pcf − amortizações",
+      "PIB + SRRM"
+     ],
+     "a": 0,
+     "e": "Os preços de base juntam ao custo de fatores os impostos líquidos ligados à produção (não ao produto)."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Pcf = 10 000 u.m.; impostos ligados à produção = 1200 u.m.; subsídios ligados à produção = 200 u.m. Qual é o Ppb?",
+     "o": [
+      "11 000 u.m.",
+      "11 400 u.m.",
+      "9000 u.m.",
+      "10 200 u.m."
+     ],
+     "a": 0,
+     "e": "Ppb = 10 000 + (1200 − 200) = 11 000 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Ppb = 11 000 u.m.; impostos sobre os produtos = 800 u.m.; subsídios aos produtos = 300 u.m. Qual é o Ppm?",
+     "o": [
+      "11 500 u.m.",
+      "11 800 u.m.",
+      "10 500 u.m.",
+      "12 100 u.m."
+     ],
+     "a": 0,
+     "e": "Ppm = Ppb + (Ti − Zi) = 11 000 + (800 − 300) = 11 500 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Ppm = 20 000 u.m.; impostos s/ produção e importação = 2500 u.m.; subsídios = 700 u.m. Qual é o Pcf?",
+     "o": [
+      "18 200 u.m.",
+      "21 800 u.m.",
+      "17 500 u.m.",
+      "20 700 u.m."
+     ],
+     "a": 0,
+     "e": "Pcf = Ppm − (impostos − subsídios) = 20 000 − (2500 − 700) = 20 000 − 1800 = 18 200 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "O produto a **preços correntes** calcula-se com…",
+     "o": [
+      "as quantidades do ano × os preços do próprio ano",
+      "as quantidades do ano × os preços do ano base",
+      "os preços × 100",
+      "o VBP − o CI"
+     ],
+     "a": 0,
+     "e": "Preços correntes = valor nominal, com os preços de cada ano."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Uma economia produz um só bem. Em 2022 (ano base): 200 unidades a 10 u.m. Em 2023: 210 unidades a 12 u.m. Qual é o produto de 2023 a **preços constantes** de 2022?",
+     "o": [
+      "2100 u.m.",
+      "2520 u.m.",
+      "2000 u.m.",
+      "2400 u.m."
+     ],
+     "a": 0,
+     "e": "Preços constantes = quantidade de 2023 × preço de 2022 = 210 × 10 = 2100 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Uma economia produz um só bem. Em 2022 (ano base): 200 unidades a 10 u.m. Em 2023: 210 unidades a 12 u.m. Qual foi a taxa de crescimento **nominal**?",
+     "o": [
+      "+26%",
+      "+5%",
+      "+20%",
+      "+2,6%"
+     ],
+     "a": 0,
+     "e": "Nominal 2022 = 2000; nominal 2023 = 210 × 12 = 2520. Taxa = (2520 − 2000) ÷ 2000 × 100 = 26%."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Uma economia produz um só bem. Em 2022 (ano base): 200 unidades a 10 u.m. Em 2023: 210 unidades a 12 u.m. Qual é o deflator de 2023?",
+     "o": [
+      "120",
+      "126",
+      "105",
+      "83,3"
+     ],
+     "a": 0,
+     "e": "Deflator = nominal ÷ real × 100 = 2520 ÷ 2100 × 100 = 120. Os preços subiram 20% (o real subiu 5%)."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Num ano, a taxa de crescimento nominal do PIB foi +8% e o PIB real não variou. Isto significa que…",
+     "o": [
+      "o aumento se deve apenas à subida dos preços",
+      "se produziu 8% mais",
+      "os preços desceram",
+      "o deflator desceu"
+     ],
+     "a": 0,
+     "e": "Se as quantidades (real) ficaram iguais, a subida do valor nominal só pode vir dos preços: o deflator subiu cerca de 8%."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Sobre o deflator do PIB e o IPC, é correto dizer que…",
+     "o": [
+      "são medidas de preços diferentes: o deflator é mais amplo e o IPC sai todos os meses",
+      "são exatamente a mesma medida",
+      "o deflator mede quantidades produzidas",
+      "o IPC mede o PIB real"
+     ],
+     "a": 0,
+     "e": "O deflator abrange todos os bens e serviços do PIB; o IPC só um cabaz de consumo, mas tem a vantagem de ser mensal."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "PN = …",
+     "o": [
+      "PI + SRRM",
+      "PI − CCF",
+      "PI + impostos líquidos",
+      "PB + CCF"
+     ],
+     "a": 0,
+     "e": "O produto nacional soma ao interno o saldo dos rendimentos primários com o Resto do Mundo."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "PI = 5000 u.m.; rendimentos primários recebidos do RM = 300 u.m.; pagos ao RM = 450 u.m. Qual é o PN?",
+     "o": [
+      "4850 u.m.",
+      "5150 u.m.",
+      "5750 u.m.",
+      "4250 u.m."
+     ],
+     "a": 0,
+     "e": "SRRM = 300 − 450 = −150. PN = 5000 − 150 = 4850 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Um engenheiro português trabalha na Suíça há três anos. O valor criado pelo seu trabalho entra…",
+     "o": [
+      "no produto interno suíço e não no produto nacional português",
+      "no produto interno português",
+      "no produto nacional português",
+      "em nenhum produto"
+     ],
+     "a": 0,
+     "e": "Há mais de um ano na Suíça, ele é residente suíço: o seu contributo conta no PI (e no PN) da Suíça, não de Portugal."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "PIBpm = 800 u.m. e consumo de capital fixo = 90 u.m. Qual é o PILpm?",
+     "o": [
+      "710 u.m.",
+      "890 u.m.",
+      "800 u.m.",
+      "720 u.m."
+     ],
+     "a": 0,
+     "e": "PIL = PIB − CCF = 800 − 90 = 710 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "PIBpm = 3000; SRRM = 100; CCF = 250; impostos líquidos de subsídios = 300 (u.m.). Qual é o PNLcf?",
+     "o": [
+      "2550",
+      "2350",
+      "2850",
+      "2800"
+     ],
+     "a": 0,
+     "e": "PNLcf = PIBpm + SRRM − CCF − impostos líquidos = 3000 + 100 − 250 − 300 = 2550. (2850 é o PNLpm; 2800 é o PNBcf.)"
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "O valor acrescentado bruto (VAB) é igual a…",
+     "o": [
+      "VBP − consumos intermédios",
+      "VBP + consumos intermédios",
+      "vendas + compras",
+      "salários − lucros"
+     ],
+     "a": 0,
+     "e": "VAB = valor bruto da produção − consumos intermédios (ou vendas − compras)."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Uma empresa tem VBP = 9000 u.m. e consumos intermédios = 3500 u.m. Qual é o seu VAB?",
+     "o": [
+      "5500 u.m.",
+      "12 500 u.m.",
+      "3500 u.m.",
+      "9000 u.m."
+     ],
+     "a": 0,
+     "e": "VAB = 9000 − 3500 = 5500 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Um agricultor vende trigo a um moinho por 400; o moinho vende farinha à padaria por 900; a padaria vende pão aos consumidores por 1500 (u.m.). Quanto valor seria contado **a mais** se somássemos todos os VBP?",
+     "o": [
+      "1300 u.m.",
+      "2800 u.m.",
+      "1500 u.m.",
+      "900 u.m."
+     ],
+     "a": 0,
+     "e": "Σ VBP = 400 + 900 + 1500 = 2800. Produto = 1500 (bem final). Contado a mais = 2800 − 1500 = 1300 = os consumos intermédios (400 + 900)."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Na ótica da produção, PIBpm = …",
+     "o": [
+      "Σ VAB + impostos sobre os produtos − subsídios aos produtos",
+      "Σ VBP",
+      "Σ VAB − amortizações",
+      "C + G + I"
+     ],
+     "a": 0,
+     "e": "O VAB está a preços de base; somam-se os impostos líquidos sobre os produtos para chegar aos preços de mercado."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Portugal, 2020 (milhões €): VAB do setor primário = 4003,4; secundário = 38 905,9; terciário = 133 826,3. Qual é o PIBpb?",
+     "o": [
+      "176 735,6",
+      "172 732,2",
+      "138 832,3",
+      "180 739,0"
+     ],
+     "a": 0,
+     "e": "PIBpb = Σ VAB = 4003,4 + 38 905,9 + 133 826,3 = 176 735,6 milhões €. Este cálculo é feito na ótica da produção."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "Na ótica do rendimento, o excedente bruto de exploração (EBE) remunera…",
+     "o": [
+      "o fator capital (rendas, juros, lucros)",
+      "o fator trabalho",
+      "o Estado",
+      "o Resto do Mundo"
+     ],
+     "a": 0,
+     "e": "O trabalho recebe salários; o capital recebe rendas, juros e lucros (EBE e rendimento misto)."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Salários = 400; rendas = 40; juros = 60; lucros = 200 (u.m.). Qual é o rendimento interno (RI)?",
+     "o": [
+      "700 u.m.",
+      "300 u.m.",
+      "660 u.m.",
+      "600 u.m."
+     ],
+     "a": 0,
+     "e": "RI = S + R + J + L = 400 + 40 + 60 + 200 = 700 u.m. (= PIBcf)."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "RI = 700; impostos s/ produção e importação = 120; subsídios = 20; SRRM = −50 (u.m.). Qual é o RNBpm?",
+     "o": [
+      "750 u.m.",
+      "850 u.m.",
+      "800 u.m.",
+      "650 u.m."
+     ],
+     "a": 0,
+     "e": "PIBpm = 700 + (120 − 20) = 800. RNBpm = PIBpm + SRRM = 800 − 50 = 750 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "RNBpm = 2000; transferências correntes recebidas do RM = 150; pagas ao RM = 90 (u.m.). Qual é o RNDB?",
+     "o": [
+      "2060 u.m.",
+      "2240 u.m.",
+      "1940 u.m.",
+      "2150 u.m."
+     ],
+     "a": 0,
+     "e": "RNDB = 2000 + (150 − 90) = 2060 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "tf": true,
+     "q": "Se o saldo das transferências correntes com o Resto do Mundo for nulo, então RNDB = PNBpm.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. RNDB = RNBpm + saldo das transferências, e RNBpm = PNBpm. Com saldo zero, ficam iguais."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "Investimento = FBCF + …",
+     "o": [
+      "variação de existências",
+      "consumo público",
+      "exportações",
+      "amortizações"
+     ],
+     "a": 0,
+     "e": "I (formação bruta de capital) = FBCF + VE."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Uma empresa tinha existências de 500 u.m. no início do ano e de 420 u.m. no fim. A variação de existências é…",
+     "o": [
+      "−80 u.m.",
+      "+80 u.m.",
+      "920 u.m.",
+      "420 u.m."
+     ],
+     "a": 0,
+     "e": "VE = existências finais − iniciais = 420 − 500 = −80 u.m. (negativa)."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "C = 700; G = 250; FBCF = 200; VE = −30; X = 500; M = 600 (u.m.). Qual é o PIBpm?",
+     "o": [
+      "1020 u.m.",
+      "1080 u.m.",
+      "1620 u.m.",
+      "1120 u.m."
+     ],
+     "a": 0,
+     "e": "I = 200 − 30 = 170. PIBpm = 700 + 250 + 170 + (500 − 600) = 1120 − 100 = 1020 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "C = 700; G = 250; FBCF = 200; VE = −30; X = 500; M = 600 (u.m.). Qual é a **procura global**?",
+     "o": [
+      "1620 u.m.",
+      "1020 u.m.",
+      "1120 u.m.",
+      "2220 u.m."
+     ],
+     "a": 0,
+     "e": "Procura interna = 700 + 250 + 170 = 1120. Procura global = procura interna + X = 1120 + 500 = 1620 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "A despesa interna de um país é 1020 u.m. e o SRRM é −40 u.m. Qual é a despesa nacional?",
+     "o": [
+      "980 u.m.",
+      "1060 u.m.",
+      "1020 u.m.",
+      "1580 u.m."
+     ],
+     "a": 0,
+     "e": "DN = DI + SRRM = 1020 − 40 = 980 u.m. (= PNBpm)."
+    }
+   ]
+  },
+  {
+   "id": "u94",
+   "title": "Teste 9.4",
+   "questions": [
+    {
+     "u": "9.4",
+     "d": 1,
+     "q": "Qual destas é uma **limitação** da CN?",
+     "o": [
+      "não regista as externalidades",
+      "mede a produção em dinheiro",
+      "segue o SEC2010",
+      "tem três óticas de cálculo"
+     ],
+     "a": 0,
+     "e": "A CN ignora custos e benefícios que não estão nos preços (externalidades) e a economia não observada."
+    },
+    {
+     "u": "9.4",
+     "d": 1,
+     "q": "O tráfico de droga é um exemplo de…",
+     "o": [
+      "atividade ilegal",
+      "atividade informal",
+      "atividade oculta e subterrânea",
+      "externalidade positiva"
+     ],
+     "a": 0,
+     "e": "A própria operação é contra a lei: atividade ilegal."
+    },
+    {
+     "u": "9.4",
+     "d": 1,
+     "tf": true,
+     "q": "O trabalho doméstico feito pelos membros da família entra no cálculo do PIB.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 1,
+     "e": "Falso. É uma atividade informal sem registo nem preço, por isso não entra na CN."
+    },
+    {
+     "u": "9.4",
+     "d": 1,
+     "q": "O voluntariado nos bombeiros é…",
+     "o": [
+      "uma atividade informal",
+      "uma atividade ilegal",
+      "uma atividade oculta",
+      "uma externalidade negativa"
+     ],
+     "a": 0,
+     "e": "Não é pago nem registado: atividade informal."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Um canalizador faz uma reparação, recebe em dinheiro e não passa fatura. Esta atividade é…",
+     "o": [
+      "oculta e subterrânea",
+      "ilegal",
+      "informal",
+      "observada pela CN"
+     ],
+     "a": 0,
+     "e": "A reparação é legal, mas não é declarada para fugir aos impostos: oculta/subterrânea."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Qual é a diferença entre atividade **ilegal** e atividade **oculta**?",
+     "o": [
+      "na ilegal a operação é contra a lei; na oculta a atividade é legal, mas não é declarada",
+      "não há diferença",
+      "a oculta fica sempre registada no PIB",
+      "a ilegal é sempre feita por empresas públicas"
+     ],
+     "a": 0,
+     "e": "Ex.: contrabando é ilegal; vender legalmente sem fatura é oculto."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Uma família cultiva no quintal os legumes que come. Para a CN, isto é…",
+     "o": [
+      "uma atividade informal, sem registo",
+      "uma atividade ilegal",
+      "uma externalidade negativa",
+      "produção mercantil"
+     ],
+     "a": 0,
+     "e": "Produção para autoconsumo: informal, não entra na CN."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Uma fábrica emite fumos que provocam doenças respiratórias aos vizinhos. Isto é…",
+     "o": [
+      "uma externalidade negativa",
+      "uma externalidade positiva",
+      "uma atividade informal",
+      "uma insuficiência estatística"
+     ],
+     "a": 0,
+     "e": "Prejudica o bem-estar de outros sem que isso esteja no preço: externalidade negativa (custo social > custo do produtor)."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Uma nova estrada reduz o tempo de viagem de muitas empresas da região. Isto gera…",
+     "o": [
+      "uma externalidade positiva",
+      "uma externalidade negativa",
+      "uma atividade oculta",
+      "um problema de múltipla contagem"
+     ],
+     "a": 0,
+     "e": "Beneficia outros agentes (produção mais barata) sem que isso esteja no preço da estrada."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "tf": true,
+     "q": "As externalidades estão refletidas nos preços de mercado.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 1,
+     "e": "Falso. Por definição, as externalidades são efeitos que os preços de mercado não incluem."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Familiares que cuidam de idosos sem receber nada (cuidadores informais)…",
+     "o": [
+      "fazem uma atividade informal que não entra na CN",
+      "entram no PIB como salários",
+      "fazem uma atividade ilegal",
+      "pertencem às Administrações Públicas"
+     ],
+     "a": 0,
+     "e": "Não há registo nem remuneração: atividade informal."
+    },
+    {
+     "u": "9.4",
+     "d": 3,
+     "q": "Uma câmara municipal troca os carros a gasóleo por carros elétricos, reduzindo as emissões de CO2. Que limitação da CN está em causa?",
+     "o": [
+      "a CN não regista os benefícios ambientais (externalidades positivas)",
+      "a CN não regista a compra dos carros",
+      "a economia ilegal",
+      "a múltipla contagem"
+     ],
+     "a": 0,
+     "e": "A compra dos carros entra na CN, mas o benefício para o ambiente e a saúde de todos não tem preço: externalidade positiva não contada."
+    },
+    {
+     "u": "9.4",
+     "d": 3,
+     "q": "Se uma grande parte da economia de um país for subterrânea, o PIB oficial…",
+     "o": [
+      "subestima a produção real do país",
+      "sobrestima a produção real",
+      "fica exatamente igual à produção real",
+      "conta essa produção duas vezes"
+     ],
+     "a": 0,
+     "e": "A produção oculta existe, mas não é registada: o PIB oficial fica abaixo do verdadeiro."
+    },
+    {
+     "u": "9.4",
+     "d": 3,
+     "q": "Empresas que não enviam a informação ao INE e erros na recolha de dados são…",
+     "o": [
+      "insuficiências da CN",
+      "externalidades",
+      "atividades informais",
+      "atividades ilegais"
+     ],
+     "a": 0,
+     "e": "São falhas estatísticas: produção que devia ser contada e não é."
+    },
+    {
+     "u": "9.4",
+     "d": 3,
+     "q": "Porque é que o PIB não mede bem o bem-estar da população?",
+     "o": [
+      "porque ignora a economia não observada e as externalidades",
+      "porque é calculado em euros",
+      "porque tem três óticas de cálculo",
+      "porque inclui as importações"
+     ],
+     "a": 0,
+     "e": "O PIB só regista valores monetários de bens e serviços observados; deixa de fora atividades informais/ocultas e custos ou benefícios sem preço."
+    }
+   ]
+  },
+  {
+   "id": "t1",
+   "title": "Teste 1",
+   "questions": [
+    {
+     "u": "9.1",
+     "d": 1,
+     "q": "Um dos objetivos da Contabilidade Nacional é…",
+     "o": [
+      "registar, de forma quantificada, o conjunto da atividade económica de um país",
+      "decidir quais as operações económicas que os agentes devem fazer",
+      "elaborar o balanço e as contas anuais de cada empresa",
+      "aprovar as medidas de política económica do país"
+     ],
+     "a": 0,
+     "e": "A CN regista a atividade económica em números. Não decide (decidem os agentes), não faz as contas de cada empresa (é a própria empresa) e não aprova políticas (é o Governo). Ela dá a informação para essas decisões."
+    },
+    {
+     "u": "9.1",
+     "d": 1,
+     "tf": true,
+     "q": "A Contabilidade Nacional representa a economia de forma quantificada, agregada e simplificada.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "É exatamente a definição: quantificada (em dinheiro), agregada (por grandes grupos de agentes) e simplificada (só o essencial)."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "Em Portugal, as **contas financeiras** (depósitos, empréstimos…) são da responsabilidade…",
+     "o": [
+      "do Banco de Portugal",
+      "do Instituto Nacional de Estatística (INE)",
+      "do Ministério das Finanças",
+      "da Comissão Europeia"
+     ],
+     "a": 0,
+     "e": "O Banco de Portugal faz as contas financeiras; o INE faz as contas não financeiras (produção, rendimento, despesa)."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "A União Europeia calcula a contribuição de cada país para o orçamento comunitário com base…",
+     "o": [
+      "no rendimento nacional bruto (RNB)",
+      "no número de habitantes",
+      "no valor das exportações",
+      "no consumo das famílias"
+     ],
+     "a": 0,
+     "e": "As contas nacionais são usadas pela UE para calcular as contribuições dos Estados-membros com base no RNB de cada um."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Para ser considerada **residente**, uma unidade tem de ter o seu centro de interesse no território e aí fazer operações de forma duradoura durante, pelo menos…",
+     "o": [
+      "um ano",
+      "seis meses",
+      "dois anos",
+      "cinco anos"
+     ],
+     "a": 0,
+     "e": "O critério do SEC2010 é o centro de interesse económico predominante com carácter duradouro: pelo menos um ano."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "A base militar das Lajes, nos Açores, usada pelos EUA, é território económico…",
+     "o": [
+      "dos Estados Unidos da América",
+      "de Portugal",
+      "de Portugal e dos EUA ao mesmo tempo",
+      "de nenhum país"
+     ],
+     "a": 0,
+     "e": "É um enclave: fica no território geográfico português, mas é território económico dos EUA. Os enclaves de outros países não pertencem ao território económico nacional."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Qual destas unidades é **residente** em Portugal?",
+     "o": [
+      "Um engenheiro brasileiro que trabalha numa empresa em Portugal há três anos",
+      "Um turista francês que visita a família em Portugal durante seis meses",
+      "O Banco Europeu de Investimento, com escritório em Lisboa",
+      "Uma família portuguesa que emigrou para a Suíça há cinco anos"
+     ],
+     "a": 0,
+     "e": "O engenheiro tem cá o centro de interesse há mais de um ano: é residente (residência ≠ nacionalidade). O turista está menos de um ano, os organismos internacionais são não residentes e a família emigrada é residente na Suíça."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Uma associação de bombeiros voluntários pertence ao setor institucional…",
+     "o": [
+      "ISFLSF",
+      "Administrações Públicas",
+      "sociedades não financeiras",
+      "famílias"
+     ],
+     "a": 0,
+     "e": "É uma instituição privada, sem fim lucrativo, ao serviço das famílias, financiada sobretudo por contribuições voluntárias: ISFLSF."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "A Caixa Geral de Depósitos é um banco controlado pelo Estado. Em que setor institucional se inclui?",
+     "o": [
+      "Sociedades financeiras",
+      "Administrações Públicas",
+      "Sociedades não financeiras",
+      "ISFLSF"
+     ],
+     "a": 0,
+     "e": "É um produtor mercantil de serviços financeiros. Mesmo sendo do Estado, como vende no mercado não entra nas Administrações Públicas: é uma sociedade financeira (pública)."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "tf": true,
+     "q": "Um cabeleireiro que trabalha por conta própria, em nome individual, pertence ao setor das famílias.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Os empresários em nome individual e os profissionais liberais estão no setor famílias, porque não há separação entre o património da pessoa e o da empresa."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Uma empresa produz queijo (a partir de leite) e também as embalagens de cartão onde o vende. Para a Contabilidade Nacional…",
+     "o": [
+      "tem duas unidades de produção homogénea e conta em dois ramos de atividade",
+      "é uma só unidade institucional e por isso conta num só ramo",
+      "conta em dois setores institucionais diferentes",
+      "só conta em dois ramos se tiver duas sedes"
+     ],
+     "a": 0,
+     "e": "Entradas diferentes (leite / cartão), processos diferentes e produtos diferentes = duas unidades de produção homogénea. A mesma empresa fica em dois ramos de atividade, mas continua a ser uma só unidade institucional num só setor."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Considera: I. base militar do país A no país E; II. embaixada do país B no país A; III. base militar do país C no país A; IV. embaixada do país A no país D. São território económico do país **A**:",
+     "o": [
+      "I e IV",
+      "II e III",
+      "I e II",
+      "III e IV"
+     ],
+     "a": 0,
+     "e": "Os enclaves de A no estrangeiro (I e IV) são território económico de A. Os enclaves de outros países dentro de A (II e III) não são. (Exame Nacional 2019, Época Especial.)"
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "O produto a **preços de mercado** inclui…",
+     "o": [
+      "todos os impostos sobre a produção e a importação, líquidos de subsídios",
+      "apenas a remuneração dos fatores produtivos",
+      "apenas os impostos ligados à produção",
+      "os subsídios, mas não os impostos"
+     ],
+     "a": 0,
+     "e": "Preços de mercado = o que o consumidor paga. Inclui todos os impostos (ligados à produção, aos produtos e à importação) menos os subsídios."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Pcf = 5000 u.m.; impostos sobre a produção e a importação = 900 u.m.; subsídios à produção e à importação = 300 u.m. Qual é o Ppm?",
+     "o": [
+      "5600 u.m.",
+      "6200 u.m.",
+      "4400 u.m.",
+      "5900 u.m."
+     ],
+     "a": 0,
+     "e": "Ppm = Pcf + (impostos − subsídios) = 5000 + (900 − 300) = 5000 + 600 = 5600 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "O produto a preços correntes foi 400 u.m. em 2020 e 460 u.m. em 2021. A taxa de crescimento nominal foi…",
+     "o": [
+      "+15%",
+      "+13%",
+      "+60%",
+      "+1,15%"
+     ],
+     "a": 0,
+     "e": "Taxa nominal = (460 − 400) ÷ 400 × 100 = 60 ÷ 400 × 100 = 15%."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Em 2021, o produto a preços correntes foi 330 u.m. e a preços constantes de 2020 foi 300 u.m. O deflator de 2021 é…",
+     "o": [
+      "110 — os preços subiram, em média, 10%",
+      "90,9 — os preços desceram cerca de 9%",
+      "110 — as quantidades produzidas subiram 10%",
+      "30 — os preços subiram 30%"
+     ],
+     "a": 0,
+     "e": "Deflator = nominal ÷ real × 100 = 330 ÷ 300 × 100 = 110. O deflator mede a evolução dos preços (não das quantidades): face à base (100), subiram 10%."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "Para conhecer a evolução **real** da produção (das quantidades), devemos analisar…",
+     "o": [
+      "o produto a preços constantes",
+      "o produto a preços correntes",
+      "o produto a custo de fatores",
+      "o produto a preços de mercado"
+     ],
+     "a": 0,
+     "e": "O produto a preços constantes usa sempre os preços do ano base, por isso tira o efeito da variação dos preços e mostra só a variação do volume."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "PIBpm = 2000 u.m.; rendimentos primários recebidos do Resto do Mundo = 120 u.m.; rendimentos primários pagos ao Resto do Mundo = 200 u.m. Qual é o PNBpm?",
+     "o": [
+      "1920 u.m.",
+      "2080 u.m.",
+      "2320 u.m.",
+      "1680 u.m."
+     ],
+     "a": 0,
+     "e": "SRRM = 120 − 200 = −80. PNBpm = PIBpm + SRRM = 2000 + (−80) = 1920 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "PNB = 1500 u.m. e consumo de capital fixo (amortizações) = 180 u.m. Qual é o PNL?",
+     "o": [
+      "1320 u.m.",
+      "1680 u.m.",
+      "1500 u.m.",
+      "1200 u.m."
+     ],
+     "a": 0,
+     "e": "Produto líquido = produto bruto − amortizações: PNL = 1500 − 180 = 1320 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "O problema da **múltipla contagem** consiste em…",
+     "o": [
+      "registar mais do que uma vez o valor da mesma produção",
+      "não contar as importações",
+      "esquecer as amortizações",
+      "somar os impostos duas vezes"
+     ],
+     "a": 0,
+     "e": "Se somarmos a produção de todas as empresas, os consumos intermédios (ex.: a madeira dos móveis) são contados várias vezes."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Um pescador vende peixe a um grossista por 5000 u.m.; o grossista vende-o a uma peixaria por 7500 u.m.; a peixaria vende-o ao consumidor final por 10 000 u.m. Qual é o valor do produto desta economia?",
+     "o": [
+      "10 000 u.m.",
+      "22 500 u.m.",
+      "17 500 u.m.",
+      "2500 u.m."
+     ],
+     "a": 0,
+     "e": "Método dos produtos finais: só conta a venda ao consumidor final = 10 000. Método dos VA: 5000 + (7500 − 5000) + (10 000 − 7500) = 5000 + 2500 + 2500 = 10 000. Somar tudo (22 500) seria múltipla contagem."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Numa economia com três empresas: A — VBP 5400, CI 2100; B — VBP 7590, CI 4760; C — VBP 9440, CI 6125 (u.m.). Qual é o valor do produto?",
+     "o": [
+      "9445 u.m.",
+      "22 430 u.m.",
+      "12 985 u.m.",
+      "35 415 u.m."
+     ],
+     "a": 0,
+     "e": "VAB = VBP − CI. A: 3300; B: 2830; C: 3315. Produto = Σ VAB = 3300 + 2830 + 3315 = 9445 u.m. (22 430 é o VBP total, que tem múltipla contagem.)"
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Na ótica do rendimento, o rendimento interno (RI = S + R + J + L) é igual ao…",
+     "o": [
+      "PIBcf",
+      "PIBpm",
+      "PNBpm",
+      "RNDB"
+     ],
+     "a": 0,
+     "e": "As remunerações dos fatores são custos dos fatores produtivos, por isso RI = PIB a custo de fatores. Para chegar ao PIBpm somam-se os impostos líquidos de subsídios."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Remunerações do trabalho = 7028 u.m.; EBE = 5739 u.m.; impostos sobre a produção e a importação = 1145 u.m.; subsídios = 930 u.m. Qual é o PIBpm?",
+     "o": [
+      "12 982 u.m.",
+      "12 767 u.m.",
+      "14 842 u.m.",
+      "12 552 u.m."
+     ],
+     "a": 0,
+     "e": "RI = S + EBE = 7028 + 5739 = 12 767 = PIBcf. PIBpm = 12 767 + (1145 − 930) = 12 767 + 215 = 12 982 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "C = 500; G = 150; FBCF = 120; variação de existências = −10; X = 300; M = 280 (u.m.). Qual é o PIBpm pela ótica da despesa?",
+     "o": [
+      "780 u.m.",
+      "800 u.m.",
+      "1060 u.m.",
+      "790 u.m."
+     ],
+     "a": 0,
+     "e": "I = FBCF + VE = 120 + (−10) = 110. PIBpm = C + G + I + (X − M) = 500 + 150 + 110 + (300 − 280) = 780 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Se, mantendo-se tudo o resto constante, os salários aumentarem num país, então…",
+     "o": [
+      "o rendimento nacional disponível bruto aumenta",
+      "o PIBpm diminui",
+      "o excedente bruto de exploração aumenta",
+      "o rendimento nacional não se altera"
+     ],
+     "a": 0,
+     "e": "RI = S + R + J + L sobe → PIBpm = RI + impostos líquidos sobe → RNDB = PIBpm + SRRM + transferências sobe. O EBE é a remuneração do capital: não depende dos salários. (Exame Nacional.)"
+    },
+    {
+     "u": "9.4",
+     "d": 1,
+     "q": "O trabalho voluntário numa associação é um exemplo de…",
+     "o": [
+      "atividade informal",
+      "atividade ilegal",
+      "atividade oculta e subterrânea",
+      "externalidade negativa"
+     ],
+     "a": 0,
+     "e": "As atividades informais (voluntariado, trabalho doméstico, autoconsumo) normalmente não têm registo, por isso não entram na CN."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Um vendedor de castanhas na rua, que exerce uma atividade legal mas não passa fatura, faz uma atividade…",
+     "o": [
+      "oculta e subterrânea",
+      "ilegal",
+      "informal de autoconsumo",
+      "observada pela CN"
+     ],
+     "a": 0,
+     "e": "A atividade em si é legal, mas não é declarada para fugir ao controlo das autoridades (e aos impostos): é oculta/subterrânea."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "tf": true,
+     "q": "Quando há uma externalidade negativa, o custo para a sociedade (custo social) é maior do que o custo para o produtor.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Ex.: uma fábrica que polui não paga os custos de saúde e ambiente que provoca. Esses custos recaem sobre outros, por isso o custo social é superior ao custo económico do produtor."
+    },
+    {
+     "u": "9.4",
+     "d": 3,
+     "q": "A descoberta de vacinas gera para a humanidade benefícios muito maiores do que os lucros das farmacêuticas. Isto mostra que a CN…",
+     "o": [
+      "não regista as externalidades positivas",
+      "não regista a economia ilegal",
+      "regista a mesma produção duas vezes",
+      "não inclui as sociedades financeiras"
+     ],
+     "a": 0,
+     "e": "Os benefícios para terceiros não estão no preço das vacinas, por isso a CN não os conta: é uma externalidade positiva, uma das limitações da CN."
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Teste 2",
+   "questions": [
+    {
+     "u": "9.1",
+     "d": 1,
+     "q": "A Contabilidade Nacional regista a atividade económica de um país, normalmente durante…",
+     "o": [
+      "um ano",
+      "um mês",
+      "dez anos",
+      "uma semana"
+     ],
+     "a": 0,
+     "e": "O período de referência habitual é o ano (há também contas trimestrais)."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "Porque é importante que todos os países da UE usem o SEC2010?",
+     "o": [
+      "Para que os resultados sejam comparáveis entre países",
+      "Para que todos os países tenham o mesmo PIB",
+      "Para que o BCE faça a contabilidade das empresas",
+      "Para que os impostos sejam iguais em todos os países"
+     ],
+     "a": 0,
+     "e": "O SEC2010 é a metodologia comum e obrigatória: as mesmas regras e definições garantem dados consistentes e comparáveis."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "tf": true,
+     "q": "A Contabilidade Nacional aprova as medidas de política económica do Governo.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 1,
+     "e": "Falso. Quem aprova é o Governo. A CN dá a informação que fundamenta e ajuda a avaliar essas medidas."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "tf": true,
+     "q": "A comparabilidade internacional dos dados da Contabilidade Nacional aplica-se apenas aos países da União Europeia.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 1,
+     "e": "Falso. O SEC baseia-se no Sistema de Contas Nacionais (SCN) da ONU, por isso permite comparar também com países fora da UE."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "tf": true,
+     "q": "Um estrangeiro pode ser residente em Portugal.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. O critério é a residência (centro de interesse económico há pelo menos um ano), não a nacionalidade."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "A Câmara Municipal de Faro pertence ao setor institucional…",
+     "o": [
+      "Administrações Públicas",
+      "sociedades não financeiras",
+      "ISFLSF",
+      "famílias"
+     ],
+     "a": 0,
+     "e": "É um produtor público não mercantil, financiado por impostos e taxas: Administrações Públicas (subsetor da administração local)."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Uma estudante portuguesa está a fazer o curso em Inglaterra há dois anos, mas a sua família vive em Portugal. Para a CN, ela…",
+     "o": [
+      "continua residente em Portugal",
+      "passou a ser residente em Inglaterra",
+      "é não residente nos dois países",
+      "passou a pertencer a um organismo internacional"
+     ],
+     "a": 0,
+     "e": "Segundo o SEC2010, os estudantes no estrangeiro continuam residentes no território onde a família tem o centro de interesse, mesmo que o estudo dure mais de um ano."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Uma unidade residente é uma **unidade institucional** se…",
+     "o": [
+      "tem autonomia de decisão na sua função principal e uma contabilidade completa",
+      "tem mais de dez trabalhadores",
+      "tem lucro todos os anos",
+      "tem sede em Lisboa"
+     ],
+     "a": 0,
+     "e": "A unidade institucional é um centro elementar de decisão económica: autonomia de decisão + contabilidade completa (ou possibilidade de a ter)."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Uma empresa residente na China que exporta para uma empresa portuguesa pertence, para a CN portuguesa, ao setor…",
+     "o": [
+      "Resto do Mundo",
+      "sociedades não financeiras",
+      "sociedades financeiras",
+      "ISFLSF"
+     ],
+     "a": 0,
+     "e": "É uma unidade não residente que faz operações com residentes em Portugal: Resto do Mundo."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Os principais recursos das Administrações Públicas são…",
+     "o": [
+      "impostos, taxas e contribuições obrigatórias",
+      "as vendas de bens no mercado",
+      "as contribuições voluntárias das famílias",
+      "os serviços financeiros prestados"
+     ],
+     "a": 0,
+     "e": "As Administrações Públicas são financiadas por pagamentos obrigatórios feitos por outros setores (impostos, taxas, contribuições sociais)."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "A Lusa – Agência de Notícias de Portugal, S.A. e a Operação Nariz Vermelho (associação sem fim lucrativo) pertencem, respetivamente, aos setores…",
+     "o": [
+      "sociedades não financeiras e ISFLSF",
+      "Administrações Públicas e ISFLSF",
+      "sociedades não financeiras e Administrações Públicas",
+      "ISFLSF e sociedades não financeiras"
+     ],
+     "a": 0,
+     "e": "A Lusa é uma sociedade anónima que vende serviços não financeiros (mesmo com capital público, é mercantil). A Operação Nariz Vermelho é privada, sem fim lucrativo, ao serviço das famílias: ISFLSF."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Um **ramo de atividade** agrupa…",
+     "o": [
+      "unidades que exercem o mesmo tipo de atividade produtiva, sejam mercantis ou não",
+      "unidades institucionais com o mesmo comportamento económico",
+      "todas as empresas do mesmo dono",
+      "todas as empresas da mesma região"
+     ],
+     "a": 0,
+     "e": "O ramo junta unidades de produção homogénea com a mesma atividade (critério funcional). Agrupar por comportamento semelhante é o setor institucional."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "O produto a **custo de fatores** corresponde…",
+     "o": [
+      "à remuneração dos fatores produtivos usados na produção",
+      "ao preço pago pelo consumidor",
+      "ao valor com todos os impostos incluídos",
+      "ao valor das exportações"
+     ],
+     "a": 0,
+     "e": "Custo de fatores = salários, rendas, juros e lucros, sem impostos nem subsídios."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Ppb = 22 400 u.m.; impostos sobre os produtos = 6113 u.m.; subsídios aos produtos = 581 u.m. Qual é o Ppm?",
+     "o": [
+      "27 932 u.m.",
+      "28 513 u.m.",
+      "16 868 u.m.",
+      "21 819 u.m."
+     ],
+     "a": 0,
+     "e": "Ppm = Ppb + (impostos s/ produtos − subsídios aos produtos) = 22 400 + (6113 − 581) = 22 400 + 5532 = 27 932 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Pcf = 7500 u.m.; impostos ligados à produção = 950 u.m.; subsídios ligados à produção = 180 u.m. Qual é o Ppb?",
+     "o": [
+      "8270 u.m.",
+      "8450 u.m.",
+      "7320 u.m.",
+      "8630 u.m."
+     ],
+     "a": 0,
+     "e": "Ppb = Pcf + (T − Z) = 7500 + (950 − 180) = 7500 + 770 = 8270 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Uma economia produz só um bem. Em 2020 (ano base): 100 unidades a 5 u.m. Em 2021: 110 unidades a 6 u.m. Qual foi a taxa de crescimento **real**?",
+     "o": [
+      "+10%",
+      "+32%",
+      "+20%",
+      "+12%"
+     ],
+     "a": 0,
+     "e": "Produto real 2020 = 100 × 5 = 500. Produto real 2021 (a preços de 2020) = 110 × 5 = 550. Taxa real = (550 − 500) ÷ 500 × 100 = 10%. (+32% seria a taxa nominal: 660 vs 500.)"
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Uma economia produz só um bem. Em 2020 (ano base): 100 unidades a 5 u.m. Em 2021: 110 unidades a 6 u.m. Qual é o deflator de 2021?",
+     "o": [
+      "120",
+      "132",
+      "110",
+      "83,3"
+     ],
+     "a": 0,
+     "e": "Nominal 2021 = 110 × 6 = 660. Real 2021 = 110 × 5 = 550. Deflator = 660 ÷ 550 × 100 = 120: os preços subiram 20%."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "tf": true,
+     "q": "No ano base, o produto a preços correntes é igual ao produto a preços constantes.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro: no ano base, os «preços do ano» e os «preços do ano base» são os mesmos."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "O **produto nacional** (PN) corresponde ao valor criado…",
+     "o": [
+      "pelos residentes, dentro ou fora do território económico",
+      "dentro do território económico, por residentes de qualquer nacionalidade",
+      "apenas por cidadãos portugueses",
+      "apenas fora do território económico"
+     ],
+     "a": 0,
+     "e": "O PN segue o critério da residência (propriedade dos fatores). O que está dentro do território é o produto interno. PN = PI + SRRM."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "PIB = 104 268,7 u.m. e consumo de capital fixo = 20 456,3 u.m. Qual é o PIL?",
+     "o": [
+      "83 812,4 u.m.",
+      "124 725,0 u.m.",
+      "84 812,4 u.m.",
+      "20 456,3 u.m."
+     ],
+     "a": 0,
+     "e": "PIL = PIB − CCF = 104 268,7 − 20 456,3 = 83 812,4 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "PIBpm = 150 900; impostos s/ produção e importação líquidos de subsídios = 4025; CCF = 2387 (milhões u.m.). Os rendimentos pagos ao RM são iguais aos recebidos. Qual é o PNLcf?",
+     "o": [
+      "144 488",
+      "146 875",
+      "148 513",
+      "157 312"
+     ],
+     "a": 0,
+     "e": "SRRM = 0, logo PNB = PIB. PNLcf = PIBpm + SRRM − CCF − impostos líquidos = 150 900 + 0 − 2387 − 4025 = 144 488 milhões u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "O **método dos produtos finais** evita a múltipla contagem porque…",
+     "o": [
+      "só conta os bens vendidos ao consumidor final",
+      "conta todas as vendas de todas as empresas",
+      "soma os consumos intermédios",
+      "exclui os serviços"
+     ],
+     "a": 0,
+     "e": "Os bens finais já não voltam a ser transformados, por isso o valor dos bens intermédios não é contado outra vez."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "A silvicultura vende madeira por 1000 à fábrica de móveis; a fábrica vende móveis por 5000 às lojas; as lojas vendem-nos por 7000 aos consumidores (milhões €). Qual é o VAB da fábrica de móveis?",
+     "o": [
+      "4000",
+      "5000",
+      "6000",
+      "2000"
+     ],
+     "a": 0,
+     "e": "VAB = VBP − CI = 5000 − 1000 = 4000 milhões €."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "EBE = 74 005,2; remunerações do trabalho = 84 836,7; impostos líquidos de subsídios = 20 768,8; rendimentos primários recebidos do RM = 11 035,8; pagos ao RM = 16 750,5 (milhares u.m.). Qual é o RNBpm?",
+     "o": [
+      "173 896,0",
+      "185 325,4",
+      "179 610,7",
+      "158 841,9"
+     ],
+     "a": 0,
+     "e": "RI = 84 836,7 + 74 005,2 = 158 841,9. PIBpm = 158 841,9 + 20 768,8 = 179 610,7. SRRM = 11 035,8 − 16 750,5 = −5714,7. RNBpm = 179 610,7 − 5714,7 = 173 896,0."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "O investimento (formação bruta de capital) é igual a…",
+     "o": [
+      "FBCF + variação de existências",
+      "consumo privado + consumo público",
+      "exportações − importações",
+      "poupança − consumo"
+     ],
+     "a": 0,
+     "e": "I = FBCF (máquinas, edifícios…) + VE (existências finais − existências iniciais)."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Portugal, 2019 (milhões €): PIBpm = 214 374,6; FBC = 39 643,4; exportações = 93 271,0; importações = 92 301,8. Qual foi o consumo total (C + G)?",
+     "o": [
+      "173 762,0",
+      "175 700,4",
+      "213 405,4",
+      "306 676,4"
+     ],
+     "a": 0,
+     "e": "PIBpm = (C + G) + I + (X − M). X − M = 969,2. C + G = 214 374,6 − 39 643,4 − 969,2 = 173 762,0. (306 676,4 seria a procura global = PIB + M.)"
+    },
+    {
+     "u": "9.4",
+     "d": 1,
+     "q": "Qual destas é uma **atividade ilegal**?",
+     "o": [
+      "Contrabando",
+      "Trabalho doméstico feito pela família",
+      "Voluntariado",
+      "Horta para autoconsumo"
+     ],
+     "a": 0,
+     "e": "O contrabando é contra a lei. As outras são atividades informais."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "A formação dos trabalhadores e a investigação científica são exemplos de…",
+     "o": [
+      "externalidades positivas",
+      "externalidades negativas",
+      "atividades ocultas",
+      "atividades ilegais"
+     ],
+     "a": 0,
+     "e": "Trazem benefícios a outros agentes (mais produtividade, conhecimento) que não estão refletidos nos preços."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "tf": true,
+     "q": "A evasão fiscal é uma atividade informal.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 1,
+     "e": "Falso. A evasão fiscal é uma atividade oculta e subterrânea: a atividade é legal, mas não é declarada para fugir aos impostos."
+    },
+    {
+     "u": "9.4",
+     "d": 3,
+     "q": "Uma empresa não enviou ao INE a informação sobre a sua produção. Isto é…",
+     "o": [
+      "uma insuficiência da CN (falha estatística)",
+      "uma externalidade positiva",
+      "uma atividade ilegal",
+      "um problema de múltipla contagem"
+     ],
+     "a": 0,
+     "e": "As falhas no envio de informação pelas empresas ou erros na recolha de dados são insuficiências da CN: produções que deviam ser contadas e não são."
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Teste 3",
+   "questions": [
+    {
+     "u": "9.1",
+     "d": 1,
+     "q": "Dizer que a informação da CN é **agregada** significa que…",
+     "o": [
+      "junta muitos agentes económicos em grandes grupos",
+      "apresenta os dados empresa a empresa",
+      "é só qualitativa, sem números",
+      "inclui apenas as famílias"
+     ],
+     "a": 0,
+     "e": "A CN não mostra cada agente sozinho, mas grupos (setores, ramos) com comportamento ou atividade semelhante."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "Os empresários usam a informação da CN sobretudo para…",
+     "o": [
+      "perceber a sua posição no mercado e decidir se devem investir",
+      "calcular os salários dos seus trabalhadores",
+      "pagar o IVA",
+      "elaborar o seu balanço anual"
+     ],
+     "a": 0,
+     "e": "Conhecer a evolução da sua atividade e das outras ajuda a decidir se é altura de investir ou de esperar."
+    },
+    {
+     "u": "9.1",
+     "d": 2,
+     "q": "Qual destas é uma utilização da CN pela União Europeia?",
+     "o": [
+      "Controlar o défice e a dívida pública em percentagem do PIB",
+      "Fixar os preços dos produtos nos supermercados",
+      "Decidir o salário de cada trabalhador",
+      "Aprovar o orçamento de cada família"
+     ],
+     "a": 0,
+     "e": "O controlo dos défices excessivos usa rácios do défice e da dívida em % do PIB, calculados com as contas nacionais."
+    },
+    {
+     "u": "9.1",
+     "d": 1,
+     "tf": true,
+     "q": "O INE é responsável pelas contas não financeiras em Portugal.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. O INE faz as contas não financeiras; o Banco de Portugal faz as contas financeiras."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "tf": true,
+     "q": "O espaço aéreo e as águas territoriais portuguesas fazem parte do território económico português.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. O território económico inclui o espaço aéreo, as águas territoriais e a plataforma continental."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "A embaixada de Portugal em Cabo Verde é território económico…",
+     "o": [
+      "de Portugal",
+      "de Cabo Verde",
+      "de Portugal e de Cabo Verde",
+      "de nenhum dos dois países"
+     ],
+     "a": 0,
+     "e": "É um enclave territorial de Portugal no estrangeiro: pertence ao território económico português."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "O Banco de Portugal pertence ao setor institucional…",
+     "o": [
+      "sociedades financeiras",
+      "Administrações Públicas",
+      "ISFLSF",
+      "Resto do Mundo"
+     ],
+     "a": 0,
+     "e": "A sua atividade principal é financeira. O manual inclui o Banco de Portugal nos exemplos de sociedades financeiras."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "Um pequeno agricultor que produz legumes apenas para consumo da sua casa pertence ao setor…",
+     "o": [
+      "famílias",
+      "sociedades não financeiras",
+      "ISFLSF",
+      "Administrações Públicas"
+     ],
+     "a": 0,
+     "e": "Quem produz bens exclusivamente para consumo próprio está incluído no setor famílias."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Qual destas afirmações é **verdadeira**?",
+     "o": [
+      "A embaixada da Colômbia em Portugal é território económico da Colômbia",
+      "A base das Lajes, nos Açores, é território económico português",
+      "Uma filial de uma empresa portuguesa instalada na Bélgica há nove meses é residente na Bélgica",
+      "Uma plataforma de petróleo da francesa Total em águas internacionais é território económico português"
+     ],
+     "a": 0,
+     "e": "Os enclaves pertencem ao país que os usa (Colômbia; EUA nas Lajes). Nove meses é menos de um ano, por isso a filial não é residente na Bélgica. A plataforma da Total é território económico francês."
+    },
+    {
+     "u": "9.2",
+     "d": 2,
+     "q": "As ISFLSF obtêm os seus recursos principalmente através de…",
+     "o": [
+      "contribuições voluntárias das famílias ou das Administrações Públicas",
+      "vendas de bens no mercado",
+      "juros de empréstimos concedidos",
+      "impostos obrigatórios"
+     ],
+     "a": 0,
+     "e": "As ISFLSF são produtores não mercantis privados: vivem sobretudo de donativos, quotas e apoios voluntários."
+    },
+    {
+     "u": "9.2",
+     "d": 3,
+     "q": "Uma unidade é residente, não é uma família, é produtora **não mercantil** e é **controlada pelas Administrações Públicas**. Em que setor fica?",
+     "o": [
+      "Administrações Públicas",
+      "ISFLSF",
+      "Sociedades não financeiras públicas",
+      "Resto do Mundo"
+     ],
+     "a": 0,
+     "e": "Segue o esquema: residente → não é família → não mercantil → controlada pelo Estado → Administrações Públicas. Se fosse não mercantil privada, seria ISFLSF."
+    },
+    {
+     "u": "9.2",
+     "d": 1,
+     "q": "Os setores de atividade (primário, secundário e terciário) agrupam…",
+     "o": [
+      "ramos de atividade semelhantes",
+      "setores institucionais",
+      "famílias e empresas",
+      "países da União Europeia"
+     ],
+     "a": 0,
+     "e": "Os ramos de atividade agregam-se em três setores de atividade. Em Portugal, o terciário vale hoje cerca de 3/4 do produto."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "Qual é a igualdade básica da Contabilidade Nacional?",
+     "o": [
+      "Produto = Rendimento = Despesa",
+      "Produto = Consumo = Poupança",
+      "PIB = PNB = RNDB",
+      "Exportações = Importações"
+     ],
+     "a": 0,
+     "e": "O valor da produção é distribuído como rendimento, que é gasto em despesa. Por isso as três óticas dão o mesmo resultado."
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "q": "A ótica da **despesa** permite saber…",
+     "o": [
+      "qual foi o destino (a utilização) da produção",
+      "como foi repartido o rendimento",
+      "o contributo de cada ramo para o produto",
+      "quantas empresas existem"
+     ],
+     "a": 0,
+     "e": "Produção → origem (contributo dos ramos); rendimento → repartição; despesa → destino/utilização."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "País X: em 2019 produziu 100 000 canetas a 0,60 e 30 000 marcadores a 1,80; em 2020, 85 000 canetas a 0,75 e 35 000 marcadores a 1,90 (u.m.). Qual é o produto de 2020 a **preços correntes**?",
+     "o": [
+      "130 250 u.m.",
+      "114 000 u.m.",
+      "120 000 u.m.",
+      "244 250 u.m."
+     ],
+     "a": 0,
+     "e": "Preços correntes = quantidades de 2020 × preços de 2020 = 85 000 × 0,75 + 35 000 × 1,90 = 63 750 + 66 500 = 130 250 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Com os mesmos dados (2019: 100 000 canetas a 0,60 e 30 000 marcadores a 1,80; 2020: 85 000 canetas a 0,75 e 35 000 marcadores a 1,90), qual foi a taxa de crescimento **real** (base 2019)?",
+     "o": [
+      "0%",
+      "+14,3%",
+      "−14,3%",
+      "+12,5%"
+     ],
+     "a": 0,
+     "e": "Real 2019 = 60 000 + 54 000 = 114 000. Real 2020 (preços de 2019) = 85 000 × 0,60 + 35 000 × 1,80 = 51 000 + 63 000 = 114 000. Taxa real = 0%. O produto nominal subiu (+14,3%) só por causa dos preços."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "PIBpm = 505 538,2 e impostos s/ produção e importação líquidos de subsídios = 35 451,9 (milhões u.m.). Qual é o PIBcf?",
+     "o": [
+      "470 086,3",
+      "540 990,1",
+      "503 088,2",
+      "501 238,2"
+     ],
+     "a": 0,
+     "e": "PIBcf = PIBpm − impostos líquidos de subsídios = 505 538,2 − 35 451,9 = 470 086,3 milhões u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "PIBpm = 505 538,2; impostos líquidos de subsídios = 35 451,9; CCF = 2450; SRRM = 4300 (milhões u.m.). Qual é o PNLcf?",
+     "o": [
+      "471 936,3",
+      "463 336,3",
+      "507 388,2",
+      "474 386,3"
+     ],
+     "a": 0,
+     "e": "PNLcf = PIBpm + SRRM − CCF − impostos líquidos = 505 538,2 + 4300 − 2450 − 35 451,9 = 471 936,3. (507 388,2 é o PNLpm; 474 386,3 esquece o CCF.)"
+    },
+    {
+     "u": "9.3",
+     "d": 1,
+     "tf": true,
+     "q": "As amortizações (consumo de capital fixo) correspondem ao desgaste das máquinas e dos edifícios ao longo da produção.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 0,
+     "e": "Verdadeiro. É a perda de valor do capital fixo pelo uso, pelo tempo e pela desatualização tecnológica. PL = PB − CCF."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Se o SRRM de um país é **negativo**, então…",
+     "o": [
+      "o PNB é menor do que o PIB",
+      "o PNB é maior do que o PIB",
+      "o PNB é igual ao PIB",
+      "o PIL é maior do que o PIB"
+     ],
+     "a": 0,
+     "e": "PNB = PIB + SRRM. Com SRRM negativo (o país paga mais rendimentos ao exterior do que recebe), PNB < PIB."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "A empresa agrícola vende algodão por 2250 à fábrica de tecidos; esta vende tecido por 3900 à fábrica de camisas; esta vende camisas por 5400 às lojas; as lojas vendem-nas por 6000 aos consumidores (u.m.). Qual é o valor do produto?",
+     "o": [
+      "6000 u.m.",
+      "17 550 u.m.",
+      "11 550 u.m.",
+      "5400 u.m."
+     ],
+     "a": 0,
+     "e": "VA: 2250 + (3900 − 2250) + (5400 − 3900) + (6000 − 5400) = 2250 + 1650 + 1500 + 600 = 6000 = valor do produto final. 17 550 é a soma de todas as vendas (múltipla contagem)."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "Três empresas: A — VBP 28 700, VAB 16 680; B — VBP 26 000, VAB 14 500; C — VBP 45 000, VAB 36 100 (u.m.). Qual é o valor dos **consumos intermédios** desta economia?",
+     "o": [
+      "32 420 u.m.",
+      "67 280 u.m.",
+      "99 700 u.m.",
+      "166 980 u.m."
+     ],
+     "a": 0,
+     "e": "CI = VBP − VAB. A: 12 020; B: 11 500; C: 8900. Total = 32 420 u.m. (99 700 é o VBP total e 67 280 é o produto.)"
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "O **rendimento misto** é…",
+     "o": [
+      "o rendimento de quem trabalha por conta própria, em parte salário e em parte lucro",
+      "o rendimento das rendas e dos juros",
+      "o saldo das transferências com o estrangeiro",
+      "o total dos subsídios pagos pelo Estado"
+     ],
+     "a": 0,
+     "e": "O trabalhador por conta própria é ao mesmo tempo trabalhador e empresário: o seu rendimento não é só salário nem só lucro."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "RNBpm = 12 619 u.m.; transferências correntes recebidas do RM = 632 u.m.; transferências correntes pagas ao RM = 548 u.m. Qual é o RNDB?",
+     "o": [
+      "12 703 u.m.",
+      "12 535 u.m.",
+      "13 799 u.m.",
+      "12 619 u.m."
+     ],
+     "a": 0,
+     "e": "RNDB = RNBpm + (recebidas − pagas) = 12 619 + (632 − 548) = 12 619 + 84 = 12 703 u.m."
+    },
+    {
+     "u": "9.3",
+     "d": 3,
+     "q": "C = 118 409,3; G = 36 987,5; investimento = 37 944,6; X = 54 007,7; M = 67 738,4 (milhares u.m.). Qual é a **despesa interna**?",
+     "o": [
+      "179 610,7",
+      "247 349,1",
+      "193 341,4",
+      "315 087,5"
+     ],
+     "a": 0,
+     "e": "Procura interna = 118 409,3 + 36 987,5 + 37 944,6 = 193 341,4. Procura global = 193 341,4 + 54 007,7 = 247 349,1. DI = 247 349,1 − 67 738,4 = 179 610,7 (= PIBpm)."
+    },
+    {
+     "u": "9.3",
+     "d": 2,
+     "q": "Exportações = 93 271,0 e importações = 92 301,8 (milhões €). A procura externa líquida é…",
+     "o": [
+      "+969,2 milhões €",
+      "−969,2 milhões €",
+      "185 572,8 milhões €",
+      "93 271,0 milhões €"
+     ],
+     "a": 0,
+     "e": "Procura externa líquida = X − M = 93 271,0 − 92 301,8 = +969,2 milhões €. (93 271,0 seria a procura externa, só as exportações.)"
+    },
+    {
+     "u": "9.4",
+     "d": 1,
+     "q": "Cozinhar as refeições em casa e cortar a relva do próprio jardim são exemplos de…",
+     "o": [
+      "atividades informais, não registadas pela CN",
+      "atividades ilegais",
+      "externalidades negativas",
+      "produção mercantil registada no PIB"
+     ],
+     "a": 0,
+     "e": "Os serviços que as famílias produzem para si próprias aumentam o bem-estar, mas não têm registo nem preço: não entram no PIB."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "q": "Uma empresa faz uma descarga poluente num rio e a praia próxima fica interdita. Para a CN, isto é…",
+     "o": [
+      "uma externalidade negativa, que não está refletida no preço",
+      "uma atividade informal",
+      "uma perda já descontada no PIB",
+      "um erro na recolha da informação"
+     ],
+     "a": 0,
+     "e": "A poluição piora o bem-estar de outros sem que a empresa pague por isso. A CN não desconta esse custo: é uma limitação."
+    },
+    {
+     "u": "9.4",
+     "d": 2,
+     "tf": true,
+     "q": "O PIB é uma medida perfeita do bem-estar da população.",
+     "o": [
+      "Verdadeiro",
+      "Falso"
+     ],
+     "a": 1,
+     "e": "Falso. O PIB ignora a economia não observada e as externalidades, por isso não mede com rigor o bem-estar."
+    },
+    {
+     "u": "9.4",
+     "d": 3,
+     "q": "Qual destas situações é uma **atividade oculta e subterrânea**?",
+     "o": [
+      "Um eletricista faz trabalhos legais, mas não declara os rendimentos",
+      "Uma pessoa vende bens roubados",
+      "Uma família planta legumes para consumo próprio",
+      "Uma pessoa faz voluntariado num hospital"
+     ],
+     "a": 0,
+     "e": "Oculta = atividade legal não declarada (evasão fiscal). Vender bens roubados é ilegal; a horta e o voluntariado são atividades informais."
+    }
+   ]
+  }
+ ]
 }

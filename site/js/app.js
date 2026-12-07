@@ -70,6 +70,7 @@ const cache = {};
 async function load(url) { if (!cache[url]) cache[url] = fetch(url).then((r) => { if (!r.ok) throw new Error(url); return r.json(); }); return cache[url]; }
 const subjectById = (id) => SUBJECTS.find((s) => s.id === id);
 const unitsLabel = (ids) => (ids.length > 1 ? `Unidades ${ids[0]}–${ids[ids.length - 1]}` : `Unidade ${ids[0]}`);
+const testUnits = (t) => [...new Set(t.questions.map((q) => q.u))].sort();
 const unitsText = (ids) => (ids.length === 1 ? `Unidade ${ids[0]}` : ids.length === 2 ? `Unidades ${ids[0]} e ${ids[1]}` : `Unidades ${ids[0]}–${ids[ids.length - 1]}`);
 
 function topbar(crumbs = []) {
@@ -94,7 +95,8 @@ async function viewHome() {
     const units = await Promise.all(s.units.map((u) => load(u.file)));
     const total = units.reduce((n, u) => n + u.cards.length, 0);
     const done = units.reduce((n, u) => n + u.cards.filter((c) => L[c.id]).length, 0);
-    prog[s.id] = { total, done, pct: total ? Math.round((done / total) * 100) : 0 };
+    const tests = (await load(s.tests)).tests.length;
+    prog[s.id] = { total, done, tests, pct: total ? Math.round((done / total) * 100) : 0 };
   }));
 
   app.innerHTML = `${topbar()}
@@ -117,7 +119,7 @@ async function viewHome() {
     <div class="subjects">
       ${SUBJECTS.map((s) => s.available
         ? `<a class="subject" href="#/s/${s.id}"><img src="${s.cover}" alt="Capa do manual de ${esc(s.name)}">
-            <div><h3>${esc(s.name)}</h3><p>${esc(s.book)}<br>${unitsText(s.units.map((u) => u.id))} · 3 testes</p>
+            <div><h3>${esc(s.name)}</h3><p>${esc(s.book)}<br>${unitsText(s.units.map((u) => u.id))} · ${prog[s.id].tests} testes</p>
             <div class="bar"><i style="width:${prog[s.id].pct}%"></i></div><div class="mini">${prog[s.id].done}/${prog[s.id].total} cartões aprendidos</div>
             <p style="margin-top:12px"><span class="go">Começar →</span></p></div></a>`
         : `<div class="subject soon" aria-disabled="true"><img src="${s.cover}" alt="Capa do manual de ${esc(s.name)}">
@@ -137,6 +139,14 @@ async function viewSubject(sid) {
   const units = await Promise.all(s.units.map((u) => load(u.file)));
   const tdata = await load(s.tests);
   const L = learned(); const R = results();
+  const unitTests = tdata.tests.filter((t) => testUnits(t).length === 1);
+  const globalTests = tdata.tests.filter((t) => testUnits(t).length > 1);
+  const testTile = (t) => {
+    const best = Object.entries(R).filter(([k]) => k.startsWith(`${sid}/${t.id}|`)).map(([, v]) => v).sort((a, b) => b.pct - a.pct)[0];
+    return `<a class="tile" href="#/s/${sid}/t/${t.id}"><span class="k">${esc(t.title.toUpperCase())}</span><h3>${unitsText(testUnits(t))}</h3>
+      <p>${t.questions.length} perguntas mistas: fáceis, médias e difíceis.</p>
+      <div class="row"><span class="mini">${best ? `Melhor: ${best.pct}% · ${best.score}/${best.max} pts` : "Ainda não feito"}</span><span class="go" style="color:var(--navy);font-weight:700">Fazer →</span></div></a>`;
+  };
 
   app.innerHTML = `${topbar([{ label: s.name }])}
   <main class="wrap">
@@ -151,15 +161,9 @@ async function viewSubject(sid) {
       }).join("")}
     </div>
 
-    <div class="section-title">Testes · 30 perguntas cada</div>
-    <div class="grid2">
-      ${tdata.tests.map((t) => {
-        const best = Object.entries(R).filter(([k]) => k.startsWith(`${sid}/${t.id}|`)).map(([, v]) => v).sort((a, b) => b.pct - a.pct)[0];
-        return `<a class="tile" href="#/s/${sid}/t/${t.id}"><span class="k">${esc(t.title.toUpperCase())}</span><h3>${unitsText(Object.keys(tdata.units))}</h3>
-          <p>Perguntas mistas: fáceis, médias e difíceis.</p>
-          <div class="row"><span class="mini">${best ? `Melhor: ${best.pct}% · ${best.score}/${best.max} pts` : "Ainda não feito"}</span><span class="go" style="color:var(--navy);font-weight:700">Fazer →</span></div></a>`;
-      }).join("")}
-    </div>
+    ${unitTests.length ? `<div class="section-title">Testes por unidade</div><div class="grid2">${unitTests.map(testTile).join("")}</div>` : ""}
+    <div class="section-title">${unitTests.length ? "Testes globais" : "Testes"} · 30 perguntas cada</div>
+    <div class="grid2">${globalTests.map(testTile).join("")}</div>
   </main>${footer()}`;
 }
 
@@ -222,7 +226,7 @@ async function viewTestIntro(sid, tid) {
   const tdata = await load(s.tests);
   const t = tdata.tests.find((x) => x.id === tid);
   if (!t) return viewSubject(sid);
-  const allUnits = Object.keys(tdata.units);
+  const allUnits = testUnits(t);
   let sel = new Set(allUnits);
 
   const render = () => {
@@ -232,7 +236,7 @@ async function viewTestIntro(sid, tid) {
     app.innerHTML = `${topbar([{ label: s.name, href: `#/s/${sid}` }, { label: t.title }])}
     <main class="wrap"><section class="panel">
       <h1>${esc(s.name)} · ${esc(t.title)}</h1>
-      <p class="lead">Escolhe as unidades. O tempo é contado, mas não há limite. Depois de cada resposta, vês a resposta correta e uma explicação.</p>
+      <p class="lead">${allUnits.length > 1 ? "Escolhe as unidades. " : ""}O tempo é contado, mas não há limite. Depois de cada resposta, vês a resposta correta e uma explicação.</p>
       <div class="section-title" style="margin-top:0">Unidades</div>
       <div class="chips">${allUnits.map((u) => `<button class="chip" data-u="${u}" aria-pressed="${sel.has(u)}">${u} · ${esc(tdata.units[u])}</button>`).join("")}</div>
       <div class="facts">
